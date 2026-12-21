@@ -15,6 +15,7 @@
 }
 
 * { box-sizing: border-box; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body { margin: 0; font-family: Inter, "Noto Sans KR", system-ui, sans-serif; color: var(--text); background: #fff; line-height: 1.5; }
 a { color: var(--navy); }
 a:hover { color: var(--blue); }
@@ -33,8 +34,12 @@ img { display: block; }
 .main-nav a.active { color: var(--navy); font-weight: 700; border-bottom-color: var(--navy); }
 
 /* ---------- 배너 ---------- */
-.page-banner { height: 220px; background: var(--navy-2) center / cover no-repeat; position: relative; display: flex; align-items: center; justify-content: center; }
-.page-banner::before { content: ""; position: absolute; inset: 0; background: rgba(18, 40, 76, 0.55); }
+.page-banner { height: 240px; background: var(--navy-2) center 62% / cover no-repeat; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.page-banner::before { content: ""; position: absolute; inset: 0; background: rgba(12, 28, 56, 0.45); }
+.banner-motion { background: #0E2242; }
+.banner-motion::before { display: none; }
+.banner-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.page-banner-text { text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35); }
 .page-banner-text { position: relative; text-align: center; color: #fff; }
 .page-banner h1 { margin: 0; font-size: 44px; font-weight: 700; letter-spacing: -0.02em; }
 .page-banner p { margin: 8px 0 0; font-size: 15px; color: #D6DFEC; }

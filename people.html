@@ -10,7 +10,8 @@ permalink: /people/
 {% assign d = site.data.people %}
 {% assign p = d.professor %}
 
-<section class="page-banner"{% if site.banner_image != "" %} style="background-image: url('{{ '/images/' | append: site.banner_image | relative_url }}')"{% endif %}>
+<section class="page-banner banner-{{ site.banner_style }}"{% if site.banner_style == "photo" and site.banner_image != "" %} style="background-image: url('{{ '/images/' | append: site.banner_image | relative_url }}')"{% endif %}>
+  {% if site.banner_style == "motion" %}<canvas class="banner-canvas" aria-hidden="true"></canvas>{% endif %}
   <div class="page-banner-text">
     <h1>People</h1>
     <p>Professor · Researchers · Students · Alumni</p>
@@ -101,3 +102,6 @@ permalink: /people/
     </div>
   </section>
 </main>
+
+<script src="{{ '/assets/js/people.js' | relative_url }}" defer></script>
+{% if site.banner_style == "motion" %}<script src="{{ '/assets/js/banner.js' | relative_url }}" defer></script>{% endif %}
