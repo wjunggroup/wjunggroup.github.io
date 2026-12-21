@@ -165,10 +165,10 @@ function start(host) {
     w = host.clientWidth; h = host.clientHeight;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
-    const narrow = w < 760;
-    camera.position.set(narrow ? 0 : -1.5, narrow ? 4.2 : 3.6, narrow ? 26 : 18);
+    const narrow = w < 760, mid = w < 1180;
+    camera.position.set(narrow ? 0 : -1.5, narrow ? 4.2 : 3.6, narrow ? 26 : (mid ? 21 : 18));
     camera.lookAt(narrow ? 0.9 : -3.0, narrow ? 1.6 : 0.4, 0);
-    rig.position.x = narrow ? 0 : 2.2;
+    rig.position.x = narrow ? 0 : (mid ? 1.6 : 2.2);
     camera.updateProjectionMatrix();
   }
   function frame(time) {
