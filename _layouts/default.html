@@ -8,7 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% if page.noindex %}<meta name="robots" content="noindex">
+  {% endif %}<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
   <header class="site-header">
@@ -21,7 +22,7 @@
         {% for item in site.nav %}
           {% assign item_url = item.url %}
           {% unless item_url contains '://' %}{% assign item_url = item.url | relative_url %}{% endunless %}
-          <a href="{{ item_url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.label }}</a>
+          <a href="{{ item_url }}"{% if page.url == item.url or page.nav_active == item.url %} class="active" aria-current="page"{% endif %}>{{ item.label }}</a>
         {% endfor %}
       </nav>
     </div>

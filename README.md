@@ -67,7 +67,8 @@
 |---|---|
 | `_data/people.yml` | **구성원 데이터** (평소에는 이것만 수정) |
 | `images/people/` | 구성원 사진 |
-| `people.html` | People 페이지 틀 |
+| `_layouts/people.html` | People 페이지 틀 |
+| `people-motion.html` | 배너 비교용 미리보기 (모션 버전, 결정 후 삭제) |
 | `_layouts/default.html` | 모든 페이지 공통 머리글/바닥글 |
 | `assets/css/style.css` | 디자인 (색은 맨 위 `:root` 값만 바꾸면 전체 적용) |
 | `_config.yml` | 사이트 이름, 상단 메뉴, 배너 사진 설정 |
