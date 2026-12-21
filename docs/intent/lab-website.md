@@ -13,7 +13,8 @@
 
 ## 진행 상황
 - [완료] People 페이지: A안(클래식, 2열 카드) 디자인, _data/people.yml 로 관리, GitHub Pages 배포
-- [진행] 나머지 6개 페이지: Home, Research, News, Publications, Photo, Contact
+- [완료, 피드백 대기] 나머지 6개 페이지: Home, Research, News, Publications, Photo, Contact (2026-12-21 배포)
+- [남은 일] 논문 PDF 66개(약 190MB)가 아직 Wix 서버 주소를 가리킴: Wix 해지 전에 처리 방법 결정 필요
 
 ## 나머지 페이지 결정 사항 (2026-12-21)
 - 배너: 서울대 정문 사진, 모든 페이지 공통 (모션 배너는 _config.yml 설정으로 남겨둠)
