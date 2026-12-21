@@ -1,7 +1,21 @@
 # Sustainable Energy Materials Lab. 홈페이지
 
 정우철 교수님 연구실 홈페이지 소스입니다. GitHub Pages로 무료로 운영합니다.
-지금은 **People 페이지만** 새로 만든 시범 단계이고, 나머지 메뉴는 기존 사이트로 연결되어 있습니다.
+7개 페이지(Home, Research, People, News, Publications, Photo, Contact)가 모두 이 저장소에 있습니다.
+
+## 어떤 내용을 어디서 고치나요?
+
+| 바꾸고 싶은 것 | 고칠 파일 | 사진 넣는 곳 |
+|---|---|---|
+| 구성원, 졸업생 | `_data/people.yml` | `images/people/` |
+| 뉴스 (Home에도 최신 5개 자동 표시) | `_data/news.yml` | - |
+| 논문, 저널 표지 (Home에도 최신 4편 자동 표시) | `_data/publications.yml` | `images/covers/` |
+| 행사 사진 | `_data/photos.yml` | `images/photo/` |
+| 연구 분야 설명 (Home 슬라이드 포함) | `_data/research.yml` | `images/research/` |
+| Home 소개글, 단체사진 | `_data/home.yml` | `images/home/` |
+| 주소, 전화, 이메일 | `_data/lab.yml` | - |
+
+각 파일 맨 위에 추가 방법 예시가 적혀 있습니다. 아래는 구성원 기준 자세한 설명입니다.
 
 ---
 
@@ -65,10 +79,11 @@
 
 | 파일 | 역할 |
 |---|---|
-| `_data/people.yml` | **구성원 데이터** (평소에는 이것만 수정) |
+| `_data/*.yml` | **내용 데이터** (평소에는 이것만 수정) |
 | `images/people/` | 구성원 사진 |
+| `index.html`, `research.html`, `news.html`, `publications.html`, `photo.html`, `contact.html` | 각 페이지 틀 |
 | `_layouts/people.html` | People 페이지 틀 |
-| `people-motion.html` | 배너 비교용 미리보기 (모션 버전, 결정 후 삭제) |
+| `assets/js/site.js` | 슬라이드, 부드러운 스크롤, 사진 크게 보기 |
 | `_layouts/default.html` | 모든 페이지 공통 머리글/바닥글 |
 | `assets/css/style.css` | 디자인 (색은 맨 위 `:root` 값만 바꾸면 전체 적용) |
 | `_config.yml` | 사이트 이름, 상단 메뉴, 배너 사진 설정 |

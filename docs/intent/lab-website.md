@@ -1,0 +1,38 @@
+# 연구실 홈페이지 이전 및 리디자인: 작업 의도
+
+- 확정일: 2026-12-21 (같은 날 범위 확장: People 시범 → 전체 페이지)
+- 대상 사이트: https://www.wjunggroup.com (Sustainable Energy Materials Lab, 정우철 교수 연구실)
+- 새 사이트: https://wjunggroup.github.io (GitHub 저장소 wjunggroup/wjunggroup.github.io)
+
+## 목표 (Why)
+- Wix 유료 사이트 요금을 없애려고 연구실 홈페이지를 자체 제작 사이트(무료 호스팅)로 옮긴다.
+- 디자인은 지금보다 살짝 세련되게 다듬는다.
+
+## 관리 대상 (Who)
+- 코딩을 모르는 학생도 데이터 파일 한 곳만 고치면 구성원, 논문, 뉴스, 사진을 업데이트할 수 있어야 한다.
+
+## 진행 상황
+- [완료] People 페이지: A안(클래식, 2열 카드) 디자인, _data/people.yml 로 관리, GitHub Pages 배포
+- [진행] 나머지 6개 페이지: Home, Research, News, Publications, Photo, Contact
+
+## 나머지 페이지 결정 사항 (2026-12-21)
+- 배너: 서울대 정문 사진, 모든 페이지 공통 (모션 배너는 _config.yml 설정으로 남겨둠)
+- Home: 강기석 교수님 연구실(energylab.snu.ac.kr) 홈처럼 구성
+  - 연구 분야 슬라이드 → 연구실 소개 → 최신 News 자동 표시 → 최신 논문 카드 자동 표시
+- Publications: 저널 표지 갤러리 + 연도별 목록
+- Photo: 기존 사진 전부 옮기기, 행사별 그리드, 연도별 묶음
+- 수정사항은 6개 페이지를 모두 만든 뒤 한 번에 받는다.
+
+## 완료 기준 (Success)
+- 7개 페이지가 https://wjunggroup.github.io 에서 모두 열리고, 지금 사이트의 내용이 빠짐없이 옮겨져 있다.
+- 구성원, 뉴스, 논문, 사진을 추가할 때 각 데이터 파일만 수정하면 반영된다.
+
+## 하지 않을 것 (Out of scope)
+- 실제 도메인(wjunggroup.com) 연결과 Wix 해지: 전체 페이지 확정 뒤 별도로 진행
+- 관리자 로그인 화면(CMS)
+- 연구실 정체성(이름, 로고 등)이 바뀔 만큼 큰 디자인 변경
+
+## 도메인 관련 메모 (미결정)
+- wjunggroup.com 도메인은 사이트 플랜과 별도로 결제 중이고, 이 도메인으로 이메일은 쓰지 않는다.
+- 선택지: (a) wjunggroup.com 유지 + GitHub Pages 연결 (연 1~2만 원)
+  (b) 서울대 서브도메인 발급 후 외부 호스팅 연결 (비용 여부는 snunet@snu.ac.kr에 문의 필요)

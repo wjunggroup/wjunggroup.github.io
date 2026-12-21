@@ -1,0 +1,86 @@
+---
+layout: default
+title: Publications
+banner_title: Publications
+banner_sub: Journal Articles · Conference Proceedings
+permalink: /publications/
+---
+{% comment %} Publications 페이지 틀. 내용은 _data/publications.yml 에서 가져옵니다. {% endcomment %}
+{% assign pubs = site.data.publications %}
+<main class="container page-body pubs">
+  <section class="covers" aria-label="Journal covers">
+    <div class="covers-head">
+      <h2 class="sub-title">Featured Covers</h2>
+      <div class="covers-nav">
+        <button type="button" class="round-btn" data-scroll="-1" aria-label="Scroll covers left"><span aria-hidden="true">←</span></button>
+        <button type="button" class="round-btn" data-scroll="1" aria-label="Scroll covers right"><span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+    <div class="covers-track" tabindex="0">
+      {% for c in pubs.covers %}
+      <a class="cover"{% if c.paper %} href="#paper-{{ c.paper }}"{% endif %}>
+        <img src="{{ '/images/covers/' | append: c.image | relative_url }}" alt="{{ c.caption }} cover" loading="lazy">
+        <span class="cover-cap">{% if c.paper %}<b>No. {{ c.paper }}</b> · {% endif %}{{ c.caption }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  {% assign ys = "" %}{% for p in pubs.papers %}{% assign y = p.year | append: "" %}{% unless ys contains y %}{% assign ys = ys | append: y | append: "," %}{% endunless %}{% endfor %}
+  {% assign years = ys | split: "," | sort | reverse %}
+  <nav class="chips" aria-label="Years">
+    {% for y in years %}<a href="#y{{ y }}" class="chip{% if forloop.first %} chip-active{% endif %}">{{ y }}</a>{% endfor %}
+    <a href="#early" class="chip">~2015</a>
+    <a href="#proceedings" class="chip">Proceedings</a>
+  </nav>
+
+  {% for y in years %}
+  <section id="y{{ y }}" class="group">
+    <h2 class="section-title">{{ y }}</h2>
+    <ol class="pub-list">
+      {% for p in pubs.papers %}{% assign py = p.year | append: "" %}{% if py == y %}
+      <li id="paper-{{ p.no }}" class="pub">
+        <span class="pub-no">{{ p.no }}</span>
+        <div class="pub-body">
+          <p class="pub-title">{{ p.title }}</p>
+          <p class="pub-authors">{{ p.authors }}</p>
+          {% if p.equal %}<p class="pub-equal">† {{ p.equal }}</p>{% endif %}
+          <p class="pub-journal">{{ p.journal }}</p>
+          <div class="pub-meta">
+            {% if p.link %}<a class="pub-link" href="{{ p.link }}" target="_blank" rel="noopener">{% if p.link contains ".pdf" %}PDF{% else %}Link{% endif %} <span aria-hidden="true">↗</span></a>{% endif %}
+            {% for n in p.notes %}<span class="pub-tag">{{ n }}</span>{% endfor %}
+          </div>
+        </div>
+      </li>
+      {% endif %}{% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
+
+  <section id="early" class="group">
+    <h2 class="section-title">~2015</h2>
+    <ol class="pub-list">
+      {% for p in pubs.early_papers %}
+      <li id="paper-{{ p.no }}" class="pub">
+        <span class="pub-no">{{ p.no }}</span>
+        <div class="pub-body">
+          <p class="pub-citation">{{ p.citation }}</p>
+          {% if p.link %}<div class="pub-meta"><a class="pub-link" href="{{ p.link }}" target="_blank" rel="noopener">{% if p.link contains ".pdf" %}PDF{% else %}Link{% endif %} <span aria-hidden="true">↗</span></a></div>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section id="proceedings" class="group">
+    <h2 class="section-title">Conference Proceedings</h2>
+    <ol class="pub-list">
+      {% for p in pubs.proceedings %}
+      <li class="pub">
+        <span class="pub-no">{{ p.no }}</span>
+        <div class="pub-body"><p class="pub-citation">{{ p.citation }}</p></div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+</main>

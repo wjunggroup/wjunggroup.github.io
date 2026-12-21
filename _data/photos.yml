@@ -1,0 +1,549 @@
+# =====================================================================
+#  Photo 데이터 파일
+#  새 사진은 images/photo/ 폴더에 올리고, "events:" 바로 아래 맨 위에 추가하세요.
+#
+#  예시:
+#  - date: "2027.03.02"
+#    year: 2027
+#    place: "Seoul, Korea"
+#    title: "Welcome party"
+#    image: "20270302.jpg"
+#
+#  여러 날짜 행사는 date: "2027.04.16 – 18" 처럼 적으면 됩니다.
+# =====================================================================
+events:
+  - date: 2026.11.08 – 11.12
+    year: 2026
+    place: Minneapolis, US
+    title: 2026 Fall AIChE
+    image: 20261108.jpg
+  - date: 2026.11.04 – 11.06
+    year: 2026
+    place: Seoul, Korea
+    title: 2026 Korea-Japan Students' Symposium
+    image: 20261104.jpg
+  - date: 2026.09.30 – 10.02
+    year: 2026
+    place: Seoul, Korea
+    title: 2026 Fall Conference on Korean Ceramic Society
+    image: 20260930.jpg
+  - date: 2026.09.04 – 05
+    year: 2026
+    place: Gapyeong, Korea
+    title: Group Outing
+    image: 20260904.jpg
+  - date: 2026.07.22 – 23
+    year: 2026
+    place: Cheongju, Korea
+    title: The 3rd K-SOC Symposium
+    image: 20260722.jpg
+  - date: 2026.07.05 – 10
+    year: 2026
+    place: Singapore
+    title: 25th International Conference on Solid State Ionics
+    image: 20260705.jpg
+  - date: 2026.05.15
+    year: 2026
+    place: Seoul, Korea
+    title: Teacher's Day
+    image: 20260515.jpg
+  - date: 2026.04.08 – 10
+    year: 2026
+    place: Busan, Korea
+    title: 2026 Spring Conference on Korean Ceramic Society
+    image: 20260408.jpg
+  - date: 2026.04.07
+    year: 2026
+    place: Seoul, Korea
+    title: Celebrating birthday of professor WooChul Jung
+    image: 20260407.jpg
+  - date: 2026.03.28
+    year: 2026
+    place: Daejeon, Korea
+    title: Celebrating the wedding of our group alumnus, Dr. Hyunseung Kim
+    image: 20260328.jpg
+  - date: 2026.03.06 – 07
+    year: 2026
+    place: Daebudo, Korea
+    title: Group member outing :)
+    image: 20260306.jpg
+  - date: 2026.01.29
+    year: 2026
+    place: Seoul, Korea
+    title: Dr. Jun Kyu Kim (our alumnus, Ajou University) visited our lab and gave a seminar
+    image: 20260129.jpg
+  - date: 2025.12.17
+    year: 2025
+    place: Seoul, Korea
+    title: Dr. Jinwook Kim (our alumni) visited our lab
+    image: 20251217.jpg
+  - date: 2025.10.14
+    year: 2025
+    place: Seoul, Korea
+    title: Dr. Hyun S. Park (KIST) visited our lab and gave a seminar
+    image: 20251014.jpg
+  - date: 2025.05.18 – 22
+    year: 2025
+    place: Montreal, Canada
+    title: 247th ECS Meeting
+    image: 20250518.jpg
+  - date: 2025.04.22
+    year: 2025
+    place: Seoul, Korea
+    title: Prof. Tuller had dinner with his group's alumni
+    image: 20250422.jpg
+  - date: 2025.04.21
+    year: 2025
+    place: Seoul, Korea
+    title: Prof. Tuller from MIT visited our lab
+    image: 20250421.jpg
+  - date: 2025.04.16
+    year: 2025
+    place: Yeosu, Korea
+    title: 2025 Spring Conference on Korean Ceramic Society
+    image: 20250416.jpg
+  - date: 2025.02.14
+    year: 2025
+    place: Daejeon, Korea
+    title: Commencement
+    image: 20250214.jpg
+  - date: 2025.01.21
+    year: 2025
+    place: Seoul, Korea
+    title: Prof. Abate from MIT visited our lab
+    image: 20250121.jpg
+  - date: 2024.12.23
+    year: 2024
+    place: Evanston, US
+    title: SungHyun Jeon's visit to Northwestern University
+    image: 20241223.jpg
+  - date: 2024.11.03
+    year: 2024
+    place: Tainan, Taiwan
+    title: Mixed Conducting and Nonstoichiometric Compounds VIII
+    image: 20241103.jpg
+  - date: 2024.10.06
+    year: 2024
+    place: Hawaii, US
+    title: ECS PRiME 2024
+    image: 20241006.jpg
+  - date: 2024.07.06
+    year: 2024
+    place: Daejeon, Korea
+    title: SEML 1st Homecoming Day
+    image: 20240706.jpg
+  - date: 2024.05.13
+    year: 2024
+    place: Seoul, Korea
+    title: Visit to Samsung E&A
+    image: 20240513.jpg
+  - date: 2024.02.15
+    year: 2024
+    place: Daejeon, Korea
+    title: Commencement
+    image: 20240215.jpg
+  - date: 2023.11.23
+    year: 2023
+    place: Sendai, Japan
+    title: 2023 22nd Japan-Korea students' symposium in Tohoku university, Sendai.
+    image: 20231123.jpg
+  - date: 2023.11.01
+    year: 2023
+    place: Yeosu, Korea
+    title: 2023 Fall Conference on Korean Electrochemical Society
+    image: 20231101.jpg
+  - date: 2023.10.18
+    year: 2023
+    place: Seoul, Korea
+    title: 2023 Fall Conference on Korean Ceramic Society
+    image: 20231018.jpg
+  - date: 2023.07.12
+    year: 2023
+    place: Sejong, Korea
+    title: The 2nd Korean SOC Symposium for Carbon Neutrality Initiatives
+    image: 20230712.jpg
+  - date: 2023.07.12
+    year: 2023
+    place: Sejong, Korea
+    title: Prof. WooChul Jung received Excellent Academic Award
+    image: 20230712-2.jpg
+  - date: 2023.05.28
+    year: 2023
+    place: Boston, US
+    title: 243rd ECS Meeting with the 18th International Symposium on Solid Oxide Fuel Cells (SOFC-XVIII)
+    image: 20230528.jpg
+  - date: 2023.05.26
+    year: 2023
+    place: MIT, US
+    title: Harry L. Tuller Symposium
+    image: 20230526.jpg
+  - date: 2023.04.12
+    year: 2023
+    place: Jeju, Korea
+    title: 2023 Spring Conference on Korean Ceramic Society
+    image: 20230412.jpg
+  - date: 2023.03.06
+    year: 2023
+    place: Daejeon, Korea
+    title: Prof. Francesco Ciucci's visit to KAIST
+    image: 20230306.jpg
+  - date: 2023.02.24
+    year: 2023
+    place: Clear Water Bay, Hong Kong
+    title: KHUST-KAIST Joint Workshop (Hong Kong Univ. of Science and Technology)
+    image: 20230224.jpg
+  - date: 2023.02.17
+    year: 2023
+    place: Daejeon, Korea
+    title: Commencement
+    image: 20230217.jpg
+  - date: 2023.02.09
+    year: 2023
+    place: Daejeon, Korea
+    title: 'Emeritus Prof. Hyeok Sang Kwon''s seminar (topic: corrosion) at KAIST'
+    image: 20230209.jpg
+  - date: 2023.01.26
+    year: 2023
+    place: Daejeon, Korea
+    title: Excellent Safety Laboratory Award ceremony at KAIST (click)
+    image: 20230126.jpg
+  - date: 2022.12.15
+    year: 2022
+    place: Daejeon, Korea
+    title: Dr. Han Gil Seo (former graduate student)'s seminar at KAIST
+    image: 20221215.jpg
+  - date: 2022.12.09
+    year: 2022
+    place: Daejeon, Korea
+    title: Dr. Siwon Lee (former graduate student)'s seminar at KAIST
+    image: 20221209.jpg
+  - date: 2022.11.16
+    year: 2022
+    place: Seoul, Korea
+    title: 21st Korea-Japan Students' Symposium
+    image: 20221116.jpg
+  - date: 2022.07.18
+    year: 2022
+    place: Boston, USA
+    title: 23rd International Conference on Solid State Ionics
+    image: 20220718.jpg
+  - date: 2022.04.15
+    year: 2022
+    place: Yeosu, Korea
+    title: 2022 Spring Conference on Korean Ceramic Society
+    image: 20220415.jpg
+  - date: 2021.02.20
+    year: 2021
+    place: Daejeon, Korea
+    title: Commencement
+    image: 20210220.jpg
+  - date: 2020.12.07
+    year: 2020
+    place: Daejeon, Korea
+    title: The research conducted by Jun Kyu Kim and Prof. WooChul Jung in collaboration with Prof. Il-Doo Kim, Prof. Jeong Woo Han, and Prof. Bong Joong Kim was reported on Daejeon KBS news.
+    image: 20201207.jpg
+  - date: 2020.11.23
+    year: 2020
+    place: Daejeon, Korea
+    title: Prof. Woochul Jung received Young Ceramist Award
+    image: 20201123.jpg
+  - date: 2020.02.20
+    year: 2020
+    place: Daejeon, Korea
+    title: Commencement
+    image: 20200220.jpg
+  - date: 2019.12.17
+    year: 2019
+    place: Seoul, Korea
+    title: Dr. Yoonseok Choi received the "Excellent Thesis Award" from S-Oil & KAST
+    image: 20191217.jpg
+  - date: 2019.07.02 – 05
+    year: 2019
+    place: Ilsan Kintex, Korea
+    title: 2019 Nano Korea
+    image: 20190702.jpg
+  - date: 2019.06.16 – 21
+    year: 2019
+    place: Pyeongchang, Korea
+    title: 22nd International Conference on Solid State Ionics
+    image: 20190616.jpg
+  - date: 2019.04.10 – 12
+    year: 2019
+    place: Jeju, Korea
+    title: 2019 Spring Conference on Korean Ceramic Society
+    image: 20190410.jpg
+  - date: 2019.03.10 – 14
+    year: 2019
+    place: Miyazaki, Japan
+    title: Nonstoichiometric Compounds VII conference
+    image: 20190310.jpg
+  - date: 2019.02.15
+    year: 2019
+    place: Daejeon, Korea
+    title: Commencement & Excellent thesis awards
+    image: 20190215.jpg
+  - date: 2019.01.18 – 19
+    year: 2019
+    place: Busan, Korea
+    title: 1st Korean SOFC Symposium at BEXCO
+    image: 20190118.jpg
+  - date: 2018.11.25 – 30
+    year: 2018
+    place: Boston, USA
+    title: 2018 MRS Fall Meeting & Exhibit
+    image: 20181125.jpg
+  - date: 2018.11.05 – 08
+    year: 2018
+    place: Daejeon, Korea
+    title: The 19th Korea-Japan Students' Symposium
+    image: 20181105.jpg
+  - date: 2018.10.14 – 18
+    year: 2018
+    place: Columbus, USA
+    title: Materials Science & Technology (MS&T) 2018 "International Symposium on Defects, Transport and Related Phenomena"
+    image: 20181014.jpg
+  - date: 2018.10.01
+    year: 2018
+    place: HKUST, Hong Kong
+    title: 'Seminar: Prof. W. Jung (in Prof. F. Ciucci Lab.)'
+    image: 20181001.jpg
+  - date: 2018.09.10 – 13
+    year: 2018
+    place: Fukuoka, Japan
+    title: Solid-state Chemistry & Ionics (SCI) workshop
+    image: 20180910.jpg
+  - date: 2018.08.23
+    year: 2018
+    place: Daejeon, Korea
+    title: 'Seminar: Prof. J. T. S. Irvine (Univ. of St Andrews)'
+    image: 20180823.jpg
+  - date: 2018.07.11 – 13
+    year: 2018
+    place: Ilsan, Korea
+    title: 2018 Nano Korea
+    image: 20180711.jpg
+  - date: 2018.06.24 – 27
+    year: 2018
+    place: Beijing, China
+    title: 2018 Joint Symposium on MSE
+    image: 20180624.jpg
+  - date: 2018.06.20
+    year: 2018
+    place: Daejeon, Korea
+    title: Meeting with Prof. Sossina M. Haile (Northwestern Univ.)
+    image: 20180620.jpg
+  - date: 2018.06.13
+    year: 2018
+    place: Hongcheon, Korea
+    title: Meeting with Prof. Zongping Shao (Nanjing Tech Univ., Curtin Univ.)
+    image: 20180613.jpg
+  - date: 2018.05.15
+    year: 2018
+    place: Daejeon, Korea
+    title: Group Member Dinner
+    image: 20180515.jpg
+  - date: 2018.04.11 – 13
+    year: 2018
+    place: Changwon, Korea
+    title: 2018 Spring conference on Korean Ceramic Society
+    image: 20180411.jpg
+  - date: 2018.04.02 – 06
+    year: 2018
+    place: Phoenix, USA
+    title: 2018 MRS Spring Meeting
+    image: 20180402.jpg
+  - date: 2018.02.12
+    year: 2018
+    place: Daejeon, Korea
+    title: Song-am Future Distinguished Research Award
+    image: 20180212.jpg
+  - date: 2018.01.29 – 02.02
+    year: 2018
+    place: Fukuoka, Japan
+    title: Energy week 2018 (Kyushu university)
+    image: 20180129.jpg
+  - date: 2017.10.11 – 13
+    year: 2017
+    place: Seoul, Korea
+    title: 2017 Fall Conference on Korean Ceramic Society
+    image: 20171011.jpg
+  - date: 2017.10.09 – 10
+    year: 2017
+    place: Samcheok, Korea
+    title: 2017 Korean Hydrogen & New Energy Society
+    image: 20171009.jpg
+  - date: 2017.10.09 – 12.08
+    year: 2017
+    place: London, UK
+    title: Visiting Fuel Cell Materials Group (Imperial College London)
+    image: 20171009-2.jpg
+  - date: 2017.07.12 – 14
+    year: 2017
+    place: Leipzig, Germany
+    title: 4th KAIST-IOM workshop
+    image: 20170712.jpg
+  - date: 2017.06.18 – 23
+    year: 2017
+    place: Padua, Italy
+    title: 21st International Conference on Solid State Ionics
+    image: 20170618.jpg
+  - date: 2017.06.05 – 07
+    year: 2017
+    place: Daejeon & Jeonju, Korea
+    title: 3rd KAIST-IOM workshop
+    image: 20170605.jpg
+  - date: 2017.05.26
+    year: 2017
+    place: Seoul, Korea
+    title: 2017 Conference on Korean Hydrogen & New Energy Society
+    image: 20170526.jpg
+  - date: 2017.04.26 – 28
+    year: 2017
+    place: Changwon, Korea
+    title: 2017 Spring conference on Korean Institute of Metals and Materials
+    image: 20170426.jpg
+  - date: 2017.04.19 – 21
+    year: 2017
+    place: Gunsan, Korea
+    title: 2017 Spring conference on Korean Ceramic Society
+    image: 20170419.jpg
+  - date: 2017.04.02 – 06
+    year: 2017
+    place: San Francisco, USA
+    title: 253rd American Chemical Society (ACS) 2017 National Meeting & Exposition
+    image: 20170402.jpg
+  - date: 2017.03.08 – 10
+    year: 2017
+    place: Seoul, Korea
+    title: 10th Petite workshop
+    image: 20170308.jpg
+  - date: 2017.02.17
+    year: 2017
+    place: Daejeon, Korea
+    title: Commencement
+    image: 20170217.jpg
+  - date: 2017.01.06 – 07
+    year: 2017
+    place: Okchun, Korea
+    title: Group member outing
+    image: 20170106.jpg
+  - date: 2016.11.23 – 25
+    year: 2016
+    place: Seoul, Korea
+    title: 2016 Fall conference on Korean Ceramic Society
+    image: 20161123.jpg
+  - date: 2016.11.01 – 03
+    year: 2016
+    place: Seoul, Korea
+    title: The 17th Korea-Japan Students' Symposium
+    image: 20161101.jpg
+  - date: 2016.07.25 – 27
+    year: 2016
+    place: Leipzig, Germany
+    title: 2nd IOM-KAIST workshop
+    image: 20160725.jpg
+  - date: 2016.04.28
+    year: 2016
+    place: Gyeongju, Korea
+    title: 21th New Scientist Award
+    image: 20160428.jpg
+  - date: 2016.04.20 – 22
+    year: 2016
+    place: Busan, Korea
+    title: 2016 Spring conference on Korean Ceramic Society
+    image: 20160420.jpg
+  - date: 2016.04.13 – 14
+    year: 2016
+    place: Glasgow, UK
+    title: Fuel Cells Science and Technology 2016
+    image: 20160413.jpg
+  - date: 2016.02.26
+    year: 2016
+    place: Daejeon, Korea
+    title: 2015 Summer/Fall URP presentation
+    image: 20160226.jpg
+  - date: 2016.02.19
+    year: 2016
+    place: Daejeon, Korea
+    title: Commencement
+    image: 20160219.jpg
+  - date: 2016.02.01 – 03
+    year: 2016
+    place: Daejeon, Korea
+    title: 1st IOM-KAIST workshop
+    image: 20160201.jpg
+  - date: 2015.12.28
+    year: 2015
+    place: Busan, Korea
+    title: R&E final presentation
+    image: 20151228.jpg
+  - date: 2015.11.04 – 06
+    year: 2015
+    place: Incheon, Korea
+    title: 2015 Fall conference on Korean Ceramic Society
+    image: 20151104.jpg
+  - date: 2015.08.11 – 12
+    year: 2015
+    place: Daejeon, Korea
+    title: 1st KAIST-MIT-Technion Symposium
+    image: 20150811.jpg
+  - date: 2015.08.10
+    year: 2015
+    place: Daejeon, Korea
+    title: 'Seminar: Prof. F. Cuicci (HKUST)'
+    image: 20150810.jpg
+  - date: 2015.07.01 – 03
+    year: 2015
+    place: Seoul, Korea
+    title: 2015 Nano Korea
+    image: 20150701.jpg
+  - date: 2015.06.14 – 19
+    year: 2015
+    place: Colorado, USA
+    title: International Conference on Solid State Ionics
+    image: 20150614.jpg
+  - date: 2015.04.15 – 17
+    year: 2015
+    place: Pyeongchang, Korea
+    title: 2015 Spring conference on Korean Ceramic Society
+    image: 20150415.jpg
+  - date: 2015.02.13
+    year: 2015
+    place: Daejeon, Korea
+    title: Commencement
+    image: 20150213.jpg
+  - date: 2014.12.20
+    year: 2014
+    place: ''
+    title: Nowoo Kwak's wedding
+    image: 20141220.jpg
+  - date: 2014.11.13 – 13
+    year: 2014
+    place: Seoul, Korea
+    title: The 17th Korea-Japan Students' Symposium
+    image: 20141113.jpg
+  - date: 2014.09.21 – 23
+    year: 2014
+    place: Busan, Korea
+    title: 2014 Asian SOFC Symposium and Exhibition
+    image: 20140921.jpg
+  - date: 2014.06.02 – 04
+    year: 2014
+    place: Seoul, Korea
+    title: 2014 Nano Korea
+    image: 20140602.jpg
+  - date: 2014.04.16 – 18
+    year: 2014
+    place: Ilsan, Korea
+    title: 2014 Spring conference on Korean Ceramic Society
+    image: 20140416.jpg
+  - date: 2013.06.23 – 26
+    year: 2013
+    place: Hsinchu, Taiwan
+    title: 13th Joint Symposium on MSE for the 21st Century
+    image: 20130623.jpg
+  - date: 2013.06.02 – 07
+    year: 2013
+    place: Kyoto, Japan
+    title: 19th International conference on Solid State Ionics
+    image: 20130602.jpg

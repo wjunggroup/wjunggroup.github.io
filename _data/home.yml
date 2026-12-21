@@ -1,0 +1,27 @@
+# =====================================================================
+#  Home 페이지 데이터 파일
+#  (맨 위 슬라이드는 _data/research.yml, 최신 소식/논문은 news.yml, publications.yml 에서 자동으로 가져옵니다)
+# =====================================================================
+heading: WooChul Jung's group
+intro: >-
+  Energy conversion and storage techniques play a critical role in a carbon-neutral, sustainable energy future.
+  Our research focuses on developing emerging materials for energy applications. More specifically, the main goal
+  of our research activities is to understand the reactions that occur at the interfaces between ionic solids
+  (oxides in particular) and gases and thereby to improve the reaction kinetics for applications in chemical and
+  electrochemical catalysis, such as fuel cells, electrolyzers, hydrocarbon reformers, and sensors. We pursue
+  multidisciplinary approaches, spanning over electrochemistry, solid state electronics and ionics, surface
+  science, catalysis, and micro/nano-fabrication.
+group_photo: group-photo.jpg
+group_photo_caption: SEML members, October 2025
+
+interests:
+  - title: Fuel cell
+    image: fuel-cell.jpg
+  - title: Fuel conversion
+    image: fuel-conversion.jpg
+  - title: Electrolysis
+    image: electrolysis.jpg
+
+# Home 에 보여줄 최신 소식 / 논문 개수
+news_count: 5
+papers_count: 4

@@ -1,0 +1,32 @@
+---
+layout: default
+title: Contact
+banner_title: Contact
+banner_sub: Visit · Call · Email
+permalink: /contact/
+---
+{% comment %} Contact 페이지 틀. 내용은 _data/lab.yml 에서 가져옵니다. {% endcomment %}
+{% assign lab = site.data.lab %}
+<main class="container page-body">
+  <div class="contact-grid">
+    <section class="contact-card">
+      <h2 class="sub-title">Address</h2>
+      <p>{{ lab.address }}</p>
+      <p class="muted">{{ lab.address_ko }}</p>
+      <h2 class="sub-title">Phone</h2>
+      <p><a href="tel:+82-2-880-8320">{{ lab.phone }}</a></p>
+      <h2 class="sub-title">Email</h2>
+      <ul class="contact-list">
+        <li><a href="mailto:{{ lab.professor_email }}">{{ lab.professor_email }}</a> <span class="muted">Prof. WooChul Jung</span></li>
+        <li><a href="mailto:{{ lab.student_rep_email }}">{{ lab.student_rep_email }}</a> <span class="muted">Student representative ({{ lab.student_rep_name }})</span></li>
+      </ul>
+      <p class="contact-maplinks">
+        <a class="pub-link" href="{{ lab.map_naver }}" target="_blank" rel="noopener">Naver Map <span aria-hidden="true">↗</span></a>
+        <a class="pub-link" href="https://www.google.com/maps/search/?api=1&query={{ lab.map_query | url_encode }}" target="_blank" rel="noopener">Google Maps <span aria-hidden="true">↗</span></a>
+      </p>
+    </section>
+    <section class="contact-map">
+      <iframe title="Map: {{ lab.map_query }}" src="https://www.google.com/maps?q={{ lab.map_query | url_encode }}&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+  </div>
+</main>

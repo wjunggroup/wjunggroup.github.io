@@ -1,0 +1,11 @@
+# 연구실 연락처 정보 (Contact 페이지와 모든 페이지 맨 아래에 표시)
+address: "#301, Research Institute of Advanced Materials (Bldg. 131), 1, Gwanak-ro, Gwanak-gu, Seoul 08826, Republic of Korea"
+address_ko: "(우) 08826 서울특별시 관악구 관악로 1 서울대학교 신소재공동연구소(131동) 301호"
+address_short: "#301 & #404, Bldg. 131, Seoul National University"
+phone: 02) 880-8320
+professor_email: wcjung@snu.ac.kr
+student_rep_name: Seungwoo Roh
+student_rep_email: peter502@snu.ac.kr
+map_naver: https://naver.me/FVPO620p
+# 지도 검색어 (Contact 페이지 지도에 사용)
+map_query: "Seoul National University Building 131"

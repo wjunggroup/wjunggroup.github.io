@@ -1,0 +1,45 @@
+---
+layout: default
+title: Photo
+banner_title: Photo
+banner_sub: Conferences · Events · Lab Life
+permalink: /photo/
+---
+{% comment %} Photo 페이지 틀. 내용은 _data/photos.yml 에서 가져옵니다. {% endcomment %}
+{% assign events = site.data.photos.events %}
+<main class="container page-body">
+  {% assign ys = "" %}{% for e in events %}{% assign y = e.year | append: "" %}{% unless ys contains y %}{% assign ys = ys | append: y | append: "," %}{% endunless %}{% endfor %}
+  {% assign years = ys | split: "," | sort | reverse %}
+  <nav class="chips" aria-label="Years">
+    {% for y in years %}<a href="#y{{ y }}" class="chip{% if forloop.first %} chip-active{% endif %}">{{ y }}</a>{% endfor %}
+  </nav>
+
+  {% for y in years %}
+  <section id="y{{ y }}" class="group">
+    <h2 class="section-title">{{ y }}</h2>
+    <div class="photo-grid">
+      {% for e in events %}{% assign ey = e.year | append: "" %}{% if ey == y %}
+      <figure class="photo">
+        <button type="button" class="photo-open" data-full="{{ '/images/photo/' | append: e.image | relative_url }}" data-caption="{{ e.title }} · {{ e.date }}, {{ e.place }}" aria-label="Enlarge photo: {{ e.title }}">
+          <img src="{{ '/images/photo/' | append: e.image | relative_url }}" alt="{{ e.title }}" loading="lazy">
+        </button>
+        <figcaption>
+          <span class="photo-title">{{ e.title }}</span>
+          <span class="muted">{{ e.date }} · {{ e.place }}</span>
+        </figcaption>
+      </figure>
+      {% endif %}{% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</main>
+
+<dialog class="lightbox" aria-label="Photo viewer">
+  <button type="button" class="lb-close" aria-label="Close"><span aria-hidden="true">✕</span></button>
+  <button type="button" class="lb-nav lb-prev" aria-label="Previous photo"><span aria-hidden="true">←</span></button>
+  <figure>
+    <img src="" alt="">
+    <figcaption></figcaption>
+  </figure>
+  <button type="button" class="lb-nav lb-next" aria-label="Next photo"><span aria-hidden="true">→</span></button>
+</dialog>

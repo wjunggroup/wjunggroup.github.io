@@ -15,15 +15,15 @@ baseurl: ""
 banner_style: photo
 banner_image: banner-gate.jpg
 
-# 상단 메뉴 (아직 없는 페이지는 지금 사이트 주소로 연결해 둠)
+# 상단 메뉴 (순서대로 표시)
 nav:
-  - { label: Home, url: "https://www.wjunggroup.com/" }
-  - { label: Research, url: "https://www.wjunggroup.com/research" }
+  - { label: Home, url: "/" }
+  - { label: Research, url: "/research/" }
   - { label: People, url: "/people/" }
-  - { label: News, url: "https://www.wjunggroup.com/news" }
-  - { label: Publications, url: "https://www.wjunggroup.com/publications" }
-  - { label: Photo, url: "https://www.wjunggroup.com/photo" }
-  - { label: Contact, url: "https://www.wjunggroup.com/contact" }
+  - { label: News, url: "/news/" }
+  - { label: Publications, url: "/publications/" }
+  - { label: Photo, url: "/photo/" }
+  - { label: Contact, url: "/contact/" }
 
 exclude:
   - README.md

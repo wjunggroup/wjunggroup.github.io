@@ -1,0 +1,396 @@
+# =====================================================================
+#  News 데이터 파일
+#  새 소식은 맨 위에 추가하세요. 위에서부터 최신순으로 화면에 나옵니다.
+#  Home 페이지에는 맨 위 5개가 자동으로 표시됩니다.
+#
+#  예시 (복사해서 맨 위 "items:" 바로 아래에 붙여넣기):
+#  - date: "2027.03.02"
+#    text: "Gildong Hong joined our group. Welcome!"
+#
+#  규칙: date 와 text 는 큰따옴표로 감싸세요. 들여쓰기는 스페이스 2칸.
+# =====================================================================
+items:
+  - date: 2026.07.28
+    text: Dr. DongHwan Oh has embarked on his new research journey at Professor Milliron’s group, University of Michigan. We wish him the best of luck!
+  - date: 2026.04.30
+    text: Prof. WooChul Jung has awarded the Third Prize, Best Paper Award - Electronic Materials Letters at 2026 Spring Conference of Korean Institute of Metals and Materials. Congratulations!
+  - date: 2026.04.01
+    text: Dr. Yong Beom Kim has embarked on his new research journey at KIST. We wish him the best of luck!
+  - date: 2026.03.02
+    text: Mingyo, Jinhong, and Yejin joined our group. Welcome!
+  - date: 2025.11.17
+    text: Dr. Hyunseung Kim has embarked on his new research journey. He has joined Professor Su Pei-Chen group at Nanyang Technological University (Singapore). We wish him the best of luck!
+  - date: 2025.10.17
+    text: Prof. Woochul Jung has awarded the Academic Contribution Award from Korea Ceramic Conference Society. Congratulations!
+  - date: 2025.09.01
+    text: Jin Hyeong, Hyunho, Hyoshin, and O-Jung joined our group. Welcome!
+  - date: 2025.08.27
+    text: Dr. SungHyun Jeon has embarked on his new research journey. He has joined Professor Barnett's group at Northwestern University. We wish him the best of luck!
+  - date: 2025.08.08
+    text: Dr. Mingzhuang has been selected as a Youth Editorial Board Member of Nano-Micro Letters! Congratulations!
+  - date: 2025.07.03
+    text: Jeong Jin Lee has successfully finished her two years of master course and joined Samsung Electronics. We wish Jeong Jin the best of luck.
+  - date: 2025.04.16-18
+    text: Prof. Jung, Hyunseung Kim, Sejong Ahn, Seongwoo Nam, Hyeon-min Yu, Jeongah Lee, Sewoong Lee, Seungwoo Roh, San Kwak, Jeong Jin Lee and Hyungseok Moon attended the 2025 Spring Conference on Korean Ceramic Society at Yeosu. Prof. Jung, S. Nam, S. Ahn, S. Lee and J.J. Lee delivered oral presentations. H. Kim, S. Nam, S. Ahn, J. Lee, H. Yu, S. Roh, and H. Moon held poster presentations. S. Nam awarded the 양송연구원상 우수상, S. Lee awarded the KCerS 우수발표상, and S. Roh awarded the 삼성전기 우수포스터상. Congratulations!
+  - date: 2025.02.17
+    text: San Kwak joined our group. Welcome!
+  - date: 2024.12.12
+    text: Sejong Ahn completed his Ph.D. defense. Congratulations!
+  - date: 2024.11.20
+    text: Sejong Ahn received 2024 KAIST Graduate Student Outstanding Paper Award (2024 KAIST 대학원생 우수논문상). Congratulations!
+  - date: 2024.11.13
+    text: Dr. Hyunseung Kim and Dr. SungHyun Jeon attended GHUB Symposium held at GIST, Gwangju. Dr. Jeon delivered a poster presentation.
+  - date: 2024.11.03-07
+    text: Prof. Jung, Yeongtaek Hong, Seungwoo Roh, and Sewoong Lee attended the 2024 Mixed Conducting and Nonstoichiometric Compounds VIII at Tainan, Taiwan. Prof. Jung delivered an oral presentations and the students held poster presentations.
+  - date: 2024.10.16-18
+    text: Prof. Jung, Yong Beom Kim, Seongwoo Nam, Yeongtaek Hong, and Jeong Jin Lee attended the 2024 Fall Conference on Korean Ceramic Society at Seoul. Prof. Jung, S. Nam, and Y. Hong delivered oral presentations. Y. B. Kim and J. J. Lee held poster presentations. Y. B. Kim and S. Nam awarded the KCerS best poster awards and 양송연구원상, respectively.
+  - date: 2024.10.16-18
+    text: Sewoong Lee and HyeonMin Yu attended 2024 KIChE Fall Meeting and International Symposium held in Busan. They delivered poster presentations.
+  - date: 2024.10.06-11
+    text: Dr. Hyunseung Kim, Dr, SungHyun Jeon, and Chang Hyun Kim attended ECS PRiME 2024 held in Hawaii. They delivered oral presentations.
+  - date: 2024.09.02
+    text: Hyungseok Moon joined our group. Welcome!
+  - date: 2024.08.01
+    text: Our group is now starting a new phase at Seoul National University!
+  - date: 2024.07.31
+    text: Dr. Jinwook Kim has embarked on his new research journey. He has joined Professor Haile's research group at Northwestern University. We wish Dr. Kim the best of luck.
+  - date: 2024.07.06
+    text: The first Homecoming Day of SEML was held with 15 current students, 16 alumni, and Prof. WooChul Jung in attendance. Representing the current students, SungHyun Jeon and Yeongtaek Hong gave presentations, while Ms. Ahreum Jang, Dr. Sanghoon Ji, Dr. Jun Kyu Kim, and Prof. Siwon Lee spoke on behalf of the alumni. A special appreciation plaque was presented to Prof. WooChul Jung.
+  - date: 2024.06.14
+    text: Yong Beom Kim completed his Ph.D. defense. Congratulations!
+  - date: 2024.06.11
+    text: Seongwoo Nam completed his Ph.D. defense. Congratulations!
+  - date: 2024.06.10
+    text: Uisik Kim completed his Ph.D. defense. WonJeong Yu, Se Woong Lee, and Seungwoo Roh completed his M.S. defense. Congratulations!
+  - date: 2024.06.07
+    text: DongHwan Oh completed his Ph.D. defense. Congratulations!
+  - date: 2024.06.05
+    text: SungHyun Jeon completed his Ph.D. defense. Congratulations!
+  - date: 2024.04.29-30
+    text: DongHwan Oh and Seungwoo Roh attended 2024 Spring Conference of the Korean Sensors Society at Daejeon. They held poster presentations.
+  - date: 2024.04.17-19
+    text: Seongwoo Nam, Hyeon-Min Yu, and Jeongah Lee attended 2024 Spring Conference on Korea Hyudrogen and New Energy Society at Jeju island. S. Nam delivered an oral presentation while H.-M. Yu and J. Lee held poster presentations. S. Nam and J. Lee were awarded! Congratulations!
+  - date: 2024.04.17-19
+    text: Prof. Jung, Jinwook Kim, Hyunseung Kim, SungHyun Jeon, DongHwan Oh, Se Woong Lee, and Seungwoo Roh attended the 2024 Spring Conference on Korean Ceramic Society at Busan. Prof. Jung, J. Kim, H. Kim, S. Jeon, D. Oh, and S. Roh delivered oral presentations and S. W. Lee held a poster presentation. H. Kim and S. W. Lee were awarded! Congratulations!
+  - date: 2024.02.16
+    text: Hyunseung Kim, Hyunduck Shin, Jiyoun Kim graduated from the doctoral course. Yeongtaek Hong, Jeongah Lee graduated from the master's course. Congratulations!
+  - date: 2024.01.16
+    text: Hyunseung Kim, Sejong Ahn, Chang Hyun Kim, DongHwan Oh, and SungHyun Jeon received BK21 FOUR Excellent Research Prize from the Department of Materials Science and Engineering, KAIST. Congratulations!
+  - date: 2023.12.12
+    text: Hyunduck Shin completed his Ph.D. defense. Yeongtaek Hong and Jeongah Lee completed their M.S. defense. Congratulations!
+  - date: 2023.12.11
+    text: Jiyoun Kim completed her Ph.D. defense. Congratulations!
+  - date: 2023.11.21
+    text: Hyunseung Kim completed his Ph.D. defense. Congratulations!
+  - date: 2023.11.22-24
+    text: Won Jeong Yu, Se Woong Lee and Seungwoo Roh attended the 2023 22nd Japan-Korea students' symposium in Tohoku university, Sendai, Japan
+  - date: 2023.11.20
+    text: Dr. Jinwook Kim was honored with the Researcher of the Year Award, and SungHyun Jeon received the Excellent Paper Award from the Global Research and Development Centers (GRDC) and Global HUB Centers (GHUB), respectively.
+  - date: 2023.11.01-03
+    text: Yong Beom Kim, Chang Hyun Kim and Jeong Jin Lee attended the 2023 Fall Conference on Korean Electrochemical Society.
+  - date: 2023.10.18-20
+    text: Prof. Jung, Hyunseung Kim, Seonggon Han, Yeongtaek Hong, Se Woong Lee and Seungwoo Roh attended the 2023 Fall Conference on Korean Ceramic Society.
+  - date: 2023.10.10
+    text: Dr. Mingzhuang Liang joined our group as a post-doctoral fellow. Welcome!
+  - date: 2023.09.08
+    text: Hyunseung Kim and Jeongah Lee had presentations on Nano Research Campus. Both of them received excellent presentation awards. Congratulations!
+  - date: 2023.08.28
+    text: Seonggon Han and HyeonMin Yu joined our group as a doctoral candidate. Jeong Jin Lee joined our group as a master's candidate. Welcome!
+  - date: 2023.07.11-07.12
+    text: Prof. WooChul Jung, Dr. Jinwook Kim, Hyunseung Kim, SungHyun Jeon, Sejong Ahn, Seongwoo Nam, Yeongtaek Hong, Wonjeong Yu, Se Woong Lee, and Seungwoo Roh attended the 2nd Korean SOC Symposium held in Sejong. Prof. Jung received Excellent Academic Award. Dr. Kim and S. Nam received poster presentation awards. Congratulations!
+  - date: 2023.05.28-06.02
+    text: Prof. WooChul Jung, Dr. Hainan Sun, Seongwoo Nam, and Yeongtaek Hong attended the 243rd ECS Meeting with the 18th International Symposium on Solid Oxide Fuel Cells (SOFC-XVIII) held in Boston. Prof. WooChul Jung, S. Nam, and Y. Hong gave oral presentations and Dr. Hainan Sun delivered a poster presentation.
+  - date: 2023.05.26
+    text: Prof. WooChul Jung, Dr. Hainan Sun, Seongwoo Nam, and Yeongtaek Hong attended "Harry L. Tuller Symposium" held in Massachusetts Institute of Technology (MIT). Prof. WooChul Jung delivered an oral presentation.
+  - date: 2023.04.12-14
+    text: Prof. WooChul Jung, SungHyun Jeon, DongHwan Oh, Seongwoo Nam, Yeongtaek Hong, and Wonjeong Yu attended the 2023 Spring Meeting of the Korean Ceramic Society held in Jeju. S. Jeon and S. Nam delivered oral presentations and D. Oh, Y. Hong, and W. Yu delivered poster presentations. Y. Hong and W. Yu received 양송 best poster awards and KcerS best poster award, respectively.
+  - date: 2023.02.27
+    text: Se Woong Lee and Seungwoo Roh joined our group as master's candidates, Chang Hyun Kim joined as co-advised Ph.D's candidates. Welcome!
+  - date: 2023.02.17
+    text: Sangwoo Kim, Jinwook Kim, and Seunghyun Kim graduated from the doctoral course and Seongwoo Nam graduated from the master's course. Congratulations!
+  - date: 2023.01.26
+    text: Our group was selected as a "2022 Excellent Laboratory for Safety Management", organized by the Ministry of Science and ICT. Prof. Jung was awarded the Minister's prize, and our group recieved a certificate. Congratulations! Thanks to the professor and all the students, especially DongHwan Oh, for taking good care of it.
+  - date: 2023.01.22-27
+    text: Prof. WooChul gave an invited talk at 47th International Conference and Expo on Advanced Ceramics and Composites (ICACC2023), Daytona Beach, US.
+  - date: 2023.01.15
+    text: Prof. Hainan has been appointed as a young advisory board member of "InfoMat (Wiley)" during 2023.01.15 -2025.01.15. Congratulations!
+  - date: 2023.01.13-19
+    text: Research workshop was held with Prof. Christodoulos Chatzichristodoulou’s group (DTU, Denmark) and Prof. Simone Mascotto's group (UHH, Germany). Prof. WooChul Jung, Seunghyun Kim, SungHyun Jeon, DongHwan Oh, and Yong Beom Kim participated in the research discussion and all students gave talks.
+  - date: 2023.01.01
+    text: Dr. Hainan Sun was appointed as a research professor.
+  - date: 2022.12.13
+    text: Seongwoo Nam completed his M.S. defense. Congratulations!
+  - date: 2022.12.08
+    text: Jinwook Kim completed his Ph.D. defense. Congratulations!
+  - date: 2022.12.05
+    text: Seunghyun Kim completed her Ph.D. defense. Congratulations!
+  - date: 2022.12.01
+    text: Sangwoo Kim completed his Ph.D. defense. Congratulations!
+  - date: 2022.11.16-19
+    text: Prof. WooChul Jung, Hyunseung Kim, SungHyun Jeon, Seongwoo Nam, Yeongtaek Hong, and Jeongah Lee attended the 21st Korea-Japan Students' Symposium held in Seoul National University. H. Kim and S. Jeon gave poster presentations and the others delivered oral presentations.
+  - date: 2022.10.30
+    text: Dr. Hainan has been appointed as a youth editorial board member of "Advanced Powder Materials (ScienceDirect)" during 2022.10-2023.12 Congratulations!
+  - date: 2022.10.26-28
+    text: Prof. WooChul Jung, Dr. Hainan Sun, Jinwook Kim, SungHyun Jeon, Yeongtaek Hong, and Wonjeong Yu attended the 2022 Fall Conference on Korean Ceramic Society. Dr. H. Sun and J. Kim delivered oral presentations and S. Jeon and Y. Hong delivered a poster presentation. S. Jeon and Y. Hong received KcerS best poster award and 양송 best poster awards, respectively.
+  - date: 2022.09.12
+    text: Fabian Luca Buchauer from DTU joined our group as a visiting student. Welcome!
+  - date: 2022.08.29
+    text: Wonjeong Yu joined our group as a master's candidate. Welcome!
+  - date: 2022.07.22
+    text: Prof. WooChul Jung was elected as an ISSI councilor of Asian & Oceania branch. Congratulations!
+  - date: 2022.07.18-22
+    text: Prof. WooChul Jung, Prof. Nikolai Tsvetkov, Seung Jin Jeong, Seunghyun Kim, Jinwook Kim, Hyunseung Kim, SungHyun Jeon, and DongHwan Oh attened 23rd International Conference on Solid State Ionics. Prof. Jung gave an oral presentation as a keynote speaker while all the other members also gave oral presentations. Our alumni, Dr. Yoonseok Choi and Dr. Han Gil Seo also gave oral presentations.
+  - date: 2022.07.06-08
+    text: Hyunseung Kim, SungHyun Jeon, DongHwan Oh, Yeongtaek Hong, and Jeongah Lee attended the 2022 Nano Korea Symposium at KINTEX, Goyang. D. Oh gave an oral presentations and others held poster presentations.
+  - date: 2022.07.01-02
+    text: Prof. WooChul Jung, Jinwook Kim, Hyunseung Kim, SungHyun Jeon, DongHwan Oh, Sejong An, and Yeongtaek Hong attended the in Haeundae, Busan. H. Kim, S. Jeon, D. Oh, and Y. Hong delivered oral presentations and others delivered poster presentations.
+  - date: 2022.04.13-15
+    text: Prof. Hyunseung Kim, SungHyun Jeon, DongHwan Oh, Seongwoo Nam, Yeongtaek Hong, and Jeongah Lee attended the 2022 Spring Conference on Korean Ceramic Society. Hyunseung Kim, SungHyun Jeon, and DongHwan Oh delivered oral presentations and Seongwoo Nam delivered a poster presentation. DongHwan Oh received 양송우수연구원상. Congratulations!
+  - date: 2022.03.23-05.13
+    text: Sangwoo Kim visited Denmark Technical University (DTU) for 2 months for international research collaboration. (prof. Christos group)
+  - date: 2022.02.28
+    text: Dr. Jun Hyuk Kim, an alumnus of our lab, was appointed as a professor at Hongik University. Dr. Jun Kyu Kim, an alumnus of our lab, was appointed a researcher at Samsung Advanced Institute of Technology (SAIT). Congratulations Prof. Kim and Dr. Kim!
+  - date: 2022.02.28
+    text: Yeongtaek Hong and Jeongah Lee joined our group. Welcome!
+  - date: 2022.02.26
+    text: Jun Kyu Kim graduated from the doctoral course and Sejong Ahn and Yong Beon Kim graduated from the master's course. Congratulations!
+  - date: 2022.02.23
+    text: Ms. NamHee Kim joined our group as a staff. Welcome!
+  - date: 2022.02.16
+    text: Jun Kyu Kim was awarded the Changhyun Creative Award (창현창의상) as a representative of the graduates at KAIST’s 51st-anniversary ceremony.
+  - date: 2021.12.28
+    text: Dr. Siwon Lee and Prof. WooChul Jung published a paper on Chem about the development of catalyst platform using 3D electron-tomography through collaboration with Prof. Kang Taek Lee of KAIST and Prof. Hyun You Kim of Chungnam National University. It was reported on the KAIST website news. [click]
+  - date: 2021.12.13
+    text: Sejong Ahn and Yong Beom Kim completed their M.S. defenses. Congratulations!
+  - date: 2021.11.15
+    text: Jun Kyu Kim completed his Ph.D. defense. Congratulations!
+  - date: 2021.11.07-09
+    text: Jinwook Kim, Hyunseung Kim, SungHyun Jeon, Sejong An, Seongwoo Nam, and Dr. Jun Hyuk Kim attended Asian SOFC symposium. Jinwook Kim and Dr. Jun Hyuk Kim delivered oral presentations and the others gave poster presentations.
+  - date: 2021.11.03-05
+    text: Seunghyun Kim, Jinwook Kim, Hyunseung Kim, DongHwan Oh, and Seongwoo Nam attended the 2021 Fall Conference on Korean Ceramic Society. Seunghyun Kim delivered an oral presentation and received PACRIM award. Jinwook Kim and DongHwan Oh received 양송 poster awards, and Hyunseung Kim and Seongwoo Nam received KCerS best poster awards. Congratulations!
+  - date: 2021.10.20-22
+    text: Yong Beom Kim, SungHyun Jeon, Sangwoo Kim, and Dr. Jongsu Seo attended the 2021 Fall Conference on Korean Hydrogen and New Energy Society. Sangwoo Kim delivered an oral presentation and received best presentation award. Congratulations!
+  - date: 2021.06.16-18
+    text: Hyunseung Kim and DongHwan Oh attended the 2021 Spring Conference on Korean Ceramic Society. Hyunseung Kim delivered an oral presentation and received Samsung Electro-Mechanics Ceramist award. DongHwan Oh held a poster presentation and received KCerS poster award. Congratulations!
+  - date: 2021.05.27-28
+    text: Prof. WooChul Jung and Sangwoo Kim attended The Korean Hydrogen & New Energy Society. Prof. Jung delivered an oral presentation and S. Kim gave a poster presentation.
+  - date: 2021.05.03
+    text: Ms. Jaelim Oh, a new staff, joined our group. Welcome!
+  - date: 2021.03.08
+    text: Seongwoo Nam and Dr. Jongsu Seo joined our group as a master's candidate and a postdoctoral fellow respectively. Welcome!
+  - date: 2021.03.02
+    text: Dr. Bonjae Koo, an alumnus of our lab, was appointed as a professor at Sungshin Women's University. Congratulations Prof. Koo!
+  - date: 2021.02.26
+    text: Jongsu Seo graduated from the doctoral course and SungHyun Jeon, DongHwan Oh graduated from the master's course. Congratulations!
+  - date: 2020.12.16
+    text: SungHyun Jeon and DongHwan Oh completed their M.S. defenses. Congratulations!
+  - date: 2020.12.02
+    text: Jongsu Seo completed his Ph.D. defense. Congratulations!
+  - date: 2020.11.24
+    text: Jun Kyu Kim and Prof. WooChul Jung published a paper on Advanced Materials as a sensor research using ex-solution through collaboration with Prof. Il-Doo Kim of KAIST , Prof. Jeong Woo Han of POSTECH, and Prof. Bong Joong Kim of GIST, and 23 media reports including Yonhap News, KAIST website. [click]
+  - date: 2020.11.23-25
+    text: Prof. Jung and 8 students attended the 2020 Fall Conference on Korean Ceramic Society in DCC. Prof. Jung delivered a invited speech "Nucleation and Growth Kinetics of Ex-solution Particles Formed on Complex Oxide Surfaces", S. Jeong, SH Jeon and DH. Oh gave oral presentations, and the others held poster presentations. Prof. Jung received the Young ceramist award. DH. Oh received the oral presentation award "Samsung Electro-Mechanics Ceramist Award" and Seunghyun Kim, Sangwoo Kim, Hyunseung Kim and Yong Beom Kim received 양송 poster award. Congratulations!
+  - date: 2020.11.01
+    text: Dr. Hainan Sun joined our group as a post-doctoral fellow. Welcome!
+  - date: 2020.09.01
+    text: Dr. Nikolai Tsvekov joined our group as a research assistant professor. Dr. Bonjae Koo joined our group as a post-doctoral fellow. Uisik Kim joined our group. Welcome all!
+  - date: 2020.07.06-09
+    text: Prof. Jung, Jongsu Seo, Seunghyun Kim, Hyunseung Kim, SungHyun Jeon, and DongHwan Oh attended the 2020 Spring Online Conference on Korean Ceramic Society. H. Kim gave oral presentation, and the others held poster presentations. SH. Jeon and DH. Oh received 양송 poster award. Congratulations!
+  - date: 2020.06.30
+    text: Prof. Jung, Jeong Hwan Kim and Jongsu Seo published an article on CERAMIST under the title of "Control of solid oxide fuel cell ceramic interfaces via atomic layer deposition". Prof. Jung also published an article on CERAMIST with Jun Hyuk Kim and Jun Kyu Kim under the title of "Development and application of ex-solution nanocatalyst".
+  - date: 2020.04.30
+    text: GEnKO workshop with Prof. Simone Mascotto's group (UHH, Germany) was held online. Prof. Jung, Dr. Jun Hyuk Kim, Siwon Lee, Jun Kyu Kim, Seunghyun Kim, and Sangwoo Kim participated in the research discussion and students and Dr. Jun Hyuk Kim gave a talk.
+  - date: 2020.03.19
+    text: Hyunduck Shin, Sejong Ahn, and Yong Beom Kim joined our group. Welcome!
+  - date: 2020.02.24
+    text: Siwon Lee's study on Pt single-atom catalyst for automotive exhaust gas purification was introduced to the press. [click]
+  - date: 2020.02.21
+    text: Han Gil Seo received the "Excellent Thesis Award" from the department of materials science and engineering, KAIST. Congratulations!
+  - date: 2019.12.17
+    text: Dr. Yoonseok Choi received the "Excellent Thesis Award" from S-Oil & Korean Academy of Science and Technology (KAST).
+  - date: 2019.12.16
+    text: Hyunseung Kim completed his M.S. defense. Congratulations!
+  - date: 2019.11.13-15
+    text: Prof. Jung, Jongsu Seo, Jun Kyu Kim, Hyunseung Kim, SungHyun Jeon, and DongHwan Oh attended the 2019 Fall Conference on Korean Ceramic Society. Prof. Jung delivered a keynote speech "Design Principle of a High Performance Fuel Cell Electrode", J. Seo and J. K. Kim gave oral presentations, and the others held poster presentations. J. Seo received the oral presentation award and DH. Oh received 양송 poster award. Congratulations!
+  - date: 2019.11.06-08
+    text: 'Prof. Jung gave an invited talk "A measure of Metal-Oxide Interfaces for Catalysts and Renewable Energy" at [Nature Conference] 2D materials: Visions of Future Research Applications, Xi''an, China.'
+  - date: 2019.11.05-09
+    text: Prof. Jung, Jinwook Kim, Sangwoo Kim, Hyunseung Kim, and DongHwan Oh attended the 20th Japan-Korea Students' Symposium. The students gave oral presentations. Hyunseung Kim received the Excellence Award. Congratulations!
+  - date: 2019.10.19-22
+    text: Dr. Jun Hyuk Kim attended the 11th Petite Workshop on the Defect-chemical Nature of Solids held at Sommaroy, Norway.
+  - date: 2019.10.15
+    text: Han Gil Seo completed his Ph.D. defense and joined prof. Harry L. Tuller's group in Messachusetts Institute of Technology (MIT) as a post-doctoral course. Congratulations!
+  - date: 2019.08.06
+    text: Yuto Tomura from Tohoku university, Japan, started the visiting program. Welcome!
+  - date: 2019.07.15-19
+    text: Prof. Jung, Han Gil Seo, and Jongsu Seo attended the 9th International Conference on Electroceramics (ICE 2019) at Ecole Polytechnique Federale de Lausanne, Switzerland. H. G. Seo and J. Seo gave oral presentations.
+  - date: 2019.07.03
+    text: Prof. Jung was awarded the Minister's prize from the Ministry of Science and ICT. Congratulations!
+  - date: 2019.07.02-05
+    text: Prof. Jung, Dr. Dae-Kwang Lim, Siwon Lee, Jiyoun Kim, Seunghyun Kim, Jinwook Kim, Sangwoo Kim, and Hyunseung Kim attended the 2019 Nano Korea Symposium. Prof. Jung and Siwon Lee gave oral presentations and others held poster presentations. Sangwoo Kim received the bronze award for the poster presentation. Congratulations!
+  - date: 2019.06.16-21
+    text: The whole group attended the 22nd International Conference on Solid State Ionics. Prof. Jung, Dr. Yoonseok Choi and Jun Kyu Kim held oral presentations and the others gave poster presentations.
+  - date: 2019.04.10-12
+    text: Prof. Jung, Dr. Yoonseok Choi, JeongDo Yoo, Jongsu Seo, Seunghyun Kim, Jinwook Kim, and Hyunseung Kim attended the 2019 Spring Conference on Korean Ceramic Society. Dr. Choi held an oral presentation and other students gave poster presentations. Yoo received the 양송 poster award and J. Kim received the SOFC session best poster award. Congratulations!
+  - date: 2019.03.10-14
+    text: Prof. Jung, Jongsu Seo, and Seung Jin Jeong attended the Nonstoichiometric Compounds VII conference held at Miyazaki, Japan. They gave oral presentations.
+  - date: 2019.03.04
+    text: Dr. Jun Hyuk Kim joined our group as a post-doctoral fellow. Welcome!
+  - date: 2019.03.01
+    text: Dr. Yoonseok Choi joined our group as a post-doctoral fellow. Welcome!
+  - date: 2019.02.28
+    text: SungHyun Jeon and DongHwan Oh joined our group. Welcome!
+  - date: 2019.02.15
+    text: Yoonseok Choi, Bonjae Koo graduated from the doctoral course and Seunghyun Kim, Jinwook Kim graduated from the master's course. Choi and Koo received the excellent thesis awards from Korea Institute of Materials Science and from the department, respectively. Congratulations!
+  - date: 2019.01.27-02.01
+    text: Jun Kyu Kim attended the Energy Week 2019 held in Kyushu university, Japan. He held a poster presentation.
+  - date: 2019.01.18-19
+    text: Our group attended the 1st Korean SOFC Symposium held at Bexco, Busan. Yoonseok Choi held an oral presentation and Jongsu Seo, Jinwook Kim, Seunghyun Kim gave poster presentations. Choi received the Young Scientist Award and Seo received the Excellent Poster Award. Congratulations!
+  - date: 2018.11.25-30
+    text: Prof. Jung, Dr. Bonjae Koo, Yoonseok Choi, Han Gil Seo, and Jun Kyu Kim attended the 2018 MRS Fall Meeting & Exhibit at Boston, US. Dr. Koo, Choi, Seo, and Kim participated in poster presentation and Choi was nominated the excellent poster presentation award. Congratulations!
+  - date: 2018.11.19
+    text: Yoonseok Choi completed his Ph.D. defense. Congratulations!
+  - date: 2018.11.14-16
+    text: Dr. Bonjae Koo held an oral presentation at the 2018 Fall Conference on Korean Ceramic Society.
+  - date: 2018.11.05-08
+    text: Hyunseung Kim received the best oral presentation award in the 19th Korea-Japan Students' Symposium. Congratulations!
+  - date: 2018.10.21
+    text: Dr. Dae-Kwang Lim joined our group as a post-doctoral fellow. Welcome!
+  - date: 2018.09.10-13
+    text: Prof. Jung, Han Gil Seo, Jun Kyu Kim, Sangwoo Kim attended the Solid-State Chemistry & Ionics (SCI) Workshop held in Fukuoka, Japan. They held poster presentations.
+  - date: 2018.07.19
+    text: The solid oxide fuel cell electrode reactivity enhancement technology developed by our laboratory was presented to foreign press and a total of 21 articles to domestic press. [click]
+  - date: 2018.07.11-13
+    text: Yoonseok Choi and JeongDo Yoo attended the 2018 Nano Korea Symposium. Choi held an oral presentation and Yoo gave a poster presentation. Yoo received Silver Metal for Best Poster Award. Congratulations!
+  - date: 2018.06.24-27
+    text: Seunghyun Kim held a poster presentation in the 2018 Join Symposium on MSE (Beijing, China).
+  - date: 2017.06.18-20
+    text: KAIST-Northwestern Univ. Workshop was held in KAIST, Daejeon. Prof. Sossina M. Haile visited us.
+  - date: 2018.05.28
+    text: NoWoo Kwak completed his Ph.D. defense. Congratulations!
+  - date: 2018.05.21
+    text: Bonjae Koo completed his Ph.D. defense. Congratulations!
+  - date: 2018.04.11-13
+    text: Prof. Jung, Han Gil Seo, Jongsu Seo, Seung Jin Jeong, Jun Kyu Kim, Seunghyun Kim and Jinwook Kim attended the 2018 Spring Conference on Korean Ceramic Society. H.G. Seo, J. Seo and J. K. Kim held oral presentations. S. Kim and J. Kim gave poster presentations. J. Seo received a second prize for the oral presentation and S. Kim received the best poster award for Superstar SOFC season 3. Congratulations!
+  - date: 2018.04.10
+    text: Jinwook Kim was selected for the "KAIST 공과대학 석·박사 모험연구". Congratulations!
+  - date: 2018.04.02-06
+    text: Prof. Jung, Bonjae Koo, NoWoo Kwak and Siwon Lee attended the 2018 MRS Spring Meeting & Exhibit. Koo and Kwak held oral presentations and Lee gave an poster presentation.
+  - date: 2018.03.12
+    text: Jiyoun Kim, Sangwoo Kim and Hyunseung Kim joined our group. Welcome!
+  - date: 2018.02.12
+    text: Prof. Jung received the KAIST 제1회 송암 미래 석학 우수 연구상. Congratulations!
+  - date: 2018.01.29-02.02
+    text: Prof. Jung and Bonjae Koo attended the Energy Week 2018 held in Kyushu university, Japan. Koo held an poster presentation.
+  - date: 2018.01.18
+    text: The technology to increase the lifetime of solid oxide fuel cell with a small of amount of metal was presented as a total of 3 articles to foreign press and a total of 14 articles to domestic press. [click]
+  - date: 2017.10.09-12.08
+    text: Bonjae Koo was selected as a long-term overseas trainer of BK21 plus. He visited Prof. Stenphen J. Skinner's Fuel Cell Materials Group at Imperial College London, UK.
+  - date: 2017.11.09-10
+    text: Yoonseok Choi and Han Gil Seo attended the 2017 Fall Conference on Korean Hydrogen & New Energy Society. Seo held an oral presentation and Choi gave a poster presentation.
+  - date: 2017.11.07-11
+    text: Prof. Jung, Seung Jin Jeong, Jun Kyu Kim and Jinwook Kim attended the 2017 Korea-Japan Students' Symposium. S. J. Jeong, J. K. Kim and J. Kim held an oral presentation. S. J. Jeong received the best oral presentation award. Congratulations!
+  - date: 2017.10.11-13
+    text: JeongDo Yoo, Jongsu Seo, YeonJu Kim and Seunghyun Kim attended the 2017 Fall Conference on Korea Ceramic Society. J. Yoo, J. Seo held oral presentations and Y. Kim, S. Kim gave poster presentations.
+  - date: 2017.07.12-14
+    text: 4th KAIST-IOM Workshop was held in IOM, Germany. 5 researchers from Korea and 7 researchers from Germany participated in the 3-day research exchange.
+  - date: 2017.06.18-23
+    text: Prof. Jung, Bonjae Koo, NoWoo Kwak, Yoonseok Choi, Siwon Lee and Han Gil Seo attended the 21st International Conference on Solid State Ionics. Prof. Jung held an invited presentation. Kwak, Choi, Lee and Seo held oral presentations and Koo gave a poster presentation.
+  - date: 2017.06.05-07
+    text: 3rd KAIST-IOM Workshop was held in KAIST, Daejeon. 13 researchers from Korea and 7 researchers from Germany participated in the 3-day research exchange.
+  - date: 2017.05.26
+    text: Siwon Lee held an oral presentation at the 2017 Spring Conference on Korean Hydrogen & New Energy Society. He received the excellent paper award. Congratulations!
+  - date: 2017.04.26-28
+    text: Prof. Jung, Bonjae Koo and Jun Kyu Kim attended the 2017 Spring Conference on the Korean Institute of Metals and Materials. Koo held an oral presentation and Kim gave a poster presentation.
+  - date: 2017.04.26
+    text: JeongDo Yoo was selected for the "KAIST 공과대학 석·박사 모험연구". Congratulations!
+  - date: 2017.04.19-21
+    text: Prof. Jung, Yoonseok Choi and Han Gil Seo attended the 2017 Spring Conference on Korean Ceramic Society. Choi and Seo held oral presentations. Seo received the second prize for the oral presentation in Superstar SOFC season 2.
+  - date: 2017.04.02-06
+    text: Prof. Jung, Siwon Lee and JeonDo Yoo attended the 253rd American Chemical Society (ACS) National Meeting & Exposition. Prof Jung and Yoo held poster presentations and Lee gave an oral presentation. (San Francisco, USA)
+  - date: 2017.03.08-10
+    text: Prof. Jung, Bonjae Koo, NoWoo Kwak, Yoonseok Choi, Han Gil Seo, Jongsu Seo, YeonJu Kim, Seung Jin Jeong and Jun Kyu Kim attended the 10th Petite Workshop. Prof Jung held an oral presentation. (Seoul, Korea)
+  - date: 2017.03.08
+    text: Seunghyun Kim and Jinwook Kim joined our group. Welcome!
+  - date: 2017.02.17
+    text: Il Lee, Jongsu Seo and YeonJu Kim graduated from the master's course. Congratulations!
+  - date: 2016.11.23-25
+    text: Dr. Sanghoon Ji, NoWoo Kwak, Siwon Lee, Han Gil Seo and Seung Jin Jeong attended the 2016 Fall Conference on Korean Ceramic Society. Dr. Ji, Kwak held oral presentations and Lee, Seo, Jeong gave poster presentations.
+  - date: 2016.11.01-03
+    text: NoWoo Kwak, Yoonseok Choi, Il Lee, Jongsu Seo, YeonJu Kim, Seung Jin Jeong and Jun Kyu Kim attended the 2016 Korea-Japan Students' Symposium. Choi, Kim, Seo, Lee, Jeong, Kim held oral presentations and Kwak gave a poster presentation. Choi received the excellent presentation award. Congratulations!
+  - date: 2016.07.25-27
+    text: Prof. Jung, Bonjae Koo, NoWoo Kwak and Han Gil Seo attended the 2016 2nd IOM-KAIST Workshop. (Leigzig, Germany)
+  - date: 2016.04.28
+    text: Prof. Jung received the 제21회 신진학술상 from the Korean Institute of Metals and Materials. Congratulations!
+  - date: 2016.04.27-29
+    text: Prof. Jung and Siwon Lee attended the 2016 Spring Conference on the Korean Institute of Metals and Materials. Lee held a poster presentation and received the excellent poster award. Congratulations!
+  - date: 2016.04.20-22
+    text: Yoonseok Choi, YeonJu Kim, JeongDo Yoo, Han Gil Seo, Il Lee and Jun Kyu Kim attended the 2016 Spring Conference on Korea Ceramic Society. Y. Choi and Y. Kim held poster presentations. Choi received the 양송 poster award. Congratulations!
+  - date: 2016.04.13-14
+    text: Dr. Sanghoon Ji attended the Fuel Cells Science and Technology 2016 and held an oral presentation. (Glasgow, UK)
+  - date: 2016.03.08
+    text: Jun Kyu Kim and Seung Jin Jeong joined our group. Welcome!
+  - date: 2016.02.26
+    text: Seung Jin Jeong, as an undergraduate researcher, received the best award on the 2015 Summer/Fall URP. Congratulations!
+  - date: 2016.02.19
+    text: Han Gil Seo, JeongDo Yoo and Siwon Lee graduated from the master's course. Congratulations!
+  - date: 2016.02.01-03
+    text: Our group conducted a workshop with Dr. Aron Varga's group of IOM, Germany.
+  - date: 2015.11.16
+    text: Yoonseok Choi participated in the MIT visiting research program.
+  - date: 2015.11.06
+    text: Siwon Lee received the best award for the encouragement award for the 학생연구주제발표대회 at the 2015 Fall Conference on Korean Ceramic Society. Congratulations!
+  - date: 2015.11.04-06
+    text: Dr. Sanghoon Ji, NoWoo Kwak, Siwon Lee, Jongsu Seo and Seung Jin Jeong attended the 2015 Fall Conference on Korean Ceramic Society. Dr. Ji, Lee and Seo held poster presentations.
+  - date: 2015.08.03
+    text: Dr. Sanghoon Ji joined our group as a post-doctoral fellow. Welcome!
+  - date: 2015.07.01-03
+    text: Dr. Jung, Siwon Lee, JeongDo Yoo, Bonjae Koo, Han Gil Seo and Ahreum Jang attended the 2015 Nano Korea Symposium. Lee, Yoo, Koo, Seo and Jang held poster presentations.
+  - date: 2015.06.14-19
+    text: Prof. Jung, NoWoo Kwak and Choi attended the 20th International Conference on Solid State Ionics.
+  - date: 2015.04.15-17
+    text: Prof. Jung, Bonjae Koo, NoWoo Kwak, Yoonseok Choi and Han Gil Seo attended the 2015 Spring Conference on Korean Ceramic Society. Kwak held an oral presentation and Koo, Choi, Seo held poster presentations. Kwak received the best award in 학생연구주제발표대회, Koo received the best poster award in SOFC field, Choi and Seo received the 양송 poster award. Congratulations!
+  - date: 2015.03.06
+    text: YeonJu Kim, Jongsu Seo and Il Lee joined our group. Welcome!
+  - date: 2015.02.13
+    text: Ahreum Jang and Yoonseok Choi graduated from the master's course. Congratulations!
+  - date: 2014.12.29
+    text: Bonjae Koo was selected for the 대학원생 창의성 구현 개별연구 과제. Congratulations!
+  - date: 2014.12.20
+    text: NoWoo Kwak got married. Congratulations!
+  - date: 2014.11.11-13
+    text: Prof. Jung, Yoonseok Choi, Ahreum Jang, Bonjae Koo, Han Gil Seo, JeongDo Yoo, Siwon Lee attended the 2014 Korea-Japan Students' Symposium held in SNU. Prof. Jung, Choi, Jang, Seo, Yoo and Lee held oral presentations and Koo gave a poster presentation. Choi and Koo received the best award for the oral presentation and poster presentation, respectively.
+  - date: 2014.11.11
+    text: Our group was selected for the Top 5 group in the 2014 KAIST RED&B Exhibition. Congratulations!
+  - date: 2014.09.23
+    text: Yoonseok Choi received the best poster award at the 2014 Asian SOFC Symposium. Congratulations!
+  - date: 2014.09.21-23
+    text: Prof. Jung, NoWoo Kwak, JeongDo Yoo, Yoonseok Choi, Bonjae Koo, Ahreum Jang, Han Gil Seo, SunA Park and Siwon Lee attended the 2014 Asian SOFC Symposium held in BEXCO, Busan. Prof. Jung hold an oral presentation and Choi, Kwak, Jang, Koo presented their posters.
+  - date: 2014.09.04
+    text: SunA Park Joined our group. Welcome!
+  - date: 2014.07.04
+    text: Ahreum Jang received the encouragement award for the poster session at the 2014 Nano Korea Symposium. Congratulations!
+  - date: 2014.07.02-04
+    text: Prof. Jung, Yoonseok Choi, NoWoo Kwak and Ahreum Jang attended the 2014 Nano Korea Symposium held at COEX, Seoul. Prof. Jung hold an oral presentation and Choi, Kwak, Jang gave poster presentations.
+  - date: 2014.06.27-28
+    text: Yoonseok Choi, NoWoo Kwak, Ahreum Jang, Bonjae Koo, JeongDo Yoo, Han Gil Seo and Siwon Lee attended the 2014 KINC workshop. Choi, Kwak and Jang held poster presentations.
+  - date: 2014.04.16-18
+    text: Prof. Jung, Yoonseok Choi and Ahreum Jang attended the 2014 Spring Conference on Korean Ceramic Society. Prof. Jung held an oral presentation and Choi and Jang gave poster presentations.
+  - date: 2014.03.10
+    text: Han Gil Seo, JeongDo Yoo, Siwon Lee joined our group. Welcome!
+  - date: 2014.03.03
+    text: Bonjae Koo joined our group. Welcome!
+  - date: 2013.10.17
+    text: Prof. Sossina M. Haile from Caltech, invited by Prof. Jung, held a presentation at KAIST.
+  - date: 2013.09.09
+    text: NoWoo Kwak joined our group. Congratulations!
+  - date: 2013.08.19-20
+    text: Our group attended the 2013 UNIST SOFC Symposium.
+  - date: 2013.06.27-28
+    text: Our group attended the 2013 KINC workshop and prof. Jung held a tutorial session.
+  - date: 2013.06.23-26
+    text: Prof. Jung and Ahreum Jang attended the 103th Joint Symposium on Materials Science and Engineering for the 21st Century, held in Taiwan. Jang held a poster presentation.
+  - date: 2013.06.03-07
+    text: Our group attended the 19th International Conference on Solid State Ionics에, held in Kyoto, Japan.
+  - date: 2013.03.06
+    text: Ahreum Jang and Yoonseok Choi joined our group. Congratulations!

@@ -1,0 +1,27 @@
+---
+layout: default
+title: News
+banner_title: News
+banner_sub: Awards · Conferences · Members
+permalink: /news/
+---
+{% comment %} News 페이지 틀. 내용은 _data/news.yml 에서 가져옵니다. {% endcomment %}
+{% assign items = site.data.news.items %}
+<main class="container page-body">
+  {% assign ys = "" %}{% for n in items %}{% assign y = n.date | slice: 0, 4 %}{% unless ys contains y %}{% assign ys = ys | append: y | append: "," %}{% endunless %}{% endfor %}
+  {% assign years = ys | split: "," | sort | reverse %}
+  <nav class="chips" aria-label="Years">
+    {% for y in years %}<a href="#y{{ y }}" class="chip{% if forloop.first %} chip-active{% endif %}">{{ y }}</a>{% endfor %}
+  </nav>
+
+  {% for y in years %}
+  <section id="y{{ y }}" class="group">
+    <h2 class="section-title">{{ y }}</h2>
+    <ul class="news-list">
+      {% for n in items %}{% assign ny = n.date | slice: 0, 4 %}{% if ny == y %}
+      <li><span class="news-date">{{ n.date | slice: 5, 20 }}</span><span class="news-text">{{ n.text }}</span></li>
+      {% endif %}{% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</main>

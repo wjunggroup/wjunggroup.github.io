@@ -1,0 +1,51 @@
+# =====================================================================
+#  Research 데이터 파일
+#  Research 페이지와 Home 맨 위 슬라이드가 이 내용을 함께 씁니다.
+#  그림은 images/research/ 폴더에 있습니다.
+# =====================================================================
+vision: Advancing High-performance Hydrogen Energy Devices through Materials Insight
+
+applications:
+  - id: reversible-fuel-cells
+    title: Reversible Fuel Cells
+    image: reversible-fuel-cells.jpg
+    summary: One solid-state device that switches between fuel cell and electrolysis modes to balance the grid.
+    text: >-
+      We aim to implement a solid-state electrochemical device capable of transitioning between two modes:
+      as a fuel cell and an electrolysis cell. During periods of surplus electricity on the grid, it can
+      efficiently convert electrical energy into hydrogen through the electrolysis mode. Conversely, when there
+      is an electricity deficit, it seamlessly shifts into fuel cell mode to generate power, effectively
+      contributing to grid stability and the efficient integration of renewable energy sources.
+
+  - id: direct-ammonia-fuel-cells
+    title: Direct Ammonia Fuel Cells
+    image: direct-ammonia-fuel-cells.jpg
+    summary: Fuel cells that run directly on ammonia, the next-generation hydrogen carrier, with no separate reforming step.
+    text: >-
+      We aim to create a fuel cell that can directly harness the potential of the next-generation hydrogen
+      carrier, ammonia, eliminating the necessity for supplementary reforming procedures. Ammonia exhibits the
+      remarkable property of easy liquefaction at moderate pressure and ambient temperature, along with one of
+      the highest gravimetric and volumetric hydrogen densities among carbon-free energy carriers. These
+      exceptional attributes position it as an optimal fuel for both transportation and on-demand electricity
+      generation.
+
+  - id: high-value-fuel-synthesis
+    title: Electrochemical High-value Fuel Synthesis
+    image: high-value-fuel-synthesis.jpg
+    summary: Electrochemical cells that produce ammonia, methane, ethylene and other high-value fuels and chemicals.
+    text: >-
+      We aim to achieve efficient production of a wide range of high-value fuels, including but not limited to
+      ammonia, methane, ethylene, aromatics, using electrochemical cells. Additionally, we plan to employ a
+      hybrid device that incorporates alkaline electrochemical cells, enabling the simultaneous generation of
+      hydrogen and valuable chemicals such as aldehydes, acids, and formate.
+
+  - id: plastic-upcycling
+    title: Novel Plastic Upcycling Process
+    image: plastic-upcycling.jpg
+    summary: Supported catalysts that turn waste polyethylene into fuels, lubricants and other valuable chemicals.
+    text: >-
+      We aim to pioneer an innovative process technology that leverages supported catalysts for the efficient
+      and selective transformation of waste polyethylene into a spectrum of high-value chemicals, including
+      methane, butane, gasoline, diesel, wax, lubricants, and more, all achieved with exceptional efficiency and
+      selectivity. Additionally, we aspire to integrate this process into a high-efficiency plastic-based energy
+      production system in conjunction with ceramic fuel cells.

@@ -3,38 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }} | {{ site.title }}</title>
+  <title>{% if page.title and page.title != "Home" %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ site.title }} ({{ site.title_ko }}), {{ site.department }}">
+  {% if page.noindex %}<meta name="robots" content="noindex">
+  {% endif %}<link rel="icon" type="image/png" href="{{ '/images/logo/favicon.png' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-  {% if page.noindex %}<meta name="robots" content="noindex">
-  {% endif %}<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="{{ '/' | relative_url }}">
-        <span class="brand-name">{{ site.title }}</span>
-        <span class="brand-sub">{{ site.title_ko }} · {{ site.affiliation }}</span>
+        <img class="brand-mark" src="{{ '/images/logo/seml-mark.png' | relative_url }}" alt="" width="40" height="39">
+        <span class="brand-text">
+          <span class="brand-name">{{ site.title }}</span>
+          <span class="brand-sub">{{ site.title_ko }} · {{ site.affiliation }}</span>
+        </span>
       </a>
       <nav class="main-nav" aria-label="Main">
         {% for item in site.nav %}
-          {% assign item_url = item.url %}
-          {% unless item_url contains '://' %}{% assign item_url = item.url | relative_url %}{% endunless %}
-          <a href="{{ item_url }}"{% if page.url == item.url or page.nav_active == item.url %} class="active" aria-current="page"{% endif %}>{{ item.label }}</a>
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url or page.nav_active == item.url %} class="active" aria-current="page"{% endif %}>{{ item.label }}</a>
         {% endfor %}
       </nav>
     </div>
   </header>
 
-  {{ content }}
+  {% if page.banner_title %}
+  {% assign banner_style = page.banner_style | default: site.banner_style %}
+  <section class="page-banner banner-{{ banner_style }}"{% if banner_style == "photo" and site.banner_image != "" %} style="background-image: url('{{ '/images/' | append: site.banner_image | relative_url }}')"{% endif %}>
+    {% if banner_style == "motion" %}<canvas class="banner-canvas" aria-hidden="true"></canvas>{% endif %}
+    <div class="page-banner-text">
+      <h1>{{ page.banner_title }}</h1>
+      {% if page.banner_sub %}<p>{{ page.banner_sub }}</p>{% endif %}
+    </div>
+  </section>
+  {% endif %}
 
+  <div id="main">
+  {{ content }}
+  </div>
+
+  {% assign lab = site.data.lab %}
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>{{ site.title }} · {{ site.department }}</span>
-      <span>{{ site.data.people.lab_office }} · {{ site.data.people.lab_phone }}</span>
+      <div class="footer-brand">
+        <span class="footer-name">{{ site.title }}</span>
+        <span>{{ site.department }}</span>
+      </div>
+      <div class="footer-info">
+        <span>{{ lab.address }}</span>
+        <span>Tel {{ lab.phone }} · <a href="mailto:{{ lab.professor_email }}">{{ lab.professor_email }}</a></span>
+      </div>
     </div>
   </footer>
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+  {% if banner_style == "motion" %}<script src="{{ '/assets/js/banner.js' | relative_url }}" defer></script>{% endif %}
 </body>
 </html>
