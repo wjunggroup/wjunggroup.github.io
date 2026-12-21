@@ -1,0 +1,103 @@
+---
+layout: default
+title: People
+permalink: /people/
+---
+{% comment %}
+  이 파일은 People 페이지의 "틀"입니다. 내용은 _data/people.yml 에서 가져옵니다.
+  구성원 정보를 바꿀 때는 이 파일이 아니라 _data/people.yml 을 수정하세요.
+{% endcomment %}
+{% assign d = site.data.people %}
+{% assign p = d.professor %}
+
+<section class="page-banner"{% if site.banner_image != "" %} style="background-image: url('{{ '/images/' | append: site.banner_image | relative_url }}')"{% endif %}>
+  <div class="page-banner-text">
+    <h1>People</h1>
+    <p>Professor · Researchers · Students · Alumni</p>
+  </div>
+</section>
+
+<main class="container people">
+  <nav class="chips" aria-label="Sections">
+    <a href="#professor" class="chip chip-active">Professor</a>
+    {% for g in d.groups %}<a href="#{{ g.id }}" class="chip">{{ g.chip }}</a>{% endfor %}
+    {% if d.staff.size > 0 %}<a href="#staff" class="chip">Staff</a>{% endif %}
+    <a href="#alumni" class="chip">Alumni</a>
+  </nav>
+
+  <section id="professor" class="prof">
+    {% if p.photo and p.photo != "" %}<img class="prof-photo" src="{{ '/images/people/' | append: p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy">{% else %}{% assign parts = p.name | remove: "Dr. " | remove: "Prof. " | split: " " %}<div class="prof-photo photo-empty" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</div>{% endif %}
+    <div class="prof-body">
+      <div>
+        <p class="eyebrow">Principal Investigator</p>
+        <h2 class="prof-name">{{ p.name }} <span class="prof-name-ko">{{ p.name_ko }}</span></h2>
+        <p class="prof-title">{{ p.title }}</p>
+      </div>
+      <div class="prof-contact">
+        <span>{{ p.email | replace: "@", " [at] " }}</span>
+        <span>{{ p.phone }}</span>
+        <span>{% if p.office_map %}<a href="{{ p.office_map }}" target="_blank" rel="noopener">{{ p.office }}</a>{% else %}{{ p.office }}{% endif %}</span>
+      </div>
+      <div class="prof-links">
+        {% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}
+      </div>
+      <div class="prof-cv">
+        <div>
+          <h3>Education</h3>
+          <ul>{% for e in p.education %}<li>{{ e }}</li>{% endfor %}</ul>
+        </div>
+        <div>
+          <h3>Professional Experience</h3>
+          <ul>{% for e in p.experience %}<li>{{ e }}</li>{% endfor %}</ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <p class="office-note">Students &amp; researchers · Office {{ d.lab_office }} · Phone {{ d.lab_phone }}</p>
+
+  {% for g in d.groups %}
+  <section id="{{ g.id }}" class="group">
+    <h2 class="section-title">{{ g.title }}</h2>
+    <div class="card-grid">
+      {% for m in g.members %}
+      <article class="card">
+        {% if m.photo and m.photo != "" %}<img class="card-photo" src="{{ '/images/people/' | append: m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% else %}{% assign parts = m.name | remove: "Dr. " | remove: "Prof. " | split: " " %}<div class="card-photo photo-empty" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</div>{% endif %}
+        <div class="card-body">
+          <h3 class="card-name">{{ m.name }}{% if m.badge %} <span class="badge">{{ m.badge }}</span>{% endif %}</h3>
+          <p class="muted">{{ m.position }}</p>
+          {% if m.note %}<p class="note">{{ m.note }}</p>{% endif %}
+          {% if m.research and m.research != "" %}<p><b>Research</b> · {{ m.research }}</p>{% endif %}
+          {% if m.email %}<p class="muted">{{ m.email | replace: "@", " [at] " }}</p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+
+  {% if d.staff.size > 0 %}
+  <section id="staff" class="group">
+    <h2 class="section-title">Staff</h2>
+    <div class="staff-list">
+      {% for s in d.staff %}
+      <p><b>{{ s.name }}</b><span class="muted"> · {{ s.email | replace: "@", " [at] " }} · {{ s.phone }} · {{ s.office }}</span></p>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <section id="alumni" class="group">
+    <h2 class="section-title">Alumni</h2>
+    <div class="table-wrap">
+      <table class="alumni">
+        <thead><tr><th scope="col" style="width: 34%;">Name</th><th scope="col" style="width: 22%;">Former Position</th><th scope="col">Current Affiliation</th></tr></thead>
+        <tbody>
+          {% for a in d.alumni %}
+          <tr><th scope="row">{{ a.name }}</th><td>{{ a.former }}</td><td>{% if a.affiliation and a.affiliation != "" %}{{ a.affiliation }}{% else %}<span class="muted">–</span>{% endif %}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>

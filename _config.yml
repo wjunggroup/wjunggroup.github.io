@@ -1,0 +1,26 @@
+# 사이트 기본 설정
+title: Sustainable Energy Materials Lab.
+title_ko: 지속가능 에너지 재료 연구실
+affiliation: Seoul National University
+department: Dept. of Materials Science & Engineering, Seoul National University
+
+# 사이트 주소가 정해지면 여기에 적습니다 (예: https://www.wjunggroup.com)
+url: ""
+baseurl: ""
+
+# People 페이지 상단 배너 사진 (images/ 폴더 안 파일 이름). 비워두면 남색 배경만 표시
+banner_image: ""
+
+# 상단 메뉴 (아직 없는 페이지는 지금 사이트 주소로 연결해 둠)
+nav:
+  - { label: Home, url: "https://www.wjunggroup.com/" }
+  - { label: Research, url: "https://www.wjunggroup.com/research" }
+  - { label: People, url: "/people/" }
+  - { label: News, url: "https://www.wjunggroup.com/news" }
+  - { label: Publications, url: "https://www.wjunggroup.com/publications" }
+  - { label: Photo, url: "https://www.wjunggroup.com/photo" }
+  - { label: Contact, url: "https://www.wjunggroup.com/contact" }
+
+exclude:
+  - README.md
+  - docs/
