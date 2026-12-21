@@ -85,6 +85,7 @@
 | `_layouts/people.html` | People 페이지 틀 |
 | `_layouts/home.html` | Home 페이지 틀 (슬라이드 종류는 `_data/home.yml` 의 `hero`) |
 | `home-covers.html` | Home 표지 슬라이드 비교용 미리보기 (결정 후 삭제) |
+| `research-3d.html`, `assets/js/cell3d.js` | Research 3D 장면 미리보기 (쓰기로 하면 research.html 에 `hero3d: true` 추가) |
 | `assets/js/site.js` | 슬라이드, 부드러운 스크롤, 사진 크게 보기, 논문 검색 |
 | `_layouts/default.html` | 모든 페이지 공통 머리글/바닥글 |
 | `assets/css/style.css` | 디자인 (색은 맨 위 `:root` 값만 바꾸면 전체 적용) |

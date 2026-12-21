@@ -1,33 +1,8 @@
 ---
-layout: default
+layout: research
 title: Research
 banner_title: Research
 banner_sub: Vision · Targeted Future Applications
 permalink: /research/
 ---
-{% comment %} Research 페이지 틀. 내용은 _data/research.yml 에서 가져옵니다. {% endcomment %}
-{% assign r = site.data.research %}
-<main class="container page-body research">
-  <section class="vision">
-    <p class="eyebrow">Vision</p>
-    <h2 class="vision-title">{{ r.vision }}</h2>
-  </section>
-
-  <nav class="chips" aria-label="Applications">
-    {% for a in r.applications %}<a href="#{{ a.id }}" class="chip{% if forloop.first %} chip-active{% endif %}">{{ a.title }}</a>{% endfor %}
-  </nav>
-
-  <h2 class="section-title">Targeted Future Applications</h2>
-  {% for a in r.applications %}
-  <section id="{{ a.id }}" class="app{% cycle '', ' app-flip' %}">
-    <figure class="app-figure">
-      <img src="{{ '/images/research/' | append: a.image | relative_url }}" alt="{{ a.title }} schematic" loading="lazy">
-    </figure>
-    <div class="app-text">
-      <p class="app-num">{{ forloop.index }}</p>
-      <h3>{{ a.title }}</h3>
-      <p>{{ a.text }}</p>
-    </div>
-  </section>
-  {% endfor %}
-</main>
+{% comment %} Research 페이지 틀은 _layouts/research.html, 내용은 _data/research.yml 에 있습니다. {% endcomment %}

@@ -125,6 +125,22 @@ img { display: block; }
 .round-btn:hover { border-color: var(--navy); }
 .group { scroll-margin-top: 24px; }
 
+/* ---------- Research: 3D 장면 ---------- */
+.cell3d { position: relative; height: 540px; background: #0C1C38 center 62% / cover no-repeat; overflow: hidden; color: #fff; }
+.cell3d::before { content: ""; position: absolute; inset: 0; background: rgba(12, 28, 56, 0.55); }
+.cell3d-ready { background-image: radial-gradient(90% 90% at 72% 45%, #1d3b6b 0%, #0C1C38 65%) !important; }
+.cell3d-ready::before { display: none; }
+.cell3d canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.cell3d-text { position: relative; padding-top: 120px; max-width: 1160px; pointer-events: none; }
+.cell3d-text h1 { margin: 0; font-size: 44px; line-height: 1.15; letter-spacing: -0.02em; max-width: 9em; }
+.cell3d-text p:not(.hero-eyebrow) { max-width: 26em; font-size: 16px; line-height: 1.65; color: #D6DFEC; }
+.cell3d-label { position: absolute; left: 0; top: 0; display: none; padding-right: 14px; font-size: 13px; font-weight: 600; text-align: right; white-space: nowrap; pointer-events: none; }
+.cell3d-ready .cell3d-label { display: block; }
+.cell3d-label small { display: block; font-weight: 400; color: #B8C6DA; font-size: 12px; }
+.cell3d-legend { position: absolute; right: 24px; bottom: 18px; display: none; gap: 16px; margin: 0; padding: 8px 14px; list-style: none; font-size: 12px; color: #D6DFEC; background: rgba(12, 28, 56, 0.6); border-radius: 999px; }
+.cell3d-ready .cell3d-legend { display: flex; }
+.cell3d-legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+
 /* ---------- Home: 연구 슬라이드 ---------- */
 .hero { position: relative; background: #0C1C38; color: #fff; overflow: hidden; }
 .hero-bg { position: absolute; inset: 0; background: center 62% / cover no-repeat; opacity: 0.28; }
@@ -292,6 +308,12 @@ img { display: block; }
   .hero-inner { padding-top: 36px; }
   .hero-title { font-size: 30px; }
   .hero-title-paper { font-size: 22px; }
+  .cell3d { height: 560px; }
+  .cell3d-text { padding-top: 28px; }
+  .cell3d-text h1 { font-size: 30px; }
+  .cell3d-text p:not(.hero-eyebrow) { display: none; }
+  .cell3d-ready .cell3d-label { display: none; }
+  .cell3d-legend { left: 12px; right: 12px; justify-content: center; gap: 10px; }
   .hero-cover img { height: 300px; }
   .interest-grid, .photo-grid { grid-template-columns: repeat(1, minmax(0, 1fr)); }
   .news-band-list a, .news-list li { flex-direction: column; gap: 2px; }

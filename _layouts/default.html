@@ -42,6 +42,24 @@
   </section>
   {% endif %}
 
+  {% if page.hero3d %}
+  <section class="cell3d" style="background-image: url('{{ '/images/' | append: site.banner_image | relative_url }}')" aria-label="3D illustration of a solid oxide fuel cell">
+    <canvas aria-hidden="true"></canvas>
+    <div class="container cell3d-text">
+      <p class="hero-eyebrow">Research</p>
+      <h1>Where ions meet gases</h1>
+      <p>We design oxide electrodes and electrolytes that move oxygen ions and protons faster, for fuel cells, electrolyzers and chemical conversion.</p>
+    </div>
+    <span class="cell3d-label" data-anchor="-3.0,1.5,2.6">Air electrode<small>O₂ + 4e⁻ → 2O²⁻</small></span>
+    <span class="cell3d-label" data-anchor="-3.0,0.65,2.6">Electrolyte<small>O²⁻ transport</small></span>
+    <span class="cell3d-label" data-anchor="-3.0,-0.2,2.6">Fuel electrode<small>H₂ + O²⁻ → H₂O + 2e⁻</small></span>
+    <ul class="cell3d-legend" aria-hidden="true">
+      <li><i style="background:#e8504a"></i>O₂</li><li><i style="background:#ffa53d"></i>O²⁻</li><li><i style="background:#fff"></i>H₂</li><li><i style="background:#e8504a;box-shadow:6px -3px 0 -1px #fff"></i>H₂O</li><li><i style="background:#fff27a"></i>e⁻</li>
+    </ul>
+  </section>
+  <script type="module" src="{{ '/assets/js/cell3d.js' | relative_url }}"></script>
+  {% endif %}
+
   <div id="main">
   {{ content }}
   </div>
