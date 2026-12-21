@@ -1,0 +1,108 @@
+/* =========================================================
+   Sustainable Energy Materials Lab. - 공통 스타일
+   색을 바꾸고 싶으면 아래 :root 의 값만 바꾸면 됩니다.
+   ========================================================= */
+:root {
+  --navy: #12284C;       /* 제목, 강조 */
+  --navy-2: #1E3A66;     /* 배너 배경 */
+  --blue: #2F5FA8;       /* 작은 강조 글씨, 링크 hover */
+  --text: #1B2230;
+  --text-2: #3A4456;
+  --muted: #5B6576;
+  --line: #E3E7EE;
+  --soft: #F4F6FA;
+  --photo-bg: #E8ECF3;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, "Noto Sans KR", system-ui, sans-serif; color: var(--text); background: #fff; line-height: 1.5; }
+a { color: var(--navy); }
+a:hover { color: var(--blue); }
+img { display: block; }
+.container { max-width: 1160px; margin: 0 auto; padding-left: 32px; padding-right: 32px; }
+
+/* ---------- 헤더 ---------- */
+.site-header { border-bottom: 1px solid var(--line); background: #fff; }
+.header-inner { padding-top: 18px; padding-bottom: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { text-decoration: none; display: flex; flex-direction: column; gap: 2px; }
+.brand-name { font-size: 20px; font-weight: 700; color: var(--navy); letter-spacing: -0.01em; }
+.brand-sub { font-size: 13px; color: var(--muted); }
+.main-nav { display: flex; flex-wrap: wrap; gap: 4px; font-size: 15px; font-weight: 500; }
+.main-nav a { text-decoration: none; padding: 10px 12px; color: var(--text-2); border-bottom: 2px solid transparent; }
+.main-nav a:hover { color: var(--navy); }
+.main-nav a.active { color: var(--navy); font-weight: 700; border-bottom-color: var(--navy); }
+
+/* ---------- 배너 ---------- */
+.page-banner { height: 220px; background: var(--navy-2) center / cover no-repeat; position: relative; display: flex; align-items: center; justify-content: center; }
+.page-banner::before { content: ""; position: absolute; inset: 0; background: rgba(18, 40, 76, 0.55); }
+.page-banner-text { position: relative; text-align: center; color: #fff; }
+.page-banner h1 { margin: 0; font-size: 44px; font-weight: 700; letter-spacing: -0.02em; }
+.page-banner p { margin: 8px 0 0; font-size: 15px; color: #D6DFEC; }
+
+/* ---------- 본문 ---------- */
+.people { padding-top: 40px; padding-bottom: 80px; display: flex; flex-direction: column; gap: 56px; }
+.muted { color: var(--muted); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { text-decoration: none; font-size: 14px; padding: 10px 16px; border: 1px solid #C9D1DE; border-radius: 999px; color: var(--text-2); }
+.chip:hover { border-color: var(--navy); color: var(--navy); }
+.chip-active { background: var(--navy); border-color: var(--navy); color: #fff; }
+.chip-active:hover { color: #fff; }
+
+/* 교수님 */
+.prof { display: flex; gap: 40px; padding: 32px; border: 1px solid var(--line); border-radius: 12px; }
+.prof-photo { flex: 0 0 auto; width: 250px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; background: var(--photo-bg); }
+.prof-body { flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.eyebrow { margin: 0 0 4px; font-size: 13px; font-weight: 600; color: var(--blue); letter-spacing: 0.06em; text-transform: uppercase; }
+.prof-name { margin: 0; font-size: 30px; font-weight: 700; color: var(--navy); }
+.prof-name-ko { font-size: 20px; font-weight: 500; color: var(--muted); }
+.prof-title { margin: 6px 0 0; font-size: 15px; color: var(--text-2); }
+.prof-contact { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px; color: var(--text-2); }
+.prof-contact a { color: var(--text-2); }
+.prof-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.prof-links a { text-decoration: none; font-size: 13px; padding: 8px 12px; background: var(--soft); border-radius: 6px; }
+.prof-links a:hover { background: #E7ECF4; }
+.prof-cv { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; font-size: 14px; line-height: 1.6; }
+.prof-cv h3 { margin: 0 0 6px; font-size: 14px; color: var(--navy); }
+.prof-cv ul { margin: 0; padding: 0; list-style: none; color: var(--text-2); }
+
+.office-note { margin: -32px 0 0; font-size: 13px; color: var(--muted); }
+
+/* 구성원 카드 */
+.group { display: flex; flex-direction: column; gap: 20px; scroll-margin-top: 24px; }
+.section-title { margin: 0; font-size: 22px; color: var(--navy); padding-bottom: 12px; border-bottom: 2px solid var(--navy); }
+.card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.card { display: flex; align-items: center; gap: 24px; padding: 20px; border: 1px solid var(--line); border-radius: 10px; }
+.card-photo { flex: 0 0 auto; width: 144px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; background: var(--photo-bg); }
+.card-body { min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: var(--text-2); }
+.card-body p { margin: 0; }
+.card-body b { color: var(--navy); }
+.card-name { margin: 0 0 8px; font-size: 18px; color: var(--navy); }
+.badge { font-size: 12px; font-weight: 600; color: var(--blue); background: #EAF0FA; padding: 3px 8px; border-radius: 999px; vertical-align: middle; white-space: nowrap; }
+.note { font-size: 13px; color: var(--muted); font-style: italic; }
+.photo-empty { display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 28px; font-weight: 600; }
+
+.staff-list p { margin: 0; font-size: 15px; }
+
+/* 졸업생 표 */
+.table-wrap { overflow-x: auto; }
+.alumni { width: 100%; min-width: 640px; border-collapse: separate; border-spacing: 0; font-size: 14px; }
+.alumni th, .alumni td { border-bottom: 1px solid var(--line); padding: 12px 14px; text-align: left; vertical-align: top; }
+.alumni thead th { background: var(--soft); color: var(--navy); font-weight: 600; font-size: 13px; }
+.alumni tbody th { font-weight: 600; }
+
+/* ---------- 푸터 ---------- */
+.site-footer { background: var(--navy); color: #D6DFEC; font-size: 13px; }
+.footer-inner { padding-top: 32px; padding-bottom: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+/* ---------- 휴대폰 화면 ---------- */
+@media (max-width: 760px) {
+  .container { padding-left: 20px; padding-right: 20px; }
+  .card-grid { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+  .prof { flex-direction: column; padding: 20px; gap: 24px; }
+  .prof-photo { width: 180px; }
+  .prof-cv { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+  .card-photo { width: 104px; }
+  .page-banner { height: 160px; }
+  .page-banner h1 { font-size: 34px; }
+}

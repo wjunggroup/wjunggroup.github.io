@@ -1,0 +1,289 @@
+# =====================================================================
+#  People 페이지 데이터 파일
+#  구성원을 추가하거나 고칠 때는 이 파일만 수정하면 됩니다.
+#  자세한 방법은 README.md 참고.
+#
+#  규칙 (중요):
+#   - 들여쓰기는 스페이스 2칸 단위. 탭(Tab) 키는 쓰지 마세요.
+#   - 한 사람은 "- name:" 으로 시작합니다.
+#   - 콜론(:)이 들어가는 내용은 큰따옴표로 감싸세요. 예: note: "Co-advisor: Prof. Kim"
+#   - 사진은 images/people/ 폴더에 올리고, photo 칸에 파일 이름만 적습니다.
+#     사진이 없으면 photo 줄을 지우면 이름 이니셜이 대신 표시됩니다.
+# =====================================================================
+
+professor:
+  name: Prof. WooChul Jung
+  name_ko: 정우철
+  photo: woochul-jung.jpg
+  title: Associate Professor, Materials Science & Engineering, SNU
+  email: wcjung@snu.ac.kr
+  phone: 02) 880-8030
+  office: "#203, Bldg. 33, SNU"
+  office_map: https://naver.me/FVPO620p
+  links:
+    - label: Google Scholar
+      url: https://scholar.google.co.kr/citations?user=GmWkIxsAAAAJ&hl=en
+    - label: ORCID
+      url: https://orcid.org/0000-0001-5266-3795
+    - label: Scopus
+      url: https://www.scopus.com/authid/detail.uri?authorId=27170700900
+  education:
+    - Ph.D. Materials Science & Engineering, MIT (2010)
+    - B.S. Materials Science & Engineering, SNU (2004)
+  experience:
+    - Associate Professor, Materials Science & Engineering, SNU (2024. 08 – )
+    - Associate Professor, Materials Science & Engineering, KAIST (2018. 03 – 2024. 07)
+    - Assistant Professor, Materials Science & Engineering, KAIST (2013. 02 – 2018. 02)
+    - Postdoctoral Scholar, Materials Science, Caltech (2010 – 2013)
+
+# 학생·연구원 사무실 정보 (각 그룹 위에 작게 표시)
+lab_office: "#301 & #404, Bldg. 131, SNU"
+lab_phone: 02) 880-8320
+
+# ---------------------------------------------------------------------
+#  구성원 그룹: 위에서 아래 순서대로 페이지에 나옵니다.
+#  각 사람 항목
+#    name      이름 (필수)
+#    photo     images/people/ 안의 사진 파일 이름
+#    position  직위와 기간 한 줄
+#    badge     이름 옆 작은 표시 (예: Chief in Lab.) - 없으면 생략
+#    note      작은 회색 글씨 한 줄 (예: 공동지도교수) - 없으면 생략
+#    research  연구 분야
+#    email     이메일 (화면에는 [at] 으로 바뀌어 표시됨)
+#    education 학위 목록 (화면에는 표시되지 않고 기록용으로 보관)
+# ---------------------------------------------------------------------
+groups:
+  - id: postdoc
+    title: Postdoctoral Fellows
+    chip: Postdoc
+    members:
+      - name: Dr. Mingzhuang Liang
+        photo: mingzhuang-liang.jpg
+        position: Postdoctoral Fellow (2024. 09 – )
+        research: Solid oxide fuel/electrolysis cells
+        email: mingzhuang@snu.ac.kr
+        education:
+          - Integrated M.S. and Ph.D. Chemical Engineering, Nanjing Tech Univ. (2023)
+          - B.S. Chemical Engineering, Huaiyin Institute of Technology (2018)
+
+      - name: Dr. Seongwoo Nam
+        photo: seongwoo-nam.jpg
+        position: Postdoctoral Fellow (2024. 09 – )
+        research: Metal oxide catalysts, Thin-film model electrode
+        email: peter7992@snu.ac.kr
+        education:
+          - Ph.D. Materials Science and Engineering, KAIST (2024)
+          - M.S. Materials Science and Engineering, KAIST (2023)
+          - B.S. Materials Science and Engineering, KAIST (2021)
+
+      - name: Dr. Sejong Ahn
+        photo: sejong-ahn.jpg
+        position: Postdoctoral Fellow (2025. 03 – )
+        research: Solid oxide fuel cells/protonic ceramic fuel cells air electrodes
+        email: roccke@kaist.ac.kr
+        education:
+          - Ph.D. Materials Science and Engineering, KAIST (2025)
+          - M.S. Materials Science and Engineering, KAIST (2022)
+          - B.S. Materials Science and Engineering, Sungkyunkwan University (2020)
+
+  - id: phd
+    title: Ph.D. Students
+    chip: Ph.D. Student
+    members:
+      - name: Chang Hyun Kim
+        photo: changhyun-kim.jpg
+        position: Ph.D. Candidate, KAIST (2023. 03 – )
+        note: "Co-advisor: Prof. Chan Beum Park, KAIST"
+        research: Photocatalysis
+        email: spkchyun10@kaist.ac.kr
+        education:
+          - M.S. Materials Science and Engineering, KAIST (2023)
+          - B.S. Materials Science and Engineering, Korea University (2021)
+
+      - name: Hyeon-Min Yu
+        photo: hyeonmin-yu.jpg
+        position: Ph.D. Candidate (2025. 03 – )
+        research: Thermocatalysis
+        email: yhm6610@snu.ac.kr
+        education:
+          - M.S. Materials Science and Engineering, Korea University (2023)
+          - B.S. Materials Science and Engineering, Korea University (2020)
+
+      - name: Yeongtaek Hong
+        photo: yeongtaek-hong.jpg
+        position: Ph.D. Candidate (2024. 09 – )
+        research: Solid oxide electrochemical cells, Nanocatalysts
+        email: hong9330@snu.ac.kr
+        education:
+          - M.S. Materials Science and Engineering, KAIST (2024)
+          - B.S. Materials Science and Engineering, Korea University (2022)
+
+      - name: Jeongah Lee
+        photo: jeongah-lee.jpg
+        position: Ph.D. Candidate (2025. 03 – )
+        research: Electrochemical water electrolysis, Ex-solution
+        email: jalee516@snu.ac.kr
+        education:
+          - M.S. Materials Science and Engineering, KAIST (2024)
+          - B.S. Materials Science and Engineering, Korea University (2022)
+
+      - name: Sewoong Lee
+        photo: sewoong-lee.jpg
+        position: Ph.D. Candidate (2024. 09 – )
+        research: Thermocatalysis
+        email: sw.lee@snu.ac.kr
+        education:
+          - M.S. Materials Science and Engineering, KAIST (2024)
+          - B.S. Materials Science and Engineering, University of Seoul (2023)
+
+      - name: Seungwoo Roh
+        photo: seungwoo-roh.jpg
+        position: Ph.D. Candidate (2025. 03 – )
+        badge: Chief in Lab.
+        research: Solid oxide fuel cells/protonic ceramic fuel cells air electrodes
+        email: peter502@snu.ac.kr
+        education:
+          - M.S. Materials Science and Engineering, KAIST (2024)
+          - B.S. Materials Science and Engineering, Korea University (2023)
+
+      - name: San Kwak
+        photo: san-kwak.jpg
+        position: Ph.D. Candidate (2025. 03 – )
+        research: Solid oxide fuel cells
+        email: mtsan1225@snu.ac.kr
+        education:
+          - M.S. Materials Science and Engineering, Korea University (2025)
+          - B.S. Materials Science and Engineering, Korea University (2023)
+
+      - name: Hyunho Lee
+        photo: hyunho-lee.jpg
+        position: Ph.D. Candidate (2025. 09 – )
+        research: Solid oxide fuel cells, Thin-film model electrodes, Catalysts
+        email: skh05015@snu.ac.kr
+        education:
+          - M.S. Future Energy Convergence, Seoul National University of Science and Technology (2025)
+          - B.S. Fine Chemistry, Seoul National University of Science and Technology (2023)
+
+      - name: Jin Hyeong Choi
+        photo: jinhyeong-choi.jpg
+        position: Ph.D. Candidate (2025. 09 – )
+        note: "Co-advisor: Dr. Hye Jung Chang, KIST"
+        research: TEM analysis for solid oxide cells
+        email: locomotive97@snu.ac.kr
+        education:
+          - M.S. Materials Science and Engineering, Dongguk University (2024)
+          - B.S. Materials Science and Engineering, Dongguk University (2022)
+
+      - name: Mingyo Jung
+        photo: mingyo-jung.jpg
+        position: Ph.D. Candidate (2026. 03 – )
+        research: Thermocatalysts
+        email: gardenyoo@snu.ac.kr
+        education:
+          - M.S. Materials Science and Engineering, University of Illinois Urbana-Champaign (2025)
+          - B.S. Materials Science and Engineering, Pennsylvania State University (2023)
+
+      - name: Jinhong Park
+        photo: jinhong-park.jpg
+        position: Ph.D. Candidate (2026. 03 – )
+        note: "Co-advisor: Dr. Kyung Joong Yoon, KIST"
+        research: SOFC/SOEC & PCFC/PCEC air electrodes
+        email: 123507@kist.re.kr
+        education:
+          - M.S. Chemical and Biological Engineering, Korea University (2025)
+          - B.S. Chemical Engineering, Pukyung National University (2022)
+
+  - id: integrated
+    title: MS/Ph.D. Integrated Course
+    chip: MS/Ph.D. Integrated
+    members:
+      - name: Hyungseok Moon
+        photo: hyungseok-moon.jpg
+        position: MS/Ph.D. Integrated Course (2024. 09 – )
+        research: Metal oxide catalysts, Thin-film model electrode
+        email: mhyungseok@snu.ac.kr
+        education:
+          - B.S. Materials Science and Engineering, Hanyang University (2024)
+
+      - name: Hyoshin Jin
+        photo: hyoshin-jin.jpg
+        position: MS/Ph.D. Integrated Course (2025. 09 – )
+        research: Solid oxide fuel cells, Protonic ceramic fuel cells
+        email: emily7876@snu.ac.kr
+        education:
+          - B.S. Chemical Engineering, Sungkyunkwan University (2025)
+
+      - name: O-Jung Yim
+        photo: ojung-yim.jpg
+        position: MS/Ph.D. Integrated Course (2025. 09 – )
+        research: Ammonia decomposition/synthesis
+        email: ojungyim@snu.ac.kr
+        education:
+          - B.S. Materials Science and Engineering, POSTECH (2025)
+
+      - name: Yejin Park
+        photo: yejin-park.jpg
+        position: MS/Ph.D. Integrated Course (2026. 03 – )
+        research: Solid oxide fuel cells, Protonic ceramic fuel cells
+        email: yjs_ee@snu.ac.kr
+        education:
+          - B.S. Earth Science Education & Materials Science and Engineering, SNU (2025)
+
+      - name: Jin Yu
+        photo: jin-yu.jpg
+        position: MS/Ph.D. Integrated Course (2026. 09 – )
+        research:
+        email: charlotte_a@snu.ac.kr
+        education:
+          - B.S. Materials Science and Engineering, SNU (2026)
+
+# ---------------------------------------------------------------------
+#  행정 직원
+# ---------------------------------------------------------------------
+staff:
+  - name: Hyunjung Lim
+    email: hjlim1000@snu.ac.kr
+    phone: 02) 880-8327
+    office: "#404, Bldg. 131, SNU"
+
+# ---------------------------------------------------------------------
+#  졸업생 (표 형태로 표시, 위에서부터 순서대로)
+#    name         이름
+#    former       재학 당시 과정 (Ph.D. / M.S. / Postdoc 등)
+#    affiliation  현재 소속 (모르면 비워두기)
+#    email        이메일 (기록용, 화면에는 표시 안 됨)
+# ---------------------------------------------------------------------
+alumni:
+  - { name: Dr. Yong Beom Kim, former: Ph.D., affiliation: "Postdoc, KIST", email: sparky1201@kist.re.kr }
+  - { name: Dr. Hyunseung Kim, former: Ph.D., affiliation: "Postdoc, Nanyang Technological University", email: hyunseung.kim@ntu.edu.sg }
+  - { name: Dr. SungHyun Jeon, former: Ph.D., affiliation: "Postdoc, Northwestern University", email: sunghyun.jeon@northwestern.edu }
+  - { name: Ms. Jeong Jin Lee, former: M.S., affiliation: Samsung Electronics, email: ljj328@kaist.ac.kr }
+  - { name: Dr. Jinwook Kim, former: Ph.D., affiliation: University of Seoul, email: jinwook.kim@uos.ac.kr }
+  - { name: Dr. Uisik Kim, former: Ph.D., affiliation: KEPCO Research Institute, email: uisik.kim@kepco.co.kr }
+  - { name: Dr. DongHwan Oh, former: Ph.D., affiliation: "Postdoc, University of Michigan", email: donghwao@umich.edu }
+  - { name: Mr. WonJeong Yu, former: M.S., affiliation: "Ph.D. candidate, KAIST", email: kwhj6702@kaist.ac.kr }
+  - { name: Dr. Jiyoun Kim, former: Ph.D., affiliation: Agency for Defense Development, email: jykim0626@add.re.kr }
+  - { name: Dr. Hyunduck Shin, former: Ph.D., affiliation: SK Hynix, email: hyunduck.shin@sk.com }
+  - { name: Dr. Hainan Sun, former: Research Professor, affiliation: Nantong University, email: hainansun123919@ntu.edu.cn }
+  - { name: Dr. Nikolai Tsvetkov, former: Research Assistant Professor, affiliation: Flexell Space Corp., email: nikolai.oh@flexellspace.com }
+  - { name: Dr. Sangwoo Kim, former: Ph.D., affiliation: Korea Institute of Energy Research (KIER), email: sangwoo@kier.re.kr }
+  - { name: Dr. Seunghyun Kim, former: Ph.D., affiliation: Samsung Electronics, email: seung34.kim@samsung.com }
+  - { name: Mr. Fabian Luca Buchauer, former: Visiting Student, affiliation: Technical University of Denmark, email: falubu@dtu.dk }
+  - { name: Dr. Seung Jin Jeong, former: Ph.D., affiliation: Samsung Electronics, email: jsjin1992@gmail.com }
+  - { name: Dr. Jongsu Seo, former: Ph.D., affiliation: Korea Institute of Energy Research (KIER), email: jsseo@kier.re.kr }
+  - { name: Dr. Jun Hyuk Kim, former: Postdoc, affiliation: Sungkyunkwan University, email: jkim765@skku.edu }
+  - { name: Dr. Jun Kyu Kim, former: Ph.D., affiliation: Ajou University, email: june0120.kim@ajou.ac.kr }
+  - { name: Dr. Dae-Kwang Lim, former: Postdoc, affiliation: Korea Electric Power Research Institute (KEPRI), email: ldk86@kepco.co.kr }
+  - { name: Dr. Siwon Lee, former: Ph.D., affiliation: Hanbat National University, email: swlee@hanbat.ac.kr }
+  - { name: Dr. Han Gil Seo, former: Ph.D., affiliation: Dankook University, email: hgseo89@dankook.ac.kr }
+  - { name: Dr. Yoonseok Choi, former: Ph.D., affiliation: Korea Institute of Energy Research (KIER), email: yschoi@kier.re.kr }
+  - { name: Dr. JeongDo Yoo, former: Ph.D., affiliation: Samsung Electronics }
+  - { name: Dr. Bonjae Koo, former: Ph.D., affiliation: Sungshin Women's University, email: bkoo@sungshin.ac.kr }
+  - { name: Dr. NoWoo Kwak, former: Ph.D., affiliation: LG Chem. }
+  - { name: Ms. YeonJu Kim, former: M.S., affiliation: Ecole Polytechnique Fédérale de Lausanne (EPFL) }
+  - { name: Dr. Sanghoon Ji, former: Postdoc, affiliation: Korea Institute of Civil Engineering and Building Technology (KICT) }
+  - { name: Mr. IL Lee, former: M.S., affiliation: "" }
+  - { name: Dr. Yuto Tomura, former: Visiting Student, affiliation: "" }
+  - { name: Dr. Buğra Kayaalp, former: Visiting Student, affiliation: "" }
+  - { name: Ms. SunA Park, former: M.S., affiliation: "" }
+  - { name: Ms. Ahreum Jang, former: M.S., affiliation: LG Chem. }
