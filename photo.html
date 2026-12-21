@@ -20,7 +20,7 @@ permalink: /photo/
     <div class="photo-grid">
       {% for e in events %}{% assign ey = e.year | append: "" %}{% if ey == y %}
       <figure class="photo">
-        <button type="button" class="photo-open" data-full="{{ '/images/photo/' | append: e.image | relative_url }}" data-caption="{{ e.title }} · {{ e.date }}, {{ e.place }}" aria-label="Enlarge photo: {{ e.title }}">
+        <button type="button" class="photo-open zoom-open" data-full="{{ '/images/photo/' | append: e.image | relative_url }}" data-caption="{{ e.title }} · {{ e.date }}, {{ e.place }}" aria-label="Enlarge photo: {{ e.title }}">
           <img src="{{ '/images/photo/' | append: e.image | relative_url }}" alt="{{ e.title }}" loading="lazy">
         </button>
         <figcaption>

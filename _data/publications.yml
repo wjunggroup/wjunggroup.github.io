@@ -30,9 +30,6 @@ covers:
   - image: ee3030b815.jpg
     paper: 144
     caption: Advanced Materials
-  - image: 6de357f3dd.jpg
-    paper: 136
-    caption: ACS Energy Letters
   - image: 0eabd27b6f.jpg
     paper: 130
     caption: Small
@@ -88,12 +85,14 @@ papers:
     authors: S. Nam†, M. Jo†, H.-I. Jeong†, H. Moon†, K. Park, Y. Park, H. Kim, S. Ahn, S. Jeon, S. Roh, B. Koo*, B.-K. Park*, J.-Y. Park*, and W. Jung*
     title: Nanocatalyst-Activated Robust Composite Air Electrodes for Protonic Ceramic Cells
     journal: ACS Catalysis (2026) Accepted
+    toc: 157.jpg
     equal: These authors contributed equally to this work.
   - 'no': 156
     year: 2026
     authors: D.-G. Lee†, H.-M. Yu†, Y. Shim†, B.-J. Min, .-R. Choi, H. Song, S. Cho, B. C. Park, Y. Yan, H. Y. Kim, J. H. Lee, J. M. Baik, W. Jung*, S. Hur* and H.-C. Song*
     title: Ultrasound-Driven Piezocatalytic Hydrogen Peroxide Generation and Application
     journal: Advanced Energy Materials (2026) 16 (43) e71488
+    toc: 156.jpg
     equal: These authors contributed equally to this work.
     notes:
       - Highlighted as a Back Cover of the issue
@@ -103,6 +102,7 @@ papers:
     authors: S. Nam†, H. Moon†, S. Roh†, N.-M. Lee, W. Kim, Y. Lee, S. Lee, B. Koo* and W. Jung*
     title: Ultrafast Solution-Processed Zr Surface Coating for Stabilizing LSCF Oxygen Electrodes
     journal: Journal of Materials Chemistry A (2026) 14 (56) 39006-39015
+    toc: 155.jpg
     equal: These authors contributed equally to this work.
     link: https://pubs.rsc.org/ta/article/14/56/39006/1293846/Ultrafast-solution-processed-Zr-surface-coating
   - 'no': 154
@@ -110,6 +110,7 @@ papers:
     authors: H. Choi+, E. Kang+, D. Oh+, S. Kim, H. Lim, M. Yoo, J. H. Lee, J. Yun, J.-S. Choi, K. Shin, Y.-S. Yum, C. Kim, O. Seo, A.l Tayal*, A. I. Frenkel*, W. Jung* and H. Y. Kim*
     title: Modulated Structure-Electronic Coupling at Pt/CeOx-TiO2 Interfaces Boosts Low-Temperature Preferential CO Oxidation
     journal: Angewandte Chemie International Ed. (2026) e7158452
+    toc: 154.jpg
     equal: These authors contributed equally to this work.
     notes:
       - Highlighted as a Inside Front Cover of the issue
@@ -119,6 +120,7 @@ papers:
     authors: J. J. Lee+, Y. B. Kim+, J. Lee, D. Oh, and W. Jung*
     title: Anion-Source Plasma Engineering of Surface Reconstruction in LaCoO3 for Oxygen Evolution
     journal: ACS Catalysis 16 (2026) 15,14636–14646
+    toc: 153.jpg
     equal: These authors contributed equally to this work.
     link: https://pubs.acs.org/doi/full/10.1021/acscatal.6c03169
   - 'no': 152
@@ -126,6 +128,7 @@ papers:
     authors: J. Kim+, G. G. Yang+, W. Lee+, S. Nam, J. Moon, H. Yang, J. Seo, Y. Choi, B. Jeong*, J. W. Han*, S. O. Kim*, and W. Jung*
     title: Quantitative Electrochemical Evaluation of Metal Nanocatalysts for Oxygen Exchange on Solid Oxide Cell Electrodes
     journal: Energy & Environmental Science 19 (2026) 15, 4932–4943
+    toc: 152.jpg
     equal: These authors contributed equally to this work.
     link: https://pubs.rsc.org/ee/article/doi/10.1039/d5ee07320k/1276358/Quantitative-electrochemical-evaluation-of-metal
   - 'no': 151
@@ -133,12 +136,14 @@ papers:
     authors: O. Moyo, J. Yang, M. Liang, H. Kim, W. Wang, Y. B. Kim, J. Zhang, W.Jung*, and H. Sun*
     title: High Entropy–Driven Performance Enhancement in Perovskite Oxides for Energy Conversion and Storage Systems
     journal: Carbon Energy (2026) e70262
+    toc: 151.jpg
     link: https://onlinelibrary.wiley.com/doi/10.1002/cey2.70262?utm_medium=article&utm_source=researchgate.net
   - 'no': 150
     year: 2026
     authors: J. Lee+, S. Nam+, H. Kim, P. Lee, S. Yoon, Y.-J. Park*, and W. Jung*
     title: Disentangling Degradation Mechanisms of Noble Metal-coated Titanium Porous Transport Layers for Water Electrolyzers
     journal: ACS Applied Materials & Interfaces 18 (2026) 24, 33814-33825
+    toc: 150.jpg
     equal: These authors contributed equally to this work.
     link: https://pubs.acs.org/doi/10.1021/acsami.6c02712
   - 'no': 149
@@ -146,6 +151,7 @@ papers:
     authors: G. B. Nam †, J. H. Seo †, Y. Kim, H. J. Kim, Y. J. Kim, S. J. Park, Y. Kim, H.-M. Yu, J. Lee, J. H. Lim, J. Lim, J. H. Kang, W. Jung, J. J. Jung, J. W. Han, S. E. Moon, S. J. Hwang, J.-H. Kang*, Z. Zhu*, and H. W. Jang*
     title: A High-Entropy Strategy for Chemoresistive Ethanol Sensors with Remarkably Rapid and Selective Respons
     journal: Advanced Science (2026) e75724
+    toc: 149.jpg
     equal: These authors contributed equally to this work.
     link: https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.75724
   - 'no': 148
@@ -153,6 +159,7 @@ papers:
     authors: C. Duah+, S. Jeon+, R. E. Agbenyeke, J. Seo, C. G. Kim, Y. K. Lee, S. J. Lee*, and W. Jung*
     title: A Degradation-Free Platform for Intrinsic Comparison of Metal Nanoparticles in Methane-Fueled SOFC Anodes
     journal: Journal of Materials Chemistry A 14 (2026) 21733-21742
+    toc: 148.jpg
     equal: These authors contributed equally to this work.
     link: https://pubs.rsc.org/en/content/articlelanding/2026/ta/d6ta01755j
   - 'no': 147
@@ -160,6 +167,7 @@ papers:
     authors: Y. B. Kim, J. J. Lee, J. Lee, Y. Hong, S. Kwak, and W. Jung*
     title: 'Strain-Driven Surface Reconstruction During the Alkaline Oxygen Evolution Reaction: A Model Thin-Film Study'
     journal: Advanced Materials 38 (2026) e72847
+    toc: 147.jpg
     notes:
       - 'Appears in Hot Topic: Surfaces and Interfaces'
     link: https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.72847?af=R
@@ -168,6 +176,7 @@ papers:
     authors: F. Colombo †, A. I. Tsiotsias †, D. Oh†, L. Nodari, G. I. Siakavelas, L. Joseph, X. Sun, N. D. Charisou, W. Jung*, M. Goula*, and S. Mascotto*
     title: Shapeshifting exsolved FeNi bimetallic nanostructures as catalytic switchers during the CO2-mediated ethane conversion
     journal: Nature Communications 17 (2026) 5117
+    toc: 146.jpg
     equal: These authors contributed equally to this work.
     link: https://www.nature.com/articles/s41467-026-71282-6
   - 'no': 145
@@ -175,12 +184,14 @@ papers:
     authors: F. Baiutti, M. Siebenhofer, W. Jung, and A. K. Opitz*
     title: 'Current trends in solid state ionics: Defect engineering and surface chemistry'
     journal: Solid State Ionics 437 (2026) 15, 117141
+    toc: 145.jpg
     link: https://www.sciencedirect.com/science/article/pii/S0167273826000172
   - 'no': 144
     year: 2026
     authors: Y. Hong†, H. Kim†, S. W. Lee †, Y. B. Kim, S. Jeon, S. Kim, H. Sun, J. Lee, S. Nam, S. Roh, T. H. Shin*, and W. Jung*
     title: 'Alkaline Leaching: a Facile Surface Activation Strategy to Improve the Reactivity of Air Electrodes for Solid Oxide Fuel Cells'
     journal: Advanced Materials (2026) e11053
+    toc: 144.jpg
     equal: These authors contributed equally to this work.
     notes:
       - 'Appears in Hot Topic: Surfaces and Interfaces'
@@ -191,12 +202,14 @@ papers:
     authors: C. H. Kim, C. H. Lee, M.-K. Lee, D. Oh, Y. Hong, H.-M. Yu, W. Jung, F. Hollmann, and C. B. Park*
     title: Hydrated CO2-mediated redox chemistry for biophotoelectrocatalytic oxyfunctionalization of C-H bonds
     journal: Nature Synthesis 5 (2026) 854-862
+    toc: 143.jpg
     link: https://www.nature.com/articles/s44160-026-00998-6
   - 'no': 142
     year: 2026
     authors: J. Seo†, S. Jeon†, H. Kim, S. Kwak, D. Oh, B. Koo, J. Kim, J. H. Kim, and W. Jung*
     title: Effect of Atomic Layer Deposition of Ultra-thin Oxide on Reactivity and Durability of Perovskite Oxygen Electrodes
     journal: Advanced Materials (2026) e13655
+    toc: 142.jpg
     equal: These authors contributed equally to this work.
     notes:
       - Highlighted as a Front Cover of the issue
@@ -206,6 +219,7 @@ papers:
     authors: H. Kim †, J. Liu †, K. Jang †, B. Koo, J. K. Kim, J. Seo, C. Jung, P.-P. Choi *, F. Ciucci *, and W. Jung*
     title: 'An Ideal Surface Reveals How Active It Is and Why It Degrades: SrTi0.5Fe0.5O3-δ Model Thin Film with Atomically Flat Terraces-a Case Study'
     journal: Journal of the American Chemical Society 148 (2026) 2330–2341
+    toc: 141.jpg
     equal: These authors contributed equally to this work.
     link: https://pubs.acs.org/doi/10.1021/jacs.5c15728
   - 'no': 140
@@ -213,6 +227,7 @@ papers:
     authors: D.-K. Lim†, J. Kim†, S. Nam, B. Koo, J. H. Kim, B. Jeong, Y. Choi, and W. Jung*
     title: Cesium-Promoted Nickel-Ceria Anodes for Enhanced Stability and Performance in Low-Temperature Solid Oxide Fuel Cells
     journal: ACS Nano 20 (2026) 1983–1993
+    toc: 140.jpg
     equal: These authors contributed equally to this work.
     link: https://pubs.acs.org/doi/10.1021/acsnano.5c13807
   - 'no': 139
@@ -220,12 +235,14 @@ papers:
     authors: S. Lee, H. Choi, S. Kim, J. H. Lee, Y. Choi, J. D. Yoo, M. Park, H. G. Seo, K. Kim, E. J. Crumlin, B. Jeong*, H. Y. Kim*, and W. Jung*
     title: Fuel concentration directs the reaction path of methane oxidation over Pt-ceria catalyst
     journal: Chemical Engineering Journal 527 (2025) 171898
+    toc: 139.jpg
     link: https://doi.org/10.1016/j.cej.2025.171898
   - 'no': 138
     year: 2025
     authors: S. Ahn†, K. I. Shim†, H. Kim, S. Nam, Y. Hong, D. Oh, U. Kim, J. H. Kim*, J. W. Han*, and W. Jung*
     title: Doping-enabled Symmetry Control in BaCoO3 for Enhanced Oxygen Reduction
     journal: Small (2025) e12017
+    toc: 138.jpg
     equal: These authors contributed equally to this work.
     link: http://doi.org/10.1002/smll.202512017
   - 'no': 137
@@ -233,12 +250,14 @@ papers:
     authors: T. Defferriere*, Y. B. Kim, C Gilgenbach, J. M. LeBeau, W. Jung and H. L. Tuller*
     title: 'Grain Boundary Space Charge Engineering of Solid Oxide Electrolytes: Model Thin Film Study'
     journal: Advanced Functional Materials (2025) e17177
+    toc: 137.jpg
     link: https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202517177
   - 'no': 136
     year: 2025
     authors: S. Ahn+, D. Kim+, I. Jeong+, H. Kang, I. Lim, G. Heo, D.-K. Lim, J. K. Kim, K.-M. Roh, B. Koo, J. H. Kim*, K. T. Lee*, and W. Jung*
     title: Promotion of Reversible Fuel-Power Generation in Protonic Ceramic Electrochemical Cell via Water-Mediated Ex-Solution
     journal: ACS Energy Letters 10 (2025) 4948-4956
+    toc: 136.jpg
     equal: These authors contributed equally to this work.
     link: http://doi.org/10.1021/acsenergylett.5c02146
   - 'no': 135
@@ -246,6 +265,7 @@ papers:
     authors: N. Tsvetkov+, H. G. Seo+, J. Seo, B. Koo, H. Kim, K-.H. Kim, S. Ahn, J. K. Kang*, and W. Jung*
     title: Suppressing grain growth and thermo-chemical decomposition of perovskite oxide nanoparticles via B-site cation surface stabilization
     journal: Chemical Engineering Journal 522 (2025) 168008
+    toc: 135.jpg
     equal: These authors contributed equally to this work.
     link: https://pubs.acs.org/journal/jacsat?ref=breadcrumb
   - 'no': 134
@@ -253,6 +273,7 @@ papers:
     authors: H. Song+, J. Lee+, K. T. Bae+, T. Lee+, W. Jung*, K. T. Lee*, and J. Bae*
     title: Reactive element and Cu doped (Mn,Co)3O4 as a protective coating for SOFC metallic interconnects
     journal: Journal of Korean Ceramic Society 62 (2025) 1242–1257
+    toc: 134.jpg
     equal: These authors contributed equally to this work.
     link: http://doi.org/10.1007/s43207-025-00535-9
   - 'no': 133
@@ -260,18 +281,21 @@ papers:
     authors: H. Sun*, Z. Wei, Z. Wei, H. Kim, Y. Zhang, J. Zhang, M. Liang, W. Jung*
     title: 'Unlocking the Potential of Strontium Iridate for Oxygen Evolution Reaction: From Fundamental Insights to Advanced Electrocatalyst Design'
     journal: Journal of Materials Chemistry A 13 (2025) 27758-27771
+    toc: 133.jpg
     link: http://doi.org/10.1039/D5TA04873G
   - 'no': 132
     year: 2025
     authors: F. L. Buchauer*, S. Kim, S. B. Simonsen, R. Lee, W. Jung, C. Chatzichristodoulou*
     title: Stability and Exsolution of Sr0.98Ti0.7Fe0.25Ni0.05O3 for the Oxygen Evolution Reaction in an Alkaline Environment
     journal: Journal of the American Chemical Society 147 (2025) 26402-26413
+    toc: 132.jpg
     link: https://pubs.acs.org/doi/10.1021/jacs.5c05748
   - 'no': 131
     year: 2025
     authors: J. Lee+, S. Kim+, Y. B. Kim, D. Oh, S. Ahn, Y. Choi, S.-Y. Chung,* W. Jung*
     title: Multiple variations in LaCoO3 by Ca substitution activate oxygen evolution reaction
     journal: Chemical Engineering Journal 520 (2025) 165615
+    toc: 131.jpg
     equal: These authors contributed equally to this work
     link: https://doi.org/10.1016/j.cej.2025.165615
   - 'no': 130
@@ -279,6 +303,7 @@ papers:
     authors: D. Lee+, H. Kim+, S. J. Jeong+, H. Yu+, I. Jeong*, W. Jung*, K. T. Lee*
     title: Anion Sublattice Engineering via Fluorine Doping to Enhance δ-Bi2O3 Stability for Low-Temperature Solid Oxide Electrochemical Cells
     journal: Small (2025) 2503922
+    toc: 130.jpg
     equal: These authors contributed equally to this work
     notes:
       - 'This article also appears in Hot Topic: Fluorine Chemistry'
@@ -288,6 +313,7 @@ papers:
     authors: H. Kang+, Y. J. Park+, S. Y. Baek+, J. Kim, S. Ahn, I. Lim, G. Heo, W. Jung*, J. H. Kim*
     title: 'Recent breakthroughs in cathode of protonic ceramic fuelcells: Materials, functionalization, and future perspectives'
     journal: InfoMat (2025) e70025
+    toc: 129.jpg
     equal: These authors contributed equally to this work
     link: https://doi.org/10.1002/inf2.70025
   - 'no': 128
@@ -295,6 +321,7 @@ papers:
     authors: S. Kim+, S. Nam+, W. Jung, H. Kim, Y. Choi*, and H. Kim*
     title: Designing Highly Active and Stable Ni-exsolved LaMnO3 Perovskite Catalysts for Dry Reforming of Methane via Ca Substitution
     journal: ACS Catalysis 15 (2025) 6812-6825
+    toc: 128.jpg
     equal: These authors contributed equally to this work
     link: https://doi.org/10.1021/acscatal.5c00570
   - 'no': 127
@@ -302,6 +329,7 @@ papers:
     authors: J. Lee+, S. Nam+, H. Kim, P. Lee, S. Yoon, Y.-J. Park*, and W. Jung*
     title: Accelerated Degradation of Pt-coated Ti Porous Transport Layers Under Dynamic Potential Pulses in PEMWEs
     journal: Journal of Materials Chemistry A 13 (2025) 13495-13502
+    toc: 127.jpg
     equal: These authors contributed equally to this work
     link: https://doi.org/10.1039/d5ta00960j
   - 'no': 126
@@ -309,6 +337,7 @@ papers:
     authors: M. Liang+, J. Kim+, X. Xu, H. Sun, Y. Song, S. Jeon, T. H. Shin*, Z. Shao* and W. Jung*
     title: 'Electricity-to-ammonia interconversion in protonic ceramic cells: advances, challenges and perspectives'
     journal: Energy & Environmental Science 18 (2025) 3526-3552
+    toc: 126.jpg
     equal: These authors contributed equally to this work
     link: https://doi.org/10.1039/d4ee06100d
   - 'no': 125
@@ -316,6 +345,7 @@ papers:
     authors: H. Kim+, H. G. Seo+, S. Ahn, H. L. Tuller*, and W. Jung*
     title: Unveiling Critical Role of Metal Oxide Infiltration in Controlling the Surface Oxygen Exchange Activity and Polarization of SrTi1-xFexO3-δ Perovskite Oxide Electrodes
     journal: Journal of Materials Chemistry A 13 (2025) 9708
+    toc: 125.jpg
     equal: These authors contributed equally to this work
     notes:
       - 'From the themed collection: Journal of Materials Chemistry A HOT Papers'
@@ -325,6 +355,7 @@ papers:
     authors: J. Kim+, H. Kim+, S. Nam, Y. Choi*, and W. Jung*
     title: Exploring gas/solid interface reactions of solid oxide cell electrodes via model thin film systems
     journal: EcoMat 7 (2025) e70007
+    toc: 124.jpg
     equal: These authors contributed equally to this work
     notes:
       - invited review
@@ -334,6 +365,7 @@ papers:
     authors: S. Kim+, J. Lee+, Y. B. Kim, D. Oh, J. K. Kim, B. Koo, H. Kim, G. H. Jung, M. Kim, G. Doo, J. Seo, T. J. Lim, K. Kim*, J. W. Han* and W. Jung*
     title: Enhanced Alkaline Water Electrolysis by Rational Decoration of RuOx with In Situ Grown CoFe Nanolayer
     journal: ACS Nano 19 (2025) 10026-10037
+    toc: 123.jpg
     equal: These authors contributed equally to this work
     link: https://doi.org/10.1021/acsnano.4c16691
   - 'no': 122
@@ -341,6 +373,7 @@ papers:
     authors: J. K. Kim +, S. Kim +, Y. B. Kim +, B. Koo, D. Oh, H. Kim, K. Kim*, J. W. Han*, W. Jung*
     title: Designing Supported Nanoparticles via Synergistic Ex-Solution and Phosphorization for Tailored Active Site Generation
     journal: Advanced Materials 37 (2025) 2417576
+    toc: 122.jpg
     notes:
       - Inside Front Cover
       - 'This article also appears in: Hot Topic: Water Splitting'
@@ -350,24 +383,28 @@ papers:
     authors: Y. B. Kim, S. Kim, Y. Hong, J. Lee, H. Sun*, and W. Jung*
     title: Tailoring dynamic surface reconstruction on nickel oxalate for enhanced hydrogen production and zinc–ethanol–air battery
     journal: Carbon Energy 7 (2025) e696
+    toc: 121.jpg
     link: https://doi.org/10.1002/cey2.696
   - 'no': 120
     year: 2025
     authors: G. G. Yang, H. M. Jin, M. Park, M. Kim, D.-W. Shin, S. O. Kim*, W. Jung* and S. Lee* Monodisperse Pt nanoparticle arrays via block copolymer
     title: nanopatterning and their reaction kinetics on CO oxidation
     journal: Nanoscale 17 (2025) 3402–3410
+    toc: 120.jpg
     link: http://doi.org/10.1039/D4NR03582H
   - 'no': 119
     year: 2024
     authors: D. Oh, Y.-R. Jo, J. Chang, H. An, H. J. Kim, J. M. Vohs, W. Jung, and S. Lee*
     title: Impact of CaO-modified Gamma-Al2O3 Support on CO Oxidation Activity of Pt/LaFeO3 Catalyst
     journal: ACS Applied Materials & Interfaces 16 (2024) 64714–64724
+    toc: 119.jpg
     link: http://doi.org/10.1021/acsami.4c13600
   - 'no': 118
     year: 2024
     authors: S. Nam+, J. Kim+, H. Kim+, and W. Jung*
     title: Surface Functionalizing for High-temperature Ceramic Fuel Cells Using Electrochemical Deposition Technique
     journal: InfoScience (2024) e12026
+    toc: 118.jpg
     equal: These authors contributed equally to this work
     notes:
       - invited review
@@ -377,6 +414,7 @@ papers:
     authors: Y. Choi+, H. Ha+, J. Kim, H. G. Seo, H. Choi, B. Jeong, J. D. Yoo, E. J. Crumlin, G. Henkelman, H. Y. Kim*, and W. Jung*
     title: Unveiling Direct Electrochemical Oxidation of Methane at the Ceria/Gas Interface
     journal: Advanced Materials 36 (2024) 2403626
+    toc: 117.jpg
     equal: These authors contributed equally to this work
     notes:
       - Back Cover
@@ -387,6 +425,7 @@ papers:
     authors: S. Park+, D. Oh+, M. G. Jang+, H. Seo, U. Kim, J. Ahn, Y. Choi, D. Shin, J. W. Han*, W. Jung*, and I.-D. Kim*
     title: Unmatched Redox Activity of Palladium-Doped Indium Oxide Oxygen Carrier for Low-Temperature CO2 Splitting
     journal: ACS Nano 18 (2024) 25577–25590
+    toc: 116.jpg
     equal: These authors contributed equally to this work
     notes:
       - Supplementary Cover
@@ -396,6 +435,7 @@ papers:
     authors: S. Jeon+, W.-G. Jung+, H. Bae+, S. Ahn, B. Koo, W. Yu, S. Kim, D. Oh, U. Kim, S. A. Barnett*, J. Seo*, B.-J. Kim*, and W. Jung*
     title: 'Concurrent Amorphization and Nanocatalyst Formation in Cu-substituted Perovskite Oxide Surface: Effects on Oxygen Reduction Reaction at Elevated Temperatures'
     journal: Advanced Materials 36 (2024) 2404103
+    toc: 115.jpg
     equal: These authors contributed equally to this work
     notes:
       - Front Cover
@@ -406,18 +446,21 @@ papers:
     authors: H. Sun+, L. Li+, Y. Chen+, Y. B. Kim, H. Kim, L. Fei, Z. Shao*, and W. Jung*
     title: Crystal Structure Optimization of Copper Oxides for Benzyl Alcohol Oxidation Reaction
     journal: Chemical Communications 60 (2024) 7224-7227
+    toc: 114.jpg
     link: http://doi.org/10.1039/d4cc01751j
   - 'no': 113
     year: 2024
     authors: H. G. Seo*, H. Kim, W. Jung, and H. L. Tuller*
     title: Reversal of chronic surface degradation of Sr(Ti,Fe)O3 perovskite-based fuel cell cathodes by surface acid/base engineering
     journal: 'Applied Catalysis B: Environment and Energy 355 (2024) 124127'
+    toc: 113.jpg
     link: https://www.sciencedirect.com/science/article/pii/S0926337324004867
   - 'no': 112
     year: 2024
     authors: H. Shin+, J. Seo+, S. Jeon+, S. J. Jeong, J. Kim, S. Lee, J. J. Lee, and W. Jung*
     title: Enhanced Catalytic Activity and Stability of SOFC Electrodes through Plasma-driven Surface Modification
     journal: Journal of Materials Chemistry A 12 (2024) 10695-10703
+    toc: 112.jpg
     equal: These authors contributed equally to this work
     notes:
       - Back Cover
@@ -427,6 +470,7 @@ papers:
     authors: S. Nam+, J. Kim+, H. Kim, S. Ahn, S. Jeon, Y. Choi*, B.-K Park*, and W. Jung*
     title: Revitalizing oxygen reduction reactivity of composite oxide electrodes via electrochemically deposited PrOx nanocatalysts
     journal: Advanced Materials 36 (2024) 2307286
+    toc: 111.jpg
     equal: These authors contributed equally to this work
     notes:
       - Frontispiece
@@ -436,6 +480,7 @@ papers:
     authors: S. Park+, M. Kim+, Y. Lim, D. Oh, J. Ahn, C. Park, S. Woo, W. Jung, J. Kim, and I.-D. Kim*
     title: Dual-Photosensitizer Synergy Empowers Ambient Light Photoactivation of Indium Oxide for High-Performance NO2 Sensing
     journal: Advanced Materials 36 (2024) 2313731
+    toc: 110.jpg
     equal: These authors contributed equally to this work
     link: http://doi.org/10.1002/adma.202313731
   - 'no': 109
@@ -443,6 +488,7 @@ papers:
     authors: D. Kim+, I. Jeong+, S. Ahn+, S. Oh, H.-N. Im, H. Bae, S.-J. Song*, C.-W. Lee*, W. Jung*, and K. Lee*
     title: On the Role of Bimetal-doped BaCoO3-δ Perovskites as Highly Active Oxygen Electrodes of Protonic Ceramic Electrochemical Cells
     journal: Advanced Energy Materials 14 (2024) 2304059
+    toc: 109.jpg
     equal: These authors contributed equally to this work
     notes:
       - Back Cover
@@ -452,12 +498,14 @@ papers:
     authors: J. Kim, J. Lee, S. Kim, and W. Jung*
     title: Improved Catalytic Properties of Fluorine-Doped La0.6Sr0.4Co0.2Fe0.8O3-δ for Air Electrode with High-Performance Metal-Air Batteries
     journal: Electronic Materials Letters 20 (2024) 450-458
+    toc: 108.jpg
     link: https://doi.org/10.1007/s13391-023-00483-8
   - 'no': 107
     year: 2024
     authors: M.-J. Kim+, M. A. Hassan+, C. Lee+, W.-G. Jung, H. Bae, S. Jeon, W. Jung, J.-S. Ha, J. H. Shim, J.-H. Park, S.-W. Ryu, and B.-J. Kim*
     title: Maximizing Photoelectrochemical Performance in Metal-Oxide Hybrid Composites via Amorphous Exsolution—A New Exsolution Mechanism for Heterogeneous Catalysis
     journal: Small 20 (2024) 2308934
+    toc: 107.jpg
     equal: These authors contributed equally to this work
     notes:
       - Inside Front Cover
@@ -467,6 +515,7 @@ papers:
     authors: S. H. Cho+, M.-J. Choi+, B. Koo+, J. Kim, T. H. Lee, J. M. Suh, T. H. Eom, S. Y. Park, T. Kim, W. Jung*, and H. W. Jang*
     title: Rapid and Ultrahighly Sensitive Ethanol Sensing in p-type SrTi1-xFexO3
     journal: 'Sensors and Actuators B: Chemical 403 (2023) 135-137'
+    toc: 106.jpg
     equal: These authors contributed equally to this work
     link: https://www.sciencedirect.com/science/article/pii/S0925400523018555
   - 'no': 105
@@ -474,6 +523,7 @@ papers:
     authors: H. Sun+, X. Xu+, H. Kim, Z. Shao*, and W. Jung*
     title: Advanced Electrocatalysts with Unusual Active Sites for Electrochemical Water Splitting
     journal: InfoMat 6 (2024) e12494
+    toc: 105.jpg
     equal: These authors contributed equally to this work
     link: https://doi.org/10.1002/inf2.12494
   - 'no': 104
@@ -481,6 +531,7 @@ papers:
     authors: S. E. Jo+, S. Jeon+, H. J. Kim, B. C. Yang, K. Ju, T. M. Gür, W. Jung*, and J. An*
     title: Simultaneous Performance and Stability Enhancement in Intermediate Temperature Solid Oxide Fuel Cells by Powder-Atomic Layer Deposited LSCF@ZrO2 Cathodes
     journal: Small Methods 8 (2024) 2300790
+    toc: 104.jpg
     equal: These authors contributed equally to this work
     notes:
       - Back Cover
@@ -490,6 +541,7 @@ papers:
     authors: R. E. Agbenyeke+, S. Jeon+, C. Duah, S. Y. Shin, J. Seo, M. A. Alkhalifah, J. H. Kim, R. Shin, Y. K. Lee, W. Jung*, and C. G. Kim*
     title: High-density monodispersed nickel nanoparticles as highly functional and thermally robust catalysts for solid oxide fuel cells
     journal: Nano-Structures & Nano-Objects 35 (2023) 101014
+    toc: 103.jpg
     equal: These authors contributed equally to this work
     link: https://doi.org/10.1016/j.nanoso.2023.101014
   - 'no': 102
@@ -497,6 +549,7 @@ papers:
     authors: G.-H. Lee+, D. H. Lee+, W. Jeon+, J. Yoon, K. Ahn, K. S. Nam, M. Kim, J. K. Kim, Y. H. Koo, J. Joo, W. Jung, J. Lee, J. Nam, S. Park*, J.-W. Jeong*, and S. Park*
     title: Conductance stable and mechanically durable bi-layer EGaIn composite-coated stretchable fiber for 1D bioelectronics
     journal: Nature Communications 14 (2023) 4173
+    toc: 102.jpg
     equal: These authors contributed equally to this work
     link: https://doi.org/10.1038/s41467-023-39928-x
   - 'no': 101
@@ -504,6 +557,7 @@ papers:
     authors: J. H. Kim+, D. Kim+, S. Ahn+, K. J. Kim, S. Jeon, D.-K. Lim, J. K. Kim, U. Kim, H.-N. Im, B. Koo, K. T. Lee*, and W. Jung*
     title: A universal oxygen electrode for reversible solid oxide electrochemical cells at reduced temperatures
     journal: Energy & Environmental Science 16 (2023) 3803-3814
+    toc: 101.jpg
     equal: These authors contributed equally to this work
     link: https://pubs.rsc.org/en/content/articlehtml/2023/ee/d2ee04108a
   - 'no': 100
@@ -511,6 +565,7 @@ papers:
     authors: J. Ahn+, S. Park+, D. Oh, Y. Lim, J. Nam, J. Kim, W. Jung, and I.-D. Kim*
     title: Rapid Joule Heating Synthesis of Oxide-Socketed High-Entropy Alloy Nanoparticles as CO2 Conversion Catalysts
     journal: ACS Nano 17 (2023) 12188-12199
+    toc: 100.jpg
     equal: These authors contributed equally to this work
     notes:
       - Supplementary Cover
@@ -520,6 +575,7 @@ papers:
     authors: D. Oh+, F. Colombo+, L. Nodari, J. H. Kim, J. K. Kim, S. Lee, S. Kim, S. Kim . D.-K. Lim, J. Seo, S. Ahn, S. Mascotto*, and W. Jung*
     title: Rocking chair-like movement of ex-solved nanoparticles on the Ni-Co doped La0.6Ca0.4FeO3-δ oxygen carrier during chemical looping reforming coupled with CO2 splitting
     journal: 'Applied Catalysis B: Environmental 332 (2023) 122745'
+    toc: 99.jpg
     equal: These authors contributed equally to this work
     link: https://www.sciencedirect.com/science/article/pii/S0926337323003880
   - 'no': 98
@@ -527,6 +583,7 @@ papers:
     authors: D.-H. Kim+, J. K. Kim+, D. Oh, S. Park, Y. B. Kim, J. Ko, W. Jung*, and I.-D. Kim*
     title: Ex-Solution Hybrids Functionalized on Oxide Nanofibers for Highly Active and Durable Catalytic Materials
     journal: ACS Nano 17 (2023) 5842-5851
+    toc: 98.jpg
     equal: These authors contributed equally to this work
     link: https://pubs.acs.org/doi/pdf/10.1021/acsnano.2c12580
   - 'no': 97
@@ -534,6 +591,7 @@ papers:
     authors: J. K. Kim+, S. Kim+, S. Kim, H. J. Kim, K. Kim*, W. Jung*, and J. W. Han*
     title: Dynamic Surface Evolution of Metal Oxides for Autonomous Adaptation to Catalytic Reaction Environments
     journal: Advanced Materials 35 (2023) 2203370
+    toc: 97.jpg
     equal: These authors contributed equally to this work
     notes:
       - Frontispiece
@@ -543,6 +601,7 @@ papers:
     authors: S. Park, S. Jeon, H. Kim, J. Philips, D. Oh, J. Ahn, M. Kim, C. Park, S. Hong, J. Kim, W. Jung, and I.-D. Kim*
     title: Imparting metal oxides with high sensitivity toward light-activated NO2 detection via tailored interfacial chemistry
     journal: Advanced Functional Materials (2023) 2214008
+    toc: 96.jpg
     notes:
       - Back Cover
     link: https://onlinelibrary.wiley.com/doi/10.1002/adfm.202214008
@@ -551,6 +610,7 @@ papers:
     authors: H. Sun+, L. Li+, Y. Chen+, H. Kim, X. Xu, D. Guan, Z. Hu, L. Zhang*, Z. Shao*, and W. Jung*
     title: Boosting ethanol oxidation by NiOOH-CuO nano-heterostructure for energy-saving hydrogen production and biomass upgrading
     journal: 'Applied Catalysis B: Environmental 325 (2023) 122388'
+    toc: 95.jpg
     equal: These authors contributed equally to this work
     link: https://www.sciencedirect.com/science/article/pii/S0926337323000310
   - 'no': 94
@@ -558,12 +618,14 @@ papers:
     authors: S. Park, Y. Lim, D. Oh, J. Ahn, C. Park, M. Kim, W. Jung, J. Kim, and I.-D. Kim*
     title: Steering selectivity in detection of exhaled biomarkers over oxide nanofibers dispersed with noble metals
     journal: Journal of Materials Chemistry A 11 (2023) 3535-3545
+    toc: 94.jpg
     link: https://pubs.rsc.org/en/content/articlelanding/2023/ta/d2ta07226b
   - 'no': 93
     year: 2023
     authors: Y. B. Kim+, S. Kim+, J. Kim, J. K. Kim, S. J. Jeong, D. Oh, and W. Jung*
     title: Synthesis of Highly Tunable Alloy Nanocatalyst through Heterogeneous Doping Method
     journal: Advanced Science 10(5) (2023) 2370029
+    toc: 93.jpg
     equal: These authors contributed equally to this work
     notes:
       - Back Cover
@@ -573,6 +635,7 @@ papers:
     authors: H. Sun+, H. Kim+, X. Xu, L. Fei, W. Jung*, and Z. Shao*
     title: Thin Films Fabricated by Pulsed Laser Deposition for Electrocatalysis
     journal: Renewables 1(1) (2023) 21-38
+    toc: 92.jpg
     equal: These authors contributed equally to this work
     link: https://www.chinesechemsoc.org/doi/10.31635/renewables.022.202200002
   - 'no': 91
@@ -580,6 +643,7 @@ papers:
     authors: N. Tsvetkov+, D. Kim+, I. Jeong+, J. H. Kim+, S. Ahn, K. T. Lee*, and W. Jung*
     title: Advances in Materials and Interface Understanding in Protonic Ceramic Fuel Cells
     journal: Advanced Materials Technologies (2022) 2201075
+    toc: 91.jpg
     equal: These authors contributed equally to this work
     link: https://onlinelibrary.wiley.com/doi/10.1002/admt.202201075
   - 'no': 90
@@ -587,6 +651,7 @@ papers:
     authors: S. Jeon+, J. Seo+, J.W. Shin+, S. Lee, H.G. Seo, S. Lee, N. Tsvetkov, J. Kim, J. An*, and W. Jung*
     title: Metal-oxide nanocomposite catalyst simultaneously boosts the oxygen reduction reactivity and chemical stability of solid oxide fuel cell cathode
     journal: Chemical Engineering Journal 455 (2023) 140611
+    toc: 90.jpg
     equal: These authors contributed equally to this work
     link: https://www.sciencedirect.com/science/article/pii/S1385894722060910?via%3Dihub
   - 'no': 89
@@ -594,18 +659,21 @@ papers:
     authors: S. Lee, S. Kim, T. Kim, C. Lin, W.-J. Lee, S.-J. Kim, R. J Gorte, and W. Jung*
     title: The effects of iron oxide overlayers on Pt for CO oxidation
     journal: Catalysis Communications 172 (2022) 106549
+    toc: 89.jpg
     link: https://www.sciencedirect.com/science/article/pii/S1566736722001546
   - 'no': 88
     year: 2022
     authors: S. S. Ha, B. Koo, I. H. Cho, J. Kim, J-W. Kim, W. Jung, and D. Y. Noh∗
     title: 'Strain Relaxation in Epitaxial SrTi0.5Fe0.5O3−δ Thin Films on LaAlO3: an X-ray Reciprocal Space Mapping Study'
     journal: Journal of Physics and Chemistry of Solids 173 (2022) 111104
+    toc: 88.jpg
     link: https://www.sciencedirect.com/science/article/pii/S0022369722005212?via%3Dihub
   - 'no': 87
     year: 2022
     authors: J. Kim+, Y. Choi+, D.-K. Lim, J. Yoo, H. G. Seo, S. Kim, S. Kim, and W. Jung*
     title: Electrochemically plated nickel-decorated ceria nanostructures for direct hydrocarbon solid oxide fuel cell electrodes
     journal: Journal of Materials Chemistry A 10 (2022) 20886-20895
+    toc: 87.jpg
     equal: These authors contributed equally to this work.
     notes:
       - 'From the themed collection: Journal of Materials Chemistry A HOT Papers'
@@ -615,6 +683,7 @@ papers:
     authors: H. Sun+, J. Liu+, H. Kim, S. Song, L. Fei, Z. Hu, H.-J. Lin, C.-T. Chen, F. Ciucci*, and W. Jung*
     title: Ni-doped CuO Nanoarrays Activate Urea Adsorption and Stabilizes Reaction Intermediates to Achieve High-performance Urea Oxidation Catalysts
     journal: Advanced Science 9 (2022) 2204800
+    toc: 86.jpg
     equal: These authors contributed equally to this work.
     link: https://onlinelibrary.wiley.com/doi/10.1002/advs.202204800
   - 'no': 85
@@ -622,6 +691,7 @@ papers:
     authors: H. G. Seo, D. H. Kim, J. Seo, S. J. Jeong, J. Kim, H. L. Tuller, J.-W. Son*, and W. Jung*
     title: High-Performance and Durable Fuel Cells using Co/Sr-Free Fluorite-Based Mixed Conducting (Pr,Ce)O2-δ Cathode
     journal: Advanced Energy Materials 12 (2022) 2202101
+    toc: 85.jpg
     notes:
       - Front Cover
     link: https://onlinelibrary.wiley.com/doi/10.1002/aenm.202202101
@@ -630,6 +700,7 @@ papers:
     authors: J. Liu+, J. K. Kim+, Y. Wang+, H. Kim+, A. Belotti, B. Koo, Z. Wang, W. Jung*, and F. Ciucci*
     title: 'Understanding and mitigating A-site surface enrichment in Ba-containing perovskites: a combined computational and experimental study of BaFeO3'
     journal: Energy & Environmental Science 15 (2022) 4069-4082
+    toc: 84.jpg
     equal: These authors contributed equally to this work.
     notes:
       - Front Cover
@@ -639,6 +710,7 @@ papers:
     authors: Y. Choi+, H.-J. Cho+, J. Kim, J.-Y. Kang, J. Seo, J. H. Kim, S. J. Jeong, D.-K. Lim, I.-D. Kim*, and W. Jung*
     title: Nanofiber Composites as Highly Active and Robust Anodes for Direct-Hydrocarbon Solid Oxide Fuel Cells
     journal: ACS Nano 16(9) (2022) 14517–14526
+    toc: 83.jpg
     equal: These authors contributed equally to this work.
     link: https://pubs.acs.org/doi/10.1021/acsnano.2c04927
   - 'no': 82
@@ -646,6 +718,7 @@ papers:
     authors: J. Seo+, S. Jeon+, S. Lee, D.-K. Lim, J. H. Kim, J. H. Kim, S. Ahn, and W. Jung*
     title: Oxidative Strong Metal Support Interaction Induced by Amorphous TiOx Seed Layer Boosts the Electrochemical Performance and High-temperature Durability of Pt Nanocatalysts
     journal: ACS Catalysis 12 (2022) 8593−8600
+    toc: 82.jpg
     equal: These authors contributed equally to this work.
     link: https://pubs.acs.org/doi/10.1021/acscatal.2c00947
   - 'no': 81
@@ -653,12 +726,14 @@ papers:
     authors: A. I. Tsiotsias, B. Ehrhardt, B. Rudolph, L. Nodari, S. Kim, W. Jung, N. D. Charisiou, M. A. Goula, and S. Mascotto*
     title: Bimetallic exsolved heterostructures of controlled composition with tunable catalytic properties
     journal: ACS Nano 16(6) (2022) 8904-8916
+    toc: 81.jpg
     link: https://pubs.acs.org/doi/10.1021/acsnano.1c11111
   - 'no': 80
     year: 2022
     authors: I. Jeong+, S. J. Jeong+, B.-H. Yun+, J.-W. Lee, C.-W. Lee*, W. Jung*, and K. T. Lee*
     title: Physically driven enhancement of the stability of Bi2O3-based ionic conductors via grain boundary engineering
     journal: NPG Asia Materials 14 (2022) 53
+    toc: 80.jpg
     equal: These authors contributed equally to this work.
     link: https://www.nature.com/articles/s41427-022-00402-7
   - 'no': 79
@@ -666,6 +741,7 @@ papers:
     authors: S. Kim+, J.-W. Jung+, D. Song, S.-H. Cho, J. Kim, J. K. Kim, D. Oh, H. Sun, E. Cho, I.-D. Kim*, and W. Jung*
     title: Exceptionally durable CoFe-exsolved Sr0.95Nb0.1Co0.7Fe0.2O3–δ catalyst for rechargeable Zn–air batteries
     journal: 'Applied Catalysis B: Environmental 315 (2022) 121553'
+    toc: 79.jpg
     equal: These authors contributed equally to this work.
     link: https://www.sciencedirect.com/science/article/abs/pii/S0926337322004945
   - 'no': 78
@@ -673,6 +749,7 @@ papers:
     authors: H. Sun+, X. Xu+, H. Kim, W. Jung, W. Zhou*, and Z. Shao*
     title: 'Electrochemical Water Splitting: Bridging the Gaps between Fundamental Research and Industrial Applications'
     journal: Energy & Environmental Materials (2022)
+    toc: 78.jpg
     equal: These authors contributed equally to this work.
     link: https://onlinelibrary.wiley.com/doi/abs/10.1002/eem2.12441
   - 'no': 77
@@ -680,6 +757,7 @@ papers:
     authors: S. Park+, D. Oh+, J. Ahn, J. K. Kim, D. H. Kim, S. Kim, C. Park, W. Jung*, and I. -D. Kim*
     title: Promoting ex-solution from metal-organic framework-mediated oxide scaffold for highly active and robust catalysts
     journal: Advanced Materials 34 (2022) 2201109
+    toc: 77.jpg
     equal: These authors contributed equally to this work.
     notes:
       - Frontispiece
@@ -689,12 +767,14 @@ papers:
     authors: H. Sun, H. Kim, S. Song, and W. Jung *
     title: Copper Foam-Derived Electrodes as Efficient Electrocatalysts for Conventional and Hybrid Water Electrolysis
     journal: 'Materials Reports: Energy 2(2) (2022) 100092'
+    toc: 76.jpg
     link: https://www.sciencedirect.com/science/article/pii/S2666935822000234
   - 'no': 75
     year: 2022
     authors: J. Seo+, S. Kim+, S. Jeon, S. Kim, J. H. Kim*, and W. Jung *
     title: Nanoscale Interface Engineering for Solid Oxide Fuel Cells using Atomic Layer Deposition
     journal: Nanoscale Advances 4 (2022) 1060-1073
+    toc: 75.jpg
     equal: These authors contributed equally to this work.
     notes:
       - Invited review
@@ -704,6 +784,7 @@ papers:
     authors: J. H. Kim, J. Hong, D.-K. Lim, S. Ahn, J. Kim, J. K. Kim, D. Oh, S. Jeon, S.-J. Song*, and W. Jung *
     title: Water as Hole-Predatory Instrument to Create Metal Nanoparticles on Triple-Conducting Oxides
     journal: Energy & Environmental Science 15 (2022) 1097-1105
+    toc: 74.jpg
     notes:
       - Back Cover
     link: https://www.wjunggroup.com/_files/ugd/41be13_c4a9a551b4aa4544b642b703d6f9c3ca.pdf
@@ -712,12 +793,14 @@ papers:
     authors: J. H. Kim, K. Jang, D.-K. Lim, S. Ahn, D. Oh, H. Kim, J. Seo, P.-P. Choi, and W. Jung *
     title: Self-Assembled Nano-Composite Perovskites as Highly Efficient and Robust Hybrid Cathode for Solid Oxide Fuel Cell
     journal: Journal of Materials Chemistry A 10 (2022) 2496-2508
+    toc: 73.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_732ca551bd6148f1be1e891453997cb2.pdf
   - 'no': 72
     year: 2022
     authors: H. Sun+, J. Liu+, G. Chen, H. Kim, S. Kim, Z. Hu, J.-M. Chen, S.-C. Haw, F. Ciucci*, and W. Jung *
     title: Hierarchical structure of CuO nanowires decorated with Ni(OH)2 supported on Cu foam for hydrogen production via urea electrocatalysis
     journal: Small Methods 6(1) (2022) 2101017
+    toc: 72.jpg
     equal: These authors contributed equally to this work.
     link: https://onlinelibrary.wiley.com/doi/abs/10.1002/smtd.202101017
   - 'no': 71
@@ -725,6 +808,7 @@ papers:
     authors: S. Lee+, H. Ha+, K. T. Bae+, S. Kim, H. Choi, J. Lee, J. H. Kim, J. Seo, J. S. Choi, Y.-R. Jo, B.-J. Kim, Y. Yang, K. T. Lee*, H. Y. Kim*, and W. Jung *
     title: A Measure of Active Interfaces in Supported Catalysts for High-temperature Reactions
     journal: Chem 8 (2022) 1-21
+    toc: 71.jpg
     equal: These authors contributed equally to this work.
     link: https://www.wjunggroup.com/_files/ugd/41be13_d4ba523b0b584f86851b6b1bb4c42233.pdf
   - 'no': 70
@@ -732,42 +816,49 @@ papers:
     authors: S. Lee, C. Lin, S. Kim, X. Mao, T. Kim, S. -J. Kim, R. J. Gorte*, and W. Jung *
     title: Manganese Oxide Overlayers Promote CO Oxidation on Pt
     journal: ACS Catalysis 11 (2021) 13935-13946
+    toc: 70.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_73e3fb54833e404a8ad9ccd694ac4ddc.pdf
   - 'no': 69
     year: 2021
     authors: H. Sun, Y. Zhu, and W. Jung*
     title: Tuning Reconstruction Level of Precatalysts to Design Advanced Oxygen Evolution Electrocatalysts
     journal: Molecules 26 (2021) 5476
+    toc: 69.jpg
     link: https://doi.org/10.3390/molecules26185476
   - 'no': 68
     year: 2021
     authors: N. Kim, M. Shin, S. Jun, B. Choi, J. Kim, J. Park, H. Kim, W. Jung, J.-Y. Lee, Y.-H. Cho, and B. Shin*
     title: Highly Efficient Vacuum-Evaporated CsPbBr3 Perovskite Light-Emitting Diodes with an Electrical Conductivity Enhanced Polymer-Assisted Passivation Layer
     journal: ACS Applied Materials & Interfaces 13 (2021) 37323–37330
+    toc: 68.jpg
     link: https://doi.org/10.1021/acsami.1c05447
   - 'no': 67
     year: 2021
     authors: D.-K. Lim, N. W. Kwak, J.-S. Kim, H. Kim, B.-K. Kim, Y.-C. Kim, and W. Jung*
     title: 'Ni Diffusion in Ceria lattice: A Combined Experimental and Theoretical Study'
     journal: Acta Materialia (2021) (Online Published)
+    toc: 67.jpg
     link: https://doi.org/10.1016/j.actamat.2021.117252
   - 'no': 66
     year: 2021
     authors: H. Sun, S. Song, X. Xu, J. Dai, J. Yu, W. Zhou, Z. Shao*, and W. Jung*
     title: Recent Progress on Structurally Ordered Materials for Electrocatalysis
     journal: Advanced Energy Materials (2021) 2101937
+    toc: 66.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_e8791e4b32884ea4883c243e562fc364.pdf
   - 'no': 65
     year: 2021
     authors: H. Sun* and W. Jung
     title: Recent Advances in Doped Ruthenium Oxides as High-Efficiency Electrocatalysts for Oxygen Evolution Reaction
     journal: Journal of Materials Chemistry A 9 (2021) 15506-15521
+    toc: 65.jpg
     link: https://doi.org/10.1039/D1TA03452A
   - 'no': 64
     year: 2021
     authors: B. Koo+, J. Chu+, J. Seo, G. Jung, S. H. Baek, S. -W. Nam, C. Duah, Y. K. Lee*, W. Jung *, and B. Shin*
     title: Drop-casted Platinum Nanocube Catalysts for Hydrogen Evolution Reaction with Ultrahigh Mass Activity
     journal: ChemSusChem 14 (2021) 2585-2590
+    toc: 64.jpg
     equal: These authors contributed equally to this work.
     link: https://www.wjunggroup.com/_files/ugd/41be13_74a1c28d392e4df49e6f5e120de4ea7a.pdf
   - 'no': 63
@@ -775,6 +866,7 @@ papers:
     authors: J. H. Kim+, J. K. Kim+, J. Liu+, A. Curcio, J. -S. Jang, I. -D. Kim, F. Ciucci*, and W. Jung *
     title: 'Nanoparticle Ex-solution for Supported Catalysts: Materias Design, Mechanism and Future Perspectives'
     journal: ACS Nano 15 (2021) 81-110
+    toc: 63.jpg
     equal: These authors contributed equally to this work.
     link: https://doi.org/10.1021/acsnano.0c07105
   - 'no': 62
@@ -782,12 +874,14 @@ papers:
     authors: E. Guk, M. Ranaweera, V. Venkatesan, J. -S. Kim *, and W. Jung
     title: In-situ temperature monitoring directly from cathode surface of an operating solid oxide fuel cell
     journal: Applied Energy 280 (2020) 116013
+    toc: 62.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_f92143ed1efd42f3ae5d2e3b530631bb.pdf
   - 'no': 61
     year: 2020
     authors: B. Kayaalp+, S. Lee+, L. Nodari, J. Seo, S. Kim, W. Jung*, and S. Mascotto*
     title: Pt Nanoparticles Supported on a Mesoporous (La,Sr)(Ti,Fe)O3-d Solid Solution for the Catalytic Oxidation of CO and CH4
     journal: ACS Applied Nano Materials 3 (2020) 11352-11362
+    toc: 61.jpg
     equal: These authors contributed equally to this work.
     link: https://www.wjunggroup.com/_files/ugd/41be13_f067c77dd092445aa2163296347a8888.pdf
   - 'no': 60
@@ -795,6 +889,7 @@ papers:
     authors: J. -S. Jang+, J. K. Kim+, K. Kim, W. -G. Jung, C. Lim, S. Kim, D. -H. Kim, B. -J. Kim*, J. W. Han*, W. Jung*, and I. -D. Kim *
     title: 'Dopant-Driven Positive Reinforcement in Ex-solution Process: New Strategy to Develop Highly Capable and Durable Catalytic Materials'
     journal: Advanced Materials 32 (2020) 2003983
+    toc: 60.jpg
     equal: These authors contributed equally to this work.
     notes:
       - Inside Front Cover
@@ -804,18 +899,21 @@ papers:
     authors: H. J. Jung, Y. Lim, B. -U. Choi, H. B. Bae, W. Jung, S. Ryu, J. Oh, and S. -Y. Chung *
     title: Direct Identification of Antisite Cation Intermixing and Correlation with Electronic Conduction in CuBi2O4 for Photocathodes
     journal: ACS Applied Materials & Interfaces 12 (2020) 43720-43727
+    toc: 59.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_48a7158745aa45b099b0c1eac6a26ceb.pdf
   - 'no': 58
     year: 2020
     authors: G. M. Kim, W. Y. Choi, J. H. Park, S. J. Jeong, J. -E. Hong, W. Jung, and J. W. Lee*
     title: Electrically Conductive Oxidation-Resistant Boron-Coated Carbon Nanotubes Derived from Atmospheric CO2 for Use at High Temperature
     journal: ACS Applied Nano Materials 3 (2020) 8592-8597
+    toc: 58.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_533d62fc098f4ad395fe8da730c13a0f.pdf
   - 'no': 57
     year: 2020
     authors: N. W. Kwak+, D. -K. Lim+, S. J. Jeong, P. Byeon, S. -Y. Chung, and W. Jung*
     title: Diffusion of Cation Impurities through Ceria Grain Boundaries
     journal: Advanced Materials Interfaces (2020) 2000688
+    toc: 57.jpg
     equal: These authors contributed equally to this work.
     notes:
       - Front Cover
@@ -825,12 +923,14 @@ papers:
     authors: B. Koo, J. Seo, J. K. Kim, and W. Jung*
     title: 'Isovalent Doping: a New Strategy to Suppress Surface Sr Segregation of Perovskite O2-electrode for Solid Oxide Fuel Cells'
     journal: Journal of Materials Chemistry A 8 (2020) 13763-13769
+    toc: 56.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_f4e60ccfeae74757bc32fbf69857a133.pdf
   - 'no': 55
     year: 2020
     authors: K. Kim+, B. Koo+, Y. -R. Jo, S. Lee, J. K. Kim, B. -J. Kim*, W. Jung*, and J. W. Han*
     title: Control of transition metal - oxygen bond strength boosts the redox exsolution in perovskite oxide surface
     journal: Energy & Environmental Science 13 (2020) 3404-3411
+    toc: 55.jpg
     equal: These authors contributed equally to this work.
     notes:
       - Front Cover
@@ -840,6 +940,7 @@ papers:
     authors: H. G. Seo+, S. Ji+, J. Seo, S. Kim, B. Koo, Y. Choi, H. Kim, J. H. Kim, T. -S. Kim, and W. Jung*
     title: Sintering-resistant platinum electrode achieved through atomic layer deposition for thin-film solid oxide fuel cells
     journal: Journal of Alloys and Compound 835 (2020) 155347
+    toc: 54.jpg
     equal: These authors contributed equally to this work
     link: https://www.wjunggroup.com/_files/ugd/41be13_cbe3289611cc4c7999fb3b98ab38c139.pdf
   - 'no': 53
@@ -847,6 +948,7 @@ papers:
     authors: J. K. Kim+, Y. -R. Jo+, S. Kim, B. Koo, J. H. Kim, B. -J. Kim, and W. Jung*
     title: Exceptional Tunability over Size and Density of Spontaneously Formed Nanoparticles via Nucleation Dynamics
     journal: ACS Applied Materials & Interfaces 12 (2020) 24039-24047
+    toc: 53.jpg
     equal: These authors contributed equally to this work.
     link: https://doi.org/10.1021/acsami.0c05215
   - 'no': 52
@@ -854,6 +956,7 @@ papers:
     authors: J. H. Kim, J. K. Kim, H. G. Seo, D.-K. Lim, S. J. Jeong, J. Seo, J. Kim, and W. Jung*
     title: Ex-Solved Ag Nanocatalysts on a Sr-Free Parent Scaffold Authorize a Highly Efficient Route of Oxygen Reduction
     journal: Advanced Functional Materials 30 (2020) 2002326
+    toc: 52.jpg
     notes:
       - Front Cover
     link: https://www.wjunggroup.com/_files/ugd/41be13_beffae45936c4c23ac8ea9aba4a9ca0f.pdf
@@ -862,6 +965,7 @@ papers:
     authors: H. Kim, H. G. Seo, Y. Choi, D.-K. Lim, and W. Jung*
     title: 'Cathodic Electrochemical Deposition: A New Strategy to Enhance the Activity and Stability of Silver Cathodes for Thin-film Solid Oxide Fuel Cells'
     journal: Journal of Materials Chemistry A 8 (2020) 14491-14497
+    toc: 51.jpg
     notes:
       - Back Cover
       - 'From the themed collection: Journal of Materials Chemistry A HOT Papers'
@@ -871,6 +975,7 @@ papers:
     authors: J. Seo+, N. Tsvetkov+, S. J. Jeong, Y. Yoo, S. Ji, J. H. Kim*, J. K. Kang*, and W. Jung*
     title: Gas Permeable Inorganic Shell Improves the Coking Stability and Electrochemical Reactivity of Pt towards Methane Oxidation
     journal: ACS Applied Materials & Interfaces 12 (2020) 4405-4413
+    toc: 50.jpg
     equal: These authors contributed equally to this work.
     link: https://www.wjunggroup.com/_files/ugd/41be13_f0e5fd0ce5694b138fa30b3a0cac557a.pdf
   - 'no': 49
@@ -878,6 +983,7 @@ papers:
     authors: M. Yoo+, Y.-S. Yu+, H. Ha+, S. Lee+, J.-S. Choi, S. Oh, E. Kang, H. Choi, H. An, K.-S. Lee, J.Y. Park, R. Celestre, M.A. Marcus, K. Nowrouzi, D. Taube, D.A. Shapiro, W. Jung*, C. Kim*, and H.Y. Kim*
     title: A tailored oxide interface creates dense Pt single-atom catalysts with high catalytic activity
     journal: Energy & Environmental Science 13 (2020) 1231
+    toc: 49.jpg
     equal: These authors contributed equally to this work.
     notes:
       - Back Cover
@@ -887,24 +993,28 @@ papers:
     authors: S. Park, M. Suh, K. Kim, M. Kim, H. Cho, H. Shin, H.G. Seo, W. Jung, and D.Y. Jeon*
     title: Effect of spatial molecular configuration of ZnO/ polyethylenimine hybrid electron injection materials on OLEDs performance
     journal: Organic Electronics 75 (2019) 105427
+    toc: 48.jpg
     link: https://doi.org/10.1016/j.orgel.2019.105427
   - 'no': 47
     year: 2019
     authors: Y. Choi, J. Kim, H. G. Seo, H. L. Tuller, and W. Jung *
     title: Nucleation and growth kinetics of electrochemically deposited ceria nanostructures for high-temperature electrocatalysis
     journal: Electrochimica Acta 316 (2019) 273–282
+    toc: 47.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_a327f30e9c2943d6bdd3c252328941d4.pdf
   - 'no': 45
     year: 2019
     authors: K. Klauke, B. Kayaalp, M. Biesuz, A. Iannaci, V. M. Sglavo, M. D’Arienzo, S. Lee, J. Seo, W. Jung, and S. Mascotto*
     title: Enhancement of the SrTiO3 Surface Reactivity by Exposure to Electric Fields
     journal: ChemNanoMat 5 (2019) 948-956
+    toc: 45.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_ff642a8ed48b45fb8e0ed94605adc719.pdf
   - 'no': 44
     year: 2019
     authors: B. Kayaalp+, S. Lee+, K. Klauke, J. Seo, L. Nodari, A. Kornowski, W. Jung* and S. Mascotto*
     title: Template-free mesoporous La0.3Sr0.7Ti1-xFexO3±δ for CH4 and CO oxidation catalysis
     journal: 'Applied Catalysis B: Environmental 245 (2019) 536–545'
+    toc: 44.jpg
     equal: These authors contributed equally to this work.
     link: https://www.wjunggroup.com/_files/ugd/41be13_e12f347d3b654604a949a9acd4e064ad.pdf
   - 'no': 43
@@ -912,6 +1022,7 @@ papers:
     authors: Y-R. Jo+, B. Koo+, M-J Seo, J. K. Kim, S. Lee, K. Kim, J. W. Han, W. Jung* and B-J. Kim*
     title: Growth Kinetics of Individual Co Particles Ex-solved on SrTi0.75Co0.25O3-δ Polycrystalline Perovskite Thin Films
     journal: Journal of the American Chemical Society 141 (2019) 6690–6697
+    toc: 43.jpg
     equal: These authors contributed equally to this work.
     link: https://www.wjunggroup.com/_files/ugd/41be13_cc55d68fd47646d4847eaf5d65c2d72f.pdf
   - 'no': 42
@@ -919,12 +1030,14 @@ papers:
     authors: S. Hong, W. Jung, H.M. Lee, P.S. Weiss, and I.-D. Kim*
     title: Nanoscience and Nanotechnology at the Korea Advanced Institute of Science and Technology
     journal: ACS Nano 13 (2019) 3741–3745
+    toc: 42.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_5ef6abd79eaa45fbbf20008fa4bc4f54.pdf
   - 'no': 41
     year: 2019
     authors: Y. Choi+, S. K. Cha+, H. Ha+, S. Lee, H. K. Seo, J. Y. Lee, H. Y. Kim*, S. O. Kim* and W. Jung*
     title: Unravelling inherent electrocatalysis of mixed-conducting oxide activated by metal nanoparticle for fuel cell electrodes
     journal: Nature Nanotechnology 14 (2019) 245–251
+    toc: 41.jpg
     equal: These authors contributed equally to this work.
     notes:
       - Front Cover
@@ -934,12 +1047,14 @@ papers:
     authors: S. Kim, S. Lee, and W. Jung*
     title: Sintering Resistance of Pt@SiO2 Core‐Shell Catalyst
     journal: ChemCatChem 11 (2019) 4653-4659
+    toc: 40.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_615378e782a44966ba6f7735674059d2.pdf
   - 'no': 39
     year: 2018
     authors: N. W. Kwak+, S. J. Jeong+, H. G. Seo, S. Lee, Y. Kim, J. K. Kim, P. Byeon, S.-Y. Chung, and W. Jung*
     title: In situ synthesis of supported metal nanocatalysts through heterogeneous doping
     journal: Nature Communications 9 (2018) 4829
+    toc: 39.jpg
     equal: These authors contributed equally to this work.
     link: https://www.wjunggroup.com/_files/ugd/41be13_7552aded55dd45ff9c798a512e420e4b.pdf
   - 'no': 38
@@ -947,6 +1062,7 @@ papers:
     authors: B.-K. Park+, H. G. Seo+, W. Jung*, and J.-W. Lee*
     title: Perovskite oxide-based nanohybrid for low-temperature thin-film solid oxide fuel cells fabricated via a facile and scalable electrochemical process
     journal: Ceramic International 44 (2018) 18727–18735
+    toc: 38.jpg
     equal: These authors contributed equally to this work.
     link: https://www.wjunggroup.com/_files/ugd/41be13_45a154b591584d3aa6c5339ff7f1e6f8.pdf
   - 'no': 37
@@ -954,6 +1070,7 @@ papers:
     authors: B. Koo+, K. Kim+, J. K. Kim+, H. Kwon, J. W. Han*, and W. Jung*
     title: 'Sr Segregation in Perovskite Oxides: Why It Happens and How It Exists'
     journal: Joule 2 (2018) 1476–1499
+    toc: 37.jpg
     equal: These authors contributed equally to this work.
     notes:
       - invited review
@@ -963,6 +1080,7 @@ papers:
     authors: H. G. Seo, Y. Choi, and W. Jung*
     title: Exceptionally Enhanced Electrode Activity of (Pr,Ce)O2−δ -Based Cathodes for Thin-Film Solid Oxide Fuel Cells
     journal: Advanced Energy Materials 8 (2018) 1703647
+    toc: 36.jpg
     notes:
       - Inside Front Cover
     link: https://www.wjunggroup.com/_files/ugd/41be13_364a377e85ff4c5dbc5da5e2a27b5fc9.pdf
@@ -971,30 +1089,35 @@ papers:
     authors: J. Seo, S. Lee, B. Koo, and W. Jung*
     title: Controlling the size of Pt nanoparticles with a cationic surfactant, CnTABr
     journal: CrystEngComm 20 (2018) 2010–2015
+    toc: 35.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_0c090b29c74e41458396102720eaea40.pdf
   - 'no': 34
     year: 2018
     authors: S. J. Jeong, N. W. Kwak, P. Byeon, S.-Y. Chung, and W. Jung*
     title: Conductive Nature of Grain Boundaries in Nanocrystalline Stabilized Bi2O3 Thin-Film Electrolyte
     journal: ACS Applied Materials & Interfaces 10 (2018) 6269–6275
+    toc: 34.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_7b5dfbfd6d6a41259cf4fdd24c23152a.pdf
   - 'no': 33
     year: 2018
     authors: H.-S. Kim, H. B. Bae, W. Jung, and S.-Y. Chung*
     title: Manipulation of Nanoscale Intergranular Phases for High Proton Conduction and Decomposition Tolerance in BaCeO3 Polycrystals
     journal: Nano Letter 18 (2018) 1110–1117
+    toc: 33.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_e5b61ea90ffb4797bf38f34de4958ca4.pdf
   - 'no': 32
     year: 2018
     authors: Y. Kim, S. J. Jeong, B. Koo, S. Lee, N. W. Kwak, and W. Jung*
     title: Study of the surface reaction kinetics of (La,Sr)MnO3−δ oxygen carriers for solar thermochemical fuel production
     journal: Journal of Materials Chemistry A 6 (2018) 13082–13089
+    toc: 32.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_469e464669d64e3c9fc1516c1f266d28.pdf
   - 'no': 31
     year: 2018
     authors: B. Koo+, H. Kwon+, Y. Kim, H. G. Seo, J. W. Han*, and W. Jung*
     title: Enhanced oxygen exchange of perovskite oxide surfaces through strain-driven chemical stabilization
     journal: Energy & Environmental Science 11 (2018) 71–77
+    toc: 31.jpg
     equal: These authors contributed equally to this work.
     notes:
       - Back Cover
@@ -1004,18 +1127,21 @@ papers:
     authors: J.-Y. Kang, J. Jang, W.-T. Koo, J. Seo, Y. Choi, M.-H. Kim, D.-H. Kim, H.-J. Cho, W. Jung, and I.-D. Kim*
     title: 'Perovskite La0.75Sr0.25Cr0.5Mn0.5O3−δ sensitized SnO2 fiber-in-tube scaffold: highly selective and sensitive formaldehyde sensing'
     journal: Journal of Materials Chemistry A 6 (2018) 10543–10551
+    toc: 30.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_0ad60cda438548058336e3e5fa04c822.pdf
   - 'no': 29
     year: 2017
     authors: J. Oh, J. D. Yoo, K. Kim, H. J. Yun, W. Jung, and J. Bae
     title: Negative Effects of Dopants on Copper–Ceria Catalysts for CO Preferential Oxidation Under the Presence of CO2 and H2O
     journal: Catalysis Letters 147 (2017) 2987–3003
+    toc: 29.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_7b68531c6ed84466b59dce264a5aa55f.pdf
   - 'no': 28
     year: 2017
     authors: K. Kim+, J. D. Yoo+, S. Lee, M. Bae, J. M. Bae, W. Jung*, and J. W. Han*
     title: 'A Simple Descriptor to Rapidly Screen CO Oxidation Activity on Rare-Earth Metal-Doped CeO2: From Experiment to First-Principles'
     journal: ACS Applied Materials & Interfaces 9 (2017) 15449–15458
+    toc: 28.jpg
     equal: These authors contributed equally to this work.
     link: https://www.wjunggroup.com/_files/ugd/41be13_b3e1ef98a6a34f01b13798cd9b9547bd.pdf
   - 'no': 27
@@ -1023,12 +1149,14 @@ papers:
     authors: B.-K. Park, R.-H. Song, S.-B. Lee, T.-H. Lim, S.-J. Park, W. Jung, and J.-W. Lee*
     title: Conformal bi-layered perovskite/spinel coating on a metallic wire network for solid oxide fuel cells via an electrodeposition-based route,
     journal: Journal of Power Sources 348 (2017) 40–47
+    toc: 27.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_e8931c8fa86f47669a5bb8203ebe18f8.pdf
   - 'no': 26
     year: 2017
     authors: S. Ji+, H. G. Seo+, S. Lee, J. Seo, Y. Lee, W. H. Tanveer, S. W. Cha, and W. Jung*
     title: Integrated design of a Ni thin-film electrode on a porous alumina template for affordable and high-performance low-temperature solid oxide fuel cells
     journal: RSC Advances 7 (2017) 23600–23606
+    toc: 26.jpg
     equal: These authors contributed equally to this work.
     link: https://www.wjunggroup.com/_files/ugd/41be13_c6598847dab545bbb5f25f5c37785626.pdf
   - 'no': 25
@@ -1036,30 +1164,35 @@ papers:
     authors: S. Lee, J. Seo, and W. Jung*
     title: Sintering-resistant Pt@CeO2 nanoparticles for high-temperature oxidation catalysis
     journal: Nanoscale 8 (2016) 10219–10228
+    toc: 25.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_c64857f8b16d43a4bf34a2cb88a56c69.pdf
   - 'no': 24
     year: 2016
     authors: Y. Choi, E. C. Brown, S. M. Haile*, and W. Jung*
     title: Electrochemically modified, robust solid oxide fuel cell anode for direct-hydrocarbon utilization
     journal: Nano Energy 23 (2016) 161–171
+    toc: 24.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_2cab2174b3d54d23be80435e08198195.pdf
   - 'no': 23
     year: 2016
     authors: N. W. Kwak and W. Jung*
     title: Analysis of the grain boundary conductivity of singly and doubly doped CeO2 thin films at elevated temperature
     journal: Acta Materialia 108 (2016) 271–278
+    toc: 23.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_5fbac614fd94456789fdbec6f70b6fbb.pdf
   - 'no': 22
     year: 2016
     authors: V. Metlenko, W. Jung, S. R. Bishop, H. L. Tuller, and R. A. De Souza*
     title: Oxygen diffusion and surface exchange in the mixed conducting oxides SrTi1−yFeyO3−δ
     journal: Physical Chemistry Chemical Physics 18 (2016) 29495–29505
+    toc: 22.jpg
     link: https://www.wjunggroup.com/_files/ugd/41be13_decf0a4e837d486196142b17fa52ee3d.pdf
   - 'no': 21
     year: 2016
     authors: H.-S. Kim, A. Jang, S.-Y. Choi, W. Jung, and S.-Y. Chung*
     title: Vacancy-Induced Electronic Structure Variation of Acceptors and Correlation with Proton Conduction in Perovskite Oxides
     journal: Angewandte Chemie International Edition 55 (2016) 13499–13503
+    toc: 21.jpg
     notes:
       - Inside Back Cover
     link: https://www.wjunggroup.com/_files/ugd/41be13_7bbaa6e2e9f84a68b4fc25456a6e81d9.pdf
@@ -1068,6 +1201,7 @@ papers:
     authors: H. G. Seo, Y. Choi, B. Koo, A. Jang, and W. Jung*
     title: Robust nano-architectured composite thin films for a low-temperature solid oxide fuel cell cathode
     journal: Journal of Materials Chemistry A 4 (2016) 9394–9402
+    toc: 20.jpg
     notes:
       - Front Cover
     link: https://www.wjunggroup.com/_files/ugd/41be13_15ee3e0642aa4b8db7857cbed6d89e34.pdf

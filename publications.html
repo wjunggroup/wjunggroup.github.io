@@ -26,6 +26,20 @@ permalink: /publications/
     </div>
   </section>
 
+  <form class="pub-search" role="search" onsubmit="return false">
+    <label class="sr-only" for="pub-by">Search in</label>
+    <select id="pub-by">
+      <option value="all">All fields</option>
+      <option value="title">Title</option>
+      <option value="author">Author</option>
+      <option value="journal">Journal</option>
+    </select>
+    <label class="sr-only" for="pub-q">Search publications</label>
+    <input id="pub-q" type="search" placeholder="Search by title, author (e.g. S. Roh) or journal" autocomplete="off">
+    <button type="button" class="pub-clear" hidden>Clear</button>
+    <p class="pub-count" aria-live="polite"></p>
+  </form>
+
   {% assign ys = "" %}{% for p in pubs.papers %}{% assign y = p.year | append: "" %}{% unless ys contains y %}{% assign ys = ys | append: y | append: "," %}{% endunless %}{% endfor %}
   {% assign years = ys | split: "," | sort | reverse %}
   <nav class="chips" aria-label="Years">
@@ -39,7 +53,7 @@ permalink: /publications/
     <h2 class="section-title">{{ y }}</h2>
     <ol class="pub-list">
       {% for p in pubs.papers %}{% assign py = p.year | append: "" %}{% if py == y %}
-      <li id="paper-{{ p.no }}" class="pub">
+      <li id="paper-{{ p.no }}" class="pub" data-title="{{ p.title | escape }}" data-authors="{{ p.authors | escape }}" data-journal="{{ p.journal | escape }}">
         <span class="pub-no">{{ p.no }}</span>
         <div class="pub-body">
           <p class="pub-title">{{ p.title }}</p>
@@ -51,6 +65,7 @@ permalink: /publications/
             {% for n in p.notes %}<span class="pub-tag">{{ n }}</span>{% endfor %}
           </div>
         </div>
+        {% if p.toc %}<button type="button" class="toc-open zoom-open" data-full="{{ '/images/toc/' | append: p.toc | relative_url }}" data-caption="{{ p.no }}. {{ p.title | escape }}" aria-label="Enlarge TOC graphic for paper {{ p.no }}"><img src="{{ '/images/toc/' | append: p.toc | relative_url }}" alt="TOC graphic: {{ p.title | escape }}" loading="lazy"></button>{% endif %}
       </li>
       {% endif %}{% endfor %}
     </ol>
@@ -61,7 +76,7 @@ permalink: /publications/
     <h2 class="section-title">~2015</h2>
     <ol class="pub-list">
       {% for p in pubs.early_papers %}
-      <li id="paper-{{ p.no }}" class="pub">
+      <li id="paper-{{ p.no }}" class="pub" data-title="{{ p.citation | escape }}" data-authors="{{ p.citation | escape }}" data-journal="{{ p.citation | escape }}">
         <span class="pub-no">{{ p.no }}</span>
         <div class="pub-body">
           <p class="pub-citation">{{ p.citation }}</p>
@@ -76,7 +91,7 @@ permalink: /publications/
     <h2 class="section-title">Conference Proceedings</h2>
     <ol class="pub-list">
       {% for p in pubs.proceedings %}
-      <li class="pub">
+      <li class="pub" data-title="{{ p.citation | escape }}" data-authors="{{ p.citation | escape }}" data-journal="{{ p.citation | escape }}">
         <span class="pub-no">{{ p.no }}</span>
         <div class="pub-body"><p class="pub-citation">{{ p.citation }}</p></div>
       </li>
@@ -84,3 +99,13 @@ permalink: /publications/
     </ol>
   </section>
 </main>
+
+<dialog class="lightbox" aria-label="Image viewer">
+  <button type="button" class="lb-close" aria-label="Close"><span aria-hidden="true">✕</span></button>
+  <button type="button" class="lb-nav lb-prev" aria-label="Previous image"><span aria-hidden="true">←</span></button>
+  <figure>
+    <img src="" alt="">
+    <figcaption></figcaption>
+  </figure>
+  <button type="button" class="lb-nav lb-next" aria-label="Next image"><span aria-hidden="true">→</span></button>
+</dialog>

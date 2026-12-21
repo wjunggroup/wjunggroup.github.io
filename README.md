@@ -9,7 +9,7 @@
 |---|---|---|
 | 구성원, 졸업생 | `_data/people.yml` | `images/people/` |
 | 뉴스 (Home에도 최신 5개 자동 표시) | `_data/news.yml` | - |
-| 논문, 저널 표지 (Home에도 최신 4편 자동 표시) | `_data/publications.yml` | `images/covers/` |
+| 논문, 저널 표지, TOC (Home에도 최신 4편 자동 표시) | `_data/publications.yml` | `images/covers/`, `images/toc/` |
 | 행사 사진 | `_data/photos.yml` | `images/photo/` |
 | 연구 분야 설명 (Home 슬라이드 포함) | `_data/research.yml` | `images/research/` |
 | Home 소개글, 단체사진 | `_data/home.yml` | `images/home/` |
@@ -83,7 +83,9 @@
 | `images/people/` | 구성원 사진 |
 | `index.html`, `research.html`, `news.html`, `publications.html`, `photo.html`, `contact.html` | 각 페이지 틀 |
 | `_layouts/people.html` | People 페이지 틀 |
-| `assets/js/site.js` | 슬라이드, 부드러운 스크롤, 사진 크게 보기 |
+| `_layouts/home.html` | Home 페이지 틀 (슬라이드 종류는 `_data/home.yml` 의 `hero`) |
+| `home-covers.html` | Home 표지 슬라이드 비교용 미리보기 (결정 후 삭제) |
+| `assets/js/site.js` | 슬라이드, 부드러운 스크롤, 사진 크게 보기, 논문 검색 |
 | `_layouts/default.html` | 모든 페이지 공통 머리글/바닥글 |
 | `assets/css/style.css` | 디자인 (색은 맨 위 `:root` 값만 바꾸면 전체 적용) |
 | `_config.yml` | 사이트 이름, 상단 메뉴, 배너 사진 설정 |

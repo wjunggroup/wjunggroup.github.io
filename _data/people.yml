@@ -50,7 +50,8 @@ lab_phone: 02) 880-8320
 #    note      작은 회색 글씨 한 줄 (예: 공동지도교수) - 없으면 생략
 #    research  연구 분야
 #    email     이메일 (화면에서 누르면 메일 쓰기 창이 열림)
-#    education 학위 목록 (화면에는 표시되지 않고 기록용으로 보관)
+#    education 학위 목록 (카드의 Education 을 누르면 펼쳐짐)
+#    pub_name  논문에 쓰는 이름 (예: S. Roh). Publications 버튼을 누르면 이 이름으로 논문 검색
 # ---------------------------------------------------------------------
 groups:
   - id: postdoc
@@ -58,6 +59,7 @@ groups:
     chip: Postdoc
     members:
       - name: Dr. Mingzhuang Liang
+        pub_name: "M. Liang"
         photo: mingzhuang-liang.jpg
         position: Postdoctoral Fellow (2024. 09 – )
         research: Solid oxide fuel/electrolysis cells
@@ -67,6 +69,7 @@ groups:
           - B.S. Chemical Engineering, Huaiyin Institute of Technology (2018)
 
       - name: Dr. Seongwoo Nam
+        pub_name: "S. Nam"
         photo: seongwoo-nam.jpg
         position: Postdoctoral Fellow (2024. 09 – )
         research: Metal oxide catalysts, Thin-film model electrode
@@ -77,6 +80,7 @@ groups:
           - B.S. Materials Science and Engineering, KAIST (2021)
 
       - name: Dr. Sejong Ahn
+        pub_name: "S. Ahn"
         photo: sejong-ahn.jpg
         position: Postdoctoral Fellow (2025. 03 – )
         research: Solid oxide fuel cells/protonic ceramic fuel cells air electrodes
@@ -91,6 +95,7 @@ groups:
     chip: Ph.D. Student
     members:
       - name: Chang Hyun Kim
+        pub_name: "C. H. Kim"
         photo: changhyun-kim.jpg
         position: Ph.D. Candidate, KAIST (2023. 03 – )
         note: "Co-advisor: Prof. Chan Beum Park, KAIST"
@@ -101,6 +106,7 @@ groups:
           - B.S. Materials Science and Engineering, Korea University (2021)
 
       - name: Hyeon-Min Yu
+        pub_name: "H.-M. Yu"
         photo: hyeonmin-yu.jpg
         position: Ph.D. Candidate (2025. 03 – )
         research: Thermocatalysis
@@ -110,6 +116,7 @@ groups:
           - B.S. Materials Science and Engineering, Korea University (2020)
 
       - name: Yeongtaek Hong
+        pub_name: "Y. Hong"
         photo: yeongtaek-hong.jpg
         position: Ph.D. Candidate (2024. 09 – )
         research: Solid oxide electrochemical cells, Nanocatalysts
@@ -119,6 +126,7 @@ groups:
           - B.S. Materials Science and Engineering, Korea University (2022)
 
       - name: Jeongah Lee
+        pub_name: "J. Lee"
         photo: jeongah-lee.jpg
         position: Ph.D. Candidate (2025. 03 – )
         research: Electrochemical water electrolysis, Ex-solution
@@ -128,6 +136,7 @@ groups:
           - B.S. Materials Science and Engineering, Korea University (2022)
 
       - name: Sewoong Lee
+        pub_name: "S. Lee"
         photo: sewoong-lee.jpg
         position: Ph.D. Candidate (2024. 09 – )
         research: Thermocatalysis
@@ -136,7 +145,17 @@ groups:
           - M.S. Materials Science and Engineering, KAIST (2024)
           - B.S. Materials Science and Engineering, University of Seoul (2023)
 
+      - name: Hyungseok Moon
+        pub_name: "H. Moon"
+        photo: hyungseok-moon.jpg
+        position: Ph.D. Candidate (2024. 09 – )
+        research: Metal oxide catalysts, Thin-film model electrode
+        email: mhyungseok@snu.ac.kr
+        education:
+          - B.S. Materials Science and Engineering, Hanyang University (2024)
+
       - name: Seungwoo Roh
+        pub_name: "S. Roh"
         photo: seungwoo-roh.jpg
         position: Ph.D. Candidate (2025. 03 – )
         badge: Chief in Lab.
@@ -147,6 +166,7 @@ groups:
           - B.S. Materials Science and Engineering, Korea University (2023)
 
       - name: San Kwak
+        pub_name: "S. Kwak"
         photo: san-kwak.jpg
         position: Ph.D. Candidate (2025. 03 – )
         research: Solid oxide fuel cells
@@ -156,6 +176,7 @@ groups:
           - B.S. Materials Science and Engineering, Korea University (2023)
 
       - name: Hyunho Lee
+        pub_name: "H. Lee"
         photo: hyunho-lee.jpg
         position: Ph.D. Candidate (2025. 09 – )
         research: Solid oxide fuel cells, Thin-film model electrodes, Catalysts
@@ -165,6 +186,7 @@ groups:
           - B.S. Fine Chemistry, Seoul National University of Science and Technology (2023)
 
       - name: Jin Hyeong Choi
+        pub_name: "J. H. Choi"
         photo: jinhyeong-choi.jpg
         position: Ph.D. Candidate (2025. 09 – )
         note: "Co-advisor: Dr. Hye Jung Chang, KIST"
@@ -175,6 +197,7 @@ groups:
           - B.S. Materials Science and Engineering, Dongguk University (2022)
 
       - name: Mingyo Jung
+        pub_name: "M. Jung"
         photo: mingyo-jung.jpg
         position: Ph.D. Candidate (2026. 03 – )
         research: Thermocatalysts
@@ -184,6 +207,7 @@ groups:
           - B.S. Materials Science and Engineering, Pennsylvania State University (2023)
 
       - name: Jinhong Park
+        pub_name: "J. Park"
         photo: jinhong-park.jpg
         position: Ph.D. Candidate (2026. 03 – )
         note: "Co-advisor: Dr. Kyung Joong Yoon, KIST"
@@ -197,15 +221,8 @@ groups:
     title: MS/Ph.D. Integrated Course
     chip: MS/Ph.D. Integrated
     members:
-      - name: Hyungseok Moon
-        photo: hyungseok-moon.jpg
-        position: MS/Ph.D. Integrated Course (2024. 09 – )
-        research: Metal oxide catalysts, Thin-film model electrode
-        email: mhyungseok@snu.ac.kr
-        education:
-          - B.S. Materials Science and Engineering, Hanyang University (2024)
-
       - name: Hyoshin Jin
+        pub_name: "H. Jin"
         photo: hyoshin-jin.jpg
         position: MS/Ph.D. Integrated Course (2025. 09 – )
         research: Solid oxide fuel cells, Protonic ceramic fuel cells
@@ -214,6 +231,7 @@ groups:
           - B.S. Chemical Engineering, Sungkyunkwan University (2025)
 
       - name: O-Jung Yim
+        pub_name: "O.-J. Yim"
         photo: ojung-yim.jpg
         position: MS/Ph.D. Integrated Course (2025. 09 – )
         research: Ammonia decomposition/synthesis
@@ -222,6 +240,7 @@ groups:
           - B.S. Materials Science and Engineering, POSTECH (2025)
 
       - name: Yejin Park
+        pub_name: "Y. Park"
         photo: yejin-park.jpg
         position: MS/Ph.D. Integrated Course (2026. 03 – )
         research: Solid oxide fuel cells, Protonic ceramic fuel cells
@@ -230,6 +249,7 @@ groups:
           - B.S. Earth Science Education & Materials Science and Engineering, SNU (2025)
 
       - name: Jin Yu
+        pub_name: "J. Yu"
         photo: jin-yu.jpg
         position: MS/Ph.D. Integrated Course (2026. 09 – )
         research:

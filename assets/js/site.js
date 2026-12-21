@@ -92,10 +92,61 @@
     });
   }
 
+  /* ---------- 5. 논문 검색 ---------- */
+  var q = document.getElementById('pub-q');
+  if (q) {
+    var by = document.getElementById('pub-by');
+    var clearBtn = document.querySelector('.pub-clear');
+    var countEl = document.querySelector('.pub-count');
+    var pubs = Array.prototype.slice.call(document.querySelectorAll('.pub'));
+    var groups = Array.prototype.slice.call(document.querySelectorAll('.pubs .group'));
+    var hideWhenSearching = document.querySelectorAll('.pubs .chips, .covers');
+    var norm = function (s) { return (s || '').toLowerCase().replace(/[†*+‡§]/g, '').replace(/\s+/g, ' ').trim(); };
+    var tight = function (s) { return norm(s).replace(/\s/g, ''); };
+    var authorList = function (s) {
+      return norm(s).replace(/\band\b/g, ',').split(',').map(function (a) { return a.replace(/\s/g, ''); }).filter(Boolean);
+    };
+    var run = function (pushUrl) {
+      var term = norm(q.value), mode = by.value, shown = 0;
+      pubs.forEach(function (li) {
+        var ok = true;
+        if (term) {
+          var t = norm(li.dataset.title), a = li.dataset.authors, j = norm(li.dataset.journal);
+          if (mode === 'title') ok = t.indexOf(term) > -1;
+          else if (mode === 'journal') ok = j.indexOf(term) > -1;
+          else if (mode === 'author') {
+            var wanted = tight(term);
+            ok = li.dataset.authors === li.dataset.title
+              ? tight(a).indexOf(wanted) > -1
+              : authorList(a).some(function (x) { return x === wanted; });
+          } else ok = (t + ' ' + norm(a) + ' ' + j).indexOf(term) > -1;
+        }
+        li.hidden = !ok;
+        if (ok) shown++;
+      });
+      groups.forEach(function (g) { g.hidden = !g.querySelector('.pub:not([hidden])'); });
+      hideWhenSearching.forEach(function (el) { el.hidden = !!term; });
+      clearBtn.hidden = !term;
+      countEl.textContent = term ? shown + ' result' + (shown === 1 ? '' : 's') : '';
+      if (pushUrl) {
+        var u = new URL(location.href);
+        if (term) { u.searchParams.set('q', q.value.trim()); u.searchParams.set('by', mode); }
+        else { u.searchParams.delete('q'); u.searchParams.delete('by'); }
+        history.replaceState(null, '', u);
+      }
+    };
+    var params = new URLSearchParams(location.search);
+    if (params.get('q')) { q.value = params.get('q'); by.value = params.get('by') || 'all'; }
+    q.addEventListener('input', function () { run(true); });
+    by.addEventListener('change', function () { run(true); });
+    clearBtn.addEventListener('click', function () { q.value = ''; run(true); q.focus(); });
+    run(false);
+  }
+
   /* ---------- 4. 사진 크게 보기 ---------- */
   var lb = document.querySelector('.lightbox');
   if (lb && lb.showModal) {
-    var opens = Array.prototype.slice.call(document.querySelectorAll('.photo-open'));
+    var opens = Array.prototype.slice.call(document.querySelectorAll('.zoom-open'));
     var img = lb.querySelector('img'), cap = lb.querySelector('figcaption'), idx = 0, opener = null;
     var load = function (i) {
       idx = (i + opens.length) % opens.length;

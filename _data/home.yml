@@ -22,6 +22,10 @@ interests:
   - title: Electrolysis
     image: electrolysis.jpg
 
+# 맨 위 슬라이드 종류: research (연구 분야 4개) 또는 covers (아래 번호의 논문 표지)
+hero: research
+hero_covers: [156, 154, 144, 142, 117, 115]
+
 # Home 에 보여줄 최신 소식 / 논문 개수
 news_count: 5
 papers_count: 4
