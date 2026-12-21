@@ -82,6 +82,8 @@ img { display: block; }
 .card-body { min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: var(--text-2); }
 .card-body p { margin: 0; }
 .card-body b { color: var(--navy); }
+.email { color: var(--muted); text-decoration: none; }
+.email:hover { color: var(--blue); text-decoration: underline; }
 .card-name { margin: 0 0 8px; font-size: 18px; color: var(--navy); }
 .badge { font-size: 12px; font-weight: 600; color: var(--blue); background: #EAF0FA; padding: 3px 8px; border-radius: 999px; vertical-align: middle; white-space: nowrap; }
 .note { font-size: 13px; color: var(--muted); font-style: italic; }

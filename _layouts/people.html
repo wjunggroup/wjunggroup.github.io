@@ -34,7 +34,7 @@ layout: default
         <p class="prof-title">{{ p.title }}</p>
       </div>
       <div class="prof-contact">
-        <span>{{ p.email | replace: "@", " [at] " }}</span>
+        <span><a href="mailto:{{ p.email }}">{{ p.email }}</a></span>
         <span>{{ p.phone }}</span>
         <span>{% if p.office_map %}<a href="{{ p.office_map }}" target="_blank" rel="noopener">{{ p.office }}</a>{% else %}{{ p.office }}{% endif %}</span>
       </div>
@@ -68,7 +68,7 @@ layout: default
           <p class="muted">{{ m.position }}</p>
           {% if m.note %}<p class="note">{{ m.note }}</p>{% endif %}
           {% if m.research and m.research != "" %}<p><b>Research</b> · {{ m.research }}</p>{% endif %}
-          {% if m.email %}<p class="muted">{{ m.email | replace: "@", " [at] " }}</p>{% endif %}
+          {% if m.email %}<p><a class="email" href="mailto:{{ m.email }}">{{ m.email }}</a></p>{% endif %}
         </div>
       </article>
       {% endfor %}
@@ -81,7 +81,7 @@ layout: default
     <h2 class="section-title">Staff</h2>
     <div class="staff-list">
       {% for s in d.staff %}
-      <p><b>{{ s.name }}</b><span class="muted"> · {{ s.email | replace: "@", " [at] " }} · {{ s.phone }} · {{ s.office }}</span></p>
+      <p><b>{{ s.name }}</b><span class="muted"> · <a class="email" href="mailto:{{ s.email }}">{{ s.email }}</a> · {{ s.phone }} · {{ s.office }}</span></p>
       {% endfor %}
     </div>
   </section>
