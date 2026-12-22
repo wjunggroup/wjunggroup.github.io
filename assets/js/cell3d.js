@@ -167,7 +167,7 @@ function start(host) {
     camera.aspect = w / h;
     const narrow = w < 760, mid = w < 1180;
     camera.position.set(narrow ? 0 : -1.5, narrow ? 4.2 : 3.6, narrow ? 26 : (mid ? 21 : 18));
-    camera.lookAt(narrow ? 0.9 : -3.0, narrow ? 1.6 : 0.4, 0);
+    camera.lookAt(narrow ? 0.9 : -3.0, narrow ? 2.4 : 0.4, 0);
     rig.position.x = narrow ? 0 : (mid ? 1.6 : 2.2);
     camera.updateProjectionMatrix();
   }

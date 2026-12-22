@@ -4,10 +4,6 @@ layout: default
 {% comment %} Research 페이지 틀. 내용은 _data/research.yml 에서 가져옵니다. {% endcomment %}
 {% assign r = site.data.research %}
 <main class="container page-body research">
-  <section class="vision">
-    <p class="eyebrow">Vision</p>
-    <h2 class="vision-title">{{ r.vision }}</h2>
-  </section>
 
   <nav class="chips" aria-label="Applications">
     {% for a in r.applications %}<a href="#{{ a.id }}" class="chip{% if forloop.first %} chip-active{% endif %}">{{ a.title }}</a>{% endfor %}
