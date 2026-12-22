@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 1600px; height: 900px; overflow: hidden; }
+  body { font-family: "Noto Sans CJK KR", "Noto Sans KR", sans-serif; background: radial-gradient(120% 120% at 70% 30%, #f7f7f7 0%, #e9e9e9 55%, #d6d6d6 100%); position: relative; }
+  canvas { position: absolute; inset: 0; }
+  .title { position: absolute; left: 28px; top: 28px; padding: 4px 18px 12px 20px; border-right: 3px solid #222; border-bottom: 3px solid #222; text-align: right; font-weight: 300; font-size: 54px; line-height: 1.18; color: #222; letter-spacing: -0.01em; }
+  .title b { font-weight: 400; color: #E08A00; }
+  .bubble { position: absolute; width: 190px; height: 190px; border-radius: 50%; background: #fff; box-shadow: 0 6px 24px rgba(0,0,0,0.06); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 25px; color: #333; line-height: 1.25; font-weight: 300; }
+  .bubble b { display: block; font-size: 36px; font-weight: 400; }
+  .lbl { position: absolute; font-size: 38px; font-weight: 300; color: #8a8a8a; }
+  .lbl b { font-weight: 400; }
+  sub { font-size: 0.62em; vertical-align: -0.25em; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1600" height="900"></canvas>
+<div class="title">Thermochemical<br><b>Catalysis</b></div>
+<div class="bubble" style="left:230px; top:620px"><b style="color:#4B4BD6">Ammonia</b>utilization</div>
+<div class="bubble" style="left:1340px; top:620px; font-size:22px"><b style="color:#2FA84F; font-size:30px">Greenhouse gas</b>mitigation</div>
+<div class="lbl" style="left:60px; top:205px">Low-value gas</div>
+<div class="lbl" style="left:1100px; top:110px"><b style="color:#E08A00">High-value</b> chemicals</div>
+<script type="module">
+import * as THREE from '../../assets/vendor/three.module.min.js';
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(window.devicePixelRatio || 1);
+renderer.setSize(1600, 900);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(28, 1600 / 900, 0.1, 200);
+camera.position.set(6.5, 4.2, 15.5);
+camera.lookAt(1.2, 0.1, 0);
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0x9a9a9a, 1.5));
+const key = new THREE.DirectionalLight(0xffffff, 2.6);
+key.position.set(6, 10, 8); key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048);
+Object.assign(key.shadow.camera, { left: -8, right: 8, top: 8, bottom: -8, near: 1, far: 40 });
+key.shadow.radius = 6;
+scene.add(key);
+const fill = new THREE.DirectionalLight(0xfff3df, 0.8); fill.position.set(-8, 3, 4); scene.add(fill);
+
+// ---------- 반응기 (축 방향: 왼쪽 뒤 → 오른쪽 앞) ----------
+const reactor = new THREE.Group();
+reactor.position.set(1.6, 0.3, 0);
+reactor.rotation.y = -0.62;        // 출구 면이 오른쪽 앞을 보게
+reactor.rotation.z = 0.06;
+scene.add(reactor);
+
+const R_IN = 2.0, LEN = 3.6, PITCH = 0.36, HOLE = 0.135;
+// 허니컴 모노리스: 원판 + 구멍들을 압출
+const shape = new THREE.Shape(); shape.absarc(0, 0, R_IN, 0, Math.PI * 2, false);
+const holes = [];
+for (let row = -8; row <= 8; row++) {
+  for (let col = -8; col <= 8; col++) {
+    const x = col * PITCH + (row % 2 ? PITCH / 2 : 0), y = row * PITCH * 0.866;
+    if (Math.hypot(x, y) < R_IN - 0.24) {
+      const h = new THREE.Path(); h.absarc(x, y, HOLE, 0, Math.PI * 2, true); shape.holes.push(h); holes.push([x, y]);
+    }
+  }
+}
+const mono = new THREE.Mesh(
+  new THREE.ExtrudeGeometry(shape, { depth: LEN, bevelEnabled: false, curveSegments: 18 }),
+  new THREE.MeshStandardMaterial({ color: 0x3a3a3c, roughness: 0.85, metalness: 0.05 })
+);
+mono.rotation.y = Math.PI / 2;      // 압출 방향(z) → x 축
+mono.position.x = -LEN / 2;
+mono.castShadow = true; mono.receiveShadow = true;
+reactor.add(mono);
+
+// 촉매 나노입자 (출구 면 위)
+const np = new THREE.InstancedMesh(new THREE.SphereGeometry(0.045, 12, 8), new THREE.MeshStandardMaterial({ color: 0xE9A21A, roughness: 0.25, metalness: 0.6 }), 170);
+const m4 = new THREE.Matrix4(); let k = 0; const rnd = (a => () => (a = (a * 16807) % 2147483647) / 2147483647)(11);
+while (k < 170) {
+  const a = rnd() * Math.PI * 2, r = Math.sqrt(rnd()) * (R_IN - 0.35);
+  const y = Math.cos(a) * r, z = Math.sin(a) * r;
+  if (holes.some(([hx, hy]) => Math.hypot(hx - z, hy - y) < HOLE + 0.05)) continue;
+  m4.makeTranslation(LEN / 2 + 0.03, y, -z); np.setMatrixAt(k++, m4);
+}
+reactor.add(np);
+
+// 바깥 반투명 관
+const shell = new THREE.Mesh(
+  new THREE.CylinderGeometry(R_IN + 0.18, R_IN + 0.18, LEN + 0.9, 96, 1, true),
+  new THREE.MeshPhysicalMaterial({ color: 0xd9d9d9, roughness: 0.35, transparent: true, opacity: 0.38, side: THREE.DoubleSide, depthWrite: false })
+);
+shell.rotation.z = Math.PI / 2; shell.position.x = 0.25;
+reactor.add(shell);
+const rim = new THREE.Mesh(new THREE.TorusGeometry(R_IN + 0.18, 0.025, 8, 96), new THREE.MeshStandardMaterial({ color: 0xbdbdbd, roughness: 0.4 }));
+rim.rotation.y = Math.PI / 2; rim.position.x = LEN / 2 + 0.7; reactor.add(rim);
+
+// 바닥 그림자
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.08 }));
+ground.rotation.x = -Math.PI / 2; ground.position.y = -2.45; ground.receiveShadow = true; scene.add(ground);
+
+// ---------- 분자 ----------
+const C = { N: 0x3d3fd4, H: 0xf2f2f2, O: 0xe23b35, Cc: 0x4a4a4a, Cy: 0xE08A00 };
+const atomGeo = new THREE.SphereGeometry(1, 32, 24);
+const mat = (c) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.28, metalness: 0.0 });
+function molecule(spec) {
+  const g = new THREE.Group();
+  spec.forEach(([el, r, x, y, z]) => { const a = new THREE.Mesh(atomGeo, mat(C[el])); a.scale.setScalar(r); a.position.set(x, y, z); a.castShadow = true; g.add(a); });
+  return g;
+}
+const NH3 = () => molecule([['N', 0.30, 0, 0, 0], ['H', 0.17, 0.26, -0.18, 0.12], ['H', 0.17, -0.24, -0.2, 0.14], ['H', 0.17, 0.02, -0.2, -0.28]]);
+const CO2 = () => molecule([['Cc', 0.24, 0, 0, 0], ['O', 0.25, 0.42, 0, 0], ['O', 0.25, -0.42, 0, 0]]);
+const CH4 = () => molecule([['Cc', 0.26, 0, 0, 0], ['H', 0.16, 0.24, 0.18, 0.1], ['H', 0.16, -0.24, 0.18, 0.1], ['H', 0.16, 0, -0.26, 0.1], ['H', 0.16, 0, 0.02, -0.3]]);
+const H2 = () => molecule([['H', 0.17, -0.12, 0, 0], ['H', 0.17, 0.12, 0, 0]]);
+const PROD = () => molecule([['Cy', 0.24, -0.2, 0, 0], ['Cy', 0.24, 0.2, 0.05, 0], ['H', 0.14, -0.42, 0.2, 0.05], ['H', 0.14, -0.38, -0.22, 0.05], ['H', 0.14, 0.42, 0.25, 0], ['H', 0.14, 0.4, -0.18, 0]]);
+
+// 꼬리(움직임 표현): 분자 뒤쪽으로 옅어지는 원뿔
+function trail(len, rad) {
+  const geo = new THREE.ConeGeometry(rad, len, 24, 1, true);
+  geo.translate(0, -len / 2, 0);
+  const cols = []; const pos = geo.attributes.position;
+  for (let i = 0; i < pos.count; i++) { const t = -pos.getY(i) / len; cols.push(0.55, 0.55, 0.55); }
+  return new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: 0x9a9a9a, transparent: true, opacity: 0.16, depthWrite: false, side: THREE.DoubleSide }));
+}
+const flow = new THREE.Vector3(0.81, -0.05, 0.58).normalize();   // 반응기 축 방향(월드)
+function place(makeMol, pos, rot, trailLen = 1.4) {
+  const g = new THREE.Group();
+  const m = makeMol(); m.rotation.set(rot[0], rot[1], rot[2]); g.add(m);
+  const t = trail(trailLen, 0.16); t.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), flow); g.add(t);
+  g.position.set(...pos); scene.add(g);
+}
+// 입구 쪽 (왼쪽 뒤): NH3, CO2, CH4
+// 화면 위치(px)로 놓기: 카메라에서 dist 만큼 떨어진 곳
+function atScreen(px, py, dist) {
+  const p = new THREE.Vector3((px / 1600) * 2 - 1, -(py / 900) * 2 + 1, 0.5).unproject(camera);
+  const dir = p.sub(camera.position).normalize();
+  return camera.position.clone().addScaledVector(dir, dist).toArray();
+}
+camera.updateMatrixWorld();
+place(NH3, atScreen(120, 330, 17), [0.3, 0.6, 0]);
+place(CO2, atScreen(215, 440, 16), [0, 0.4, 0.3]);
+place(CH4, atScreen(95, 545, 17), [0.6, 0.2, 0.2]);
+// 출구 쪽 (오른쪽 앞): H2, 고부가 생성물
+place(H2, [5.0, 2.2, 2.6], [0, 0.4, 0.3], 1.6);
+place(PROD, [5.8, 0.6, 3.6], [0.3, 0.8, 0.1], 1.6);
+place(H2, [4.6, -0.9, 4.4], [0.4, 0.2, 0.9], 1.6);
+place(PROD, [6.6, 2.0, 1.6], [0.1, 0.3, 0.6], 1.6);
+place(H2, [6.9, -0.4, 2.6], [0.2, 0.9, 0.2], 1.6);
+
+// 노란 흐름 화살표 (입구 → 채널 → 출구)
+function arrow(from, to, color = 0xF2B000) {
+  const dir = new THREE.Vector3().subVectors(to, from); const len = dir.length(); dir.normalize();
+  const tube = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, len - 0.36, 12), new THREE.MeshBasicMaterial({ color }));
+  tube.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
+  tube.position.copy(from).addScaledVector(dir, (len - 0.36) / 2);
+  scene.add(tube);
+  const head = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.38, 20), new THREE.MeshBasicMaterial({ color }));
+  head.quaternion.copy(tube.quaternion); head.position.copy(from).addScaledVector(dir, len - 0.19);
+  scene.add(head);
+}
+const v = (x, y, z) => new THREE.Vector3(x, y, z);
+const ax = flow.clone();
+const cen = new THREE.Vector3(1.6, 0.3, 0);
+[1.5, 0.45, -0.6].forEach((y, i) => {                                   // 입구 화살표 (왼쪽에서 반응기 입구로)
+  const end = v(-1.25 - i * 0.12, y, 1.25 - i * 0.1);
+  arrow(v(end.x - 2.5, end.y + 0.08, end.z - 0.5), end);
+});
+[[0.8, 0.4], [-0.2, -0.5], [-1.1, 0.2]].forEach(([dy, dz]) => {          // 출구 화살표
+  const st = cen.clone().addScaledVector(ax, 2.0).add(v(0, dy, 0)).add(v(-dz * 0.6, 0, dz * 0.8));
+  arrow(st, st.clone().addScaledVector(ax, 2.0));
+});
+
+renderer.render(scene, camera);
+window.__done = true;
+</script>
+</body>
+</html>

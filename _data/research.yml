@@ -39,6 +39,18 @@ applications:
       hybrid device that incorporates alkaline electrochemical cells, enabling the simultaneous generation of
       hydrogen and valuable chemicals such as aldehydes, acids, and formate.
 
+  - id: thermochemical-catalysis
+    title: Thermochemical Catalysis
+    image: thermochemical-catalysis.jpg
+    summary: Supported nanoparticle catalysts that upgrade low-value gases into high-value chemicals, for ammonia utilization and greenhouse gas mitigation.
+    text: >-
+      We aim to develop thermochemical catalysts that convert low-value gases into high-value chemicals. By anchoring
+      finely dispersed metal nanoparticles on oxide supports, including ex-solution catalysts that grow nanoparticles
+      directly out of the host oxide, we design active and durable catalysts for ammonia utilization, such as ammonia
+      decomposition and synthesis, and for greenhouse gas mitigation. We also track how the catalysts change during
+      reaction to link their structure to activity and stability, and integrate them into structured reactors for
+      practical processes.
+
   - id: plastic-upcycling
     title: Novel Plastic Upcycling Process
     image: plastic-upcycling.jpg
