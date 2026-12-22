@@ -348,3 +348,9 @@ img { display: block; }
 /* 저자: 우리 연구실 구성원은 굵게, † * 표시는 모두 윗첨자 */
 .pub-authors b, .pub-citation b { font-weight: 700; color: var(--navy); }
 .pub-authors sup, .pub-citation sup, .pub-equal sup { font-size: 1em; line-height: 0; vertical-align: 0.12em; }  /* *, † 는 글꼴에서 이미 위첨자 모양이라 더 줄이지 않음 */
+
+/* 폰: 논문 그림이 화면 폭을 넘지 않게 */
+@media (max-width: 480px) {
+  .pub .toc-open { width: 100%; max-width: 100%; margin-left: 0; }
+  .pub .toc-open img { max-width: 100%; }
+}
