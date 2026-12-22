@@ -13,7 +13,13 @@
 
 ## 진행 상황
 - [완료] People 페이지: A안(클래식, 2열 카드) 디자인, _data/people.yml 로 관리, GitHub Pages 배포
-- [완료, 피드백 대기] 나머지 6개 페이지: Home, Research, News, Publications, Photo, Contact (2026-12-21 배포)
+- [완료] 나머지 6개 페이지: Home, Research, News, Publications, Photo, Contact (2026-12-21 배포)
+- [완료] 1차 피드백 반영 → 1차 완성본 (2026-12-22)
+  - Research: 맨 위 3D 연료전지 장면, Thermochemical Catalysis 추가(3D 그림 새로 제작), Plastic Upcycling 삭제(더 이상 하지 않는 연구)
+  - People: 교수님 정보 표시 오류 수정, Education 펼치기, 멤버별 Publications 링크
+  - Publications: 검색(전체/제목/저자/저널), 논문별 TOC 그림, 표지 1.4배
+  - Home: Lab News 밝은 디자인 + 클릭 시 해당 소식으로 이동, 헤더 한국어 부제 삭제
+- [미결정] Home 맨 위 슬라이드: 연구 분야(현재) vs 저널 표지(/home-covers/ 미리보기)
 - [남은 일] 논문 PDF 66개(약 190MB)가 아직 Wix 서버 주소를 가리킴: Wix 해지 전에 처리 방법 결정 필요
 
 ## 나머지 페이지 결정 사항 (2026-12-21)

@@ -50,14 +50,3 @@ applications:
       decomposition and synthesis, and for greenhouse gas mitigation. We also track how the catalysts change during
       reaction to link their structure to activity and stability, and integrate them into structured reactors for
       practical processes.
-
-  - id: plastic-upcycling
-    title: Novel Plastic Upcycling Process
-    image: plastic-upcycling.jpg
-    summary: Supported catalysts that turn waste polyethylene into fuels, lubricants and other valuable chemicals.
-    text: >-
-      We aim to pioneer an innovative process technology that leverages supported catalysts for the efficient
-      and selective transformation of waste polyethylene into a spectrum of high-value chemicals, including
-      methane, butane, gasoline, diesel, wax, lubricants, and more, all achieved with exceptional efficiency and
-      selectivity. Additionally, we aspire to integrate this process into a high-efficiency plastic-based energy
-      production system in conjunction with ceramic fuel cells.
