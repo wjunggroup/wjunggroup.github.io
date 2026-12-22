@@ -112,6 +112,8 @@ layout: default
       <article class="pub-card">
         {% if cover %}
         <img class="pub-card-img" src="{{ '/images/covers/' | append: cover.image | relative_url }}" alt="Journal cover featuring this paper" loading="lazy">
+        {% elsif p.first_page %}
+        <img class="pub-card-img pub-card-page" src="{{ '/images/firstpage/' | append: p.first_page | relative_url }}" alt="First page of this paper" loading="lazy">
         {% else %}
         <div class="pub-card-img pub-card-journal" aria-hidden="true"><span>{{ p.journal | split: " (" | first | split: " 1" | first | split: " 2" | first | split: " 3" | first | split: " 4" | first | split: " 5" | first | split: " 6" | first | split: " 7" | first | split: " 8" | first | split: " 9" | first }}</span></div>
         {% endif %}
