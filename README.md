@@ -9,7 +9,7 @@
 |---|---|---|
 | 구성원, 졸업생 | `_data/people.yml` | `images/people/` |
 | 뉴스 (Home에도 최신 5개 자동 표시) | `_data/news.yml` | - |
-| 논문, 저널 표지, TOC (Home에도 최신 4편 자동 표시) | `_data/publications.yml` | `images/covers/`, `images/toc/` |
+| 논문, 저널 표지, TOC (Home에도 최신 4편 자동 표시) | `_data/publications.yml` | `images/covers/`, `images/toc/`, 논문 PDF는 `papers/` |
 | 행사 사진 | `_data/photos.yml` | `images/photo/` |
 | 연구 분야 설명 (Home 슬라이드 포함) | `_data/research.yml` | `images/research/` |
 | Home 소개글, 단체사진 | `_data/home.yml` | `images/home/` |
@@ -97,4 +97,4 @@
 2. 저장소 **Settings → Pages**에서 Source를 `Deploy from a branch`, Branch를 `main` / `/ (root)`로 저장합니다.
 3. 몇 분 뒤 `https://<계정이름>.github.io/<저장소이름>/people/`에서 확인합니다.
    - 저장소 이름이 `<계정이름>.github.io`가 아니면, `_config.yml`의 `baseurl`에 `"/<저장소이름>"`을 적어야 사진과 디자인이 제대로 나옵니다.
-4. 기존 도메인(wjunggroup.com) 연결은 People 이외 페이지까지 옮긴 뒤에 진행합니다.
+4. 사이트에 쓰이는 사진, 영상, 논문 PDF는 모두 이 저장소에 있습니다 (Wix에 의존하지 않음).

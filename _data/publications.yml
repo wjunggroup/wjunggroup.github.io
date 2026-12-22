@@ -9,6 +9,7 @@
 #    title: "Title of the Paper"
 #    journal: "Advanced Materials 39 (2027) 2412345"
 #    link: "https://doi.org/10.1002/adma.2024xxxxx"
+#          # 출판사 페이지 주소. PDF로 연결하려면 papers/ 폴더에 158.pdf 를 올리고 "/papers/158.pdf"
 #    notes:                       # 표지 선정 등 (없으면 notes 줄 전체를 지우기)
 #      - "Highlighted as a Front Cover of the issue"
 #
@@ -800,7 +801,7 @@ papers:
     equal: These authors contributed equally to this work.
     notes:
       - Invited review
-    link: https://www.wjunggroup.com/_files/ugd/41be13_ecd62804e96a4236b17377ddde041e62.pdf
+    link: /papers/75.pdf
   - num: 74
     year: 2022
     authors: Jun Hyuk Kim, Jaewoon Hong, Dae-Kwang Lim, Sejong Ahn, Jinwook Kim, Jun Kyu Kim, DongHwan Oh, SungHyun Jeon, Sun-Ju Song* and WooChul Jung*
@@ -809,14 +810,14 @@ papers:
     toc: 74.jpg
     notes:
       - Back Cover
-    link: https://www.wjunggroup.com/_files/ugd/41be13_c4a9a551b4aa4544b642b703d6f9c3ca.pdf
+    link: /papers/74.pdf
   - num: 73
     year: 2022
     authors: Jun Hyuk Kim, Kyuseon Jang, Dae-Kwang Lim, Sejong Ahn, DongHwan Oh, Hyunseung Kim, Jongsu Seo, Pyuck-Pa Choi and WooChul Jung*
     title: Self-Assembled Nano-Composite Perovskites as Highly Efficient and Robust Hybrid Cathode for Solid Oxide Fuel Cell
     journal: Journal of Materials Chemistry A 10 (2022) 2496-2508
     toc: 73.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_732ca551bd6148f1be1e891453997cb2.pdf
+    link: /papers/73.pdf
   - num: 72
     year: 2022
     authors: Hainan Sun†, Jiapeng Liu†, Gao Chen, Hyunseung Kim, Sangwoo Kim, Zhiwei Hu, Jin-Ming Chen, Shu-Chih Haw, Francesco Ciucci* and WooChul Jung*
@@ -832,14 +833,14 @@ papers:
     journal: Chem 8 (2022) 1-21
     toc: 71.jpg
     equal: These authors contributed equally to this work.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_d4ba523b0b584f86851b6b1bb4c42233.pdf
+    link: /papers/71.pdf
   - num: 70
     year: 2021
     authors: Siwon Lee, Chao Lin, Seunghyun Kim, Xinyu Mao, Taeho Kim, Sang-Joon Kim, Raymond J. Gorte* and WooChul Jung*
     title: Manganese Oxide Overlayers Promote CO Oxidation on Pt
     journal: ACS Catalysis 11 (2021) 13935-13946
     toc: 70.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_73e3fb54833e404a8ad9ccd694ac4ddc.pdf
+    link: /papers/70.pdf
   - num: 69
     year: 2021
     authors: Hainan Sun, Yinlong Zhu and WooChul Jung*
@@ -867,7 +868,7 @@ papers:
     title: Recent Progress on Structurally Ordered Materials for Electrocatalysis
     journal: Advanced Energy Materials (2021) 2101937
     toc: 66.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_e8791e4b32884ea4883c243e562fc364.pdf
+    link: /papers/66.pdf
   - num: 65
     year: 2021
     authors: Hainan Sun* and WooChul Jung
@@ -882,7 +883,7 @@ papers:
     journal: ChemSusChem 14 (2021) 2585-2590
     toc: 64.jpg
     equal: These authors contributed equally to this work.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_74a1c28d392e4df49e6f5e120de4ea7a.pdf
+    link: /papers/64.pdf
   - num: 63
     year: 2021
     authors: Jun Hyuk Kim†, Jun Kyu Kim†, Jiapeng Liu†, Antonino Curcio, Ji-Soo Jang, Il-Doo Kim, Francesco Ciucci* and WooChul Jung*
@@ -897,7 +898,7 @@ papers:
     title: In-situ temperature monitoring directly from cathode surface of an operating solid oxide fuel cell
     journal: Applied Energy 280 (2020) 116013
     toc: 62.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_f92143ed1efd42f3ae5d2e3b530631bb.pdf
+    link: /papers/62.pdf
   - num: 61
     year: 2020
     authors: Buğra Kayaalp†, Siwon Lee†, Luca Nodari, Jongsu Seo, Seunghyun Kim, WooChul Jung* and Simone Mascotto*
@@ -905,7 +906,7 @@ papers:
     journal: ACS Applied Nano Materials 3 (2020) 11352-11362
     toc: 61.jpg
     equal: These authors contributed equally to this work.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_f067c77dd092445aa2163296347a8888.pdf
+    link: /papers/61.pdf
   - num: 60
     year: 2020
     authors: Ji-Soo Jang†, Jun Kyu Kim†, Kyeounghak Kim, Wan-Gil Jung, Chaesung Lim, Sangwoo Kim, Dong-Ha Kim, Bong-Joong Kim*, Jeong Woo Han*, WooChul Jung* and Il-Doo Kim*
@@ -915,21 +916,21 @@ papers:
     equal: These authors contributed equally to this work.
     notes:
       - Inside Front Cover
-    link: https://www.wjunggroup.com/_files/ugd/41be13_d9039aa77a3345118a6380bbb847b3ea.pdf
+    link: /papers/60.pdf
   - num: 59
     year: 2020
     authors: Hyun Joon Jung, Younghwan Lim, Byeong-Uk Choi, Hyung Bin Bae, WooChul Jung, Sangwoo Ryu, Jihun Oh and Sung-Yoon Chung*
     title: Direct Identification of Antisite Cation Intermixing and Correlation with Electronic Conduction in CuBi2O4 for Photocathodes
     journal: ACS Applied Materials & Interfaces 12 (2020) 43720-43727
     toc: 59.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_48a7158745aa45b099b0c1eac6a26ceb.pdf
+    link: /papers/59.pdf
   - num: 58
     year: 2020
     authors: Gi Mihn Kim, Won Yeong Choi, Jae Hyun Park, Seung Jin Jeong, Jong-Eun Hong, WooChul Jung and Jae W. Lee*
     title: Electrically Conductive Oxidation-Resistant Boron-Coated Carbon Nanotubes Derived from Atmospheric CO2 for Use at High Temperature
     journal: ACS Applied Nano Materials 3 (2020) 8592-8597
     toc: 58.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_533d62fc098f4ad395fe8da730c13a0f.pdf
+    link: /papers/58.pdf
   - num: 57
     year: 2020
     authors: No Woo Kwak†, Dae-Kwang Lim†, Seung Jin Jeong, Pilgyu Byeon, Sung-Yoon Chung and WooChul Jung*
@@ -939,14 +940,14 @@ papers:
     equal: These authors contributed equally to this work.
     notes:
       - Front Cover
-    link: https://www.wjunggroup.com/_files/ugd/41be13_69ae239e4f1e4f0fbc98b217d9e4548f.pdf
+    link: /papers/57.pdf
   - num: 56
     year: 2020
     authors: Bonjae Koo, Jongsu Seo, Jun Kyu Kim and WooChul Jung*
     title: 'Isovalent Doping: a New Strategy to Suppress Surface Sr Segregation of Perovskite O2-electrode for Solid Oxide Fuel Cells'
     journal: Journal of Materials Chemistry A 8 (2020) 13763-13769
     toc: 56.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_f4e60ccfeae74757bc32fbf69857a133.pdf
+    link: /papers/56.pdf
   - num: 55
     year: 2020
     authors: Kyeounghak Kim†, Bonjae Koo†, Yong-Ryun Jo, Siwon Lee, Jun Kyu Kim, Bong-Joong Kim*, WooChul Jung* and Jeong Woo Han*
@@ -956,7 +957,7 @@ papers:
     equal: These authors contributed equally to this work.
     notes:
       - Front Cover
-    link: https://www.wjunggroup.com/_files/ugd/41be13_e15ee00cf9634154ae69a089578275b5.pdf
+    link: /papers/55.pdf
   - num: 54
     year: 2020
     authors: Han Gil Seo†, Sanghoon Ji†, Jongsu Seo, Sanwi Kim, Bonjae Koo, Yoonseok Choi, Hyunseung Kim, Jeong Hwan Kim, Taek-Soo Kim and WooChul Jung*
@@ -964,7 +965,7 @@ papers:
     journal: Journal of Alloys and Compound 835 (2020) 155347
     toc: 54.jpg
     equal: These authors contributed equally to this work.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_cbe3289611cc4c7999fb3b98ab38c139.pdf
+    link: /papers/54.pdf
   - num: 53
     year: 2020
     authors: Jun Kyu Kim†, Yong-Ryun Jo†, Seunghyun Kim, Bonjae Koo, Jun Hyuk Kim, Bong-Joong Kim and WooChul Jung*
@@ -981,7 +982,7 @@ papers:
     toc: 52.jpg
     notes:
       - Front Cover
-    link: https://www.wjunggroup.com/_files/ugd/41be13_beffae45936c4c23ac8ea9aba4a9ca0f.pdf
+    link: /papers/52.pdf
   - num: 51
     year: 2020
     authors: Hyunseung Kim, Han Gil Seo, Yoonseok Choi, Dae-Kwang Lim and WooChul Jung*
@@ -991,7 +992,7 @@ papers:
     notes:
       - Back Cover
       - 'From the themed collection: Journal of Materials Chemistry A HOT Papers'
-    link: https://www.wjunggroup.com/_files/ugd/41be13_0503d0a87e054265822288089aac4c86.pdf
+    link: /papers/51.pdf
   - num: 50
     year: 2020
     authors: Jongsu Seo†, Nikolai Tsvetkov†, Seung Jin Jeong, Yeongeun Yoo, Sanghoon Ji, Jeong Hwan Kim*, Jeung Ku Kang* and WooChul Jung*
@@ -999,7 +1000,7 @@ papers:
     journal: ACS Applied Materials & Interfaces 12 (2020) 4405-4413
     toc: 50.jpg
     equal: These authors contributed equally to this work.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_f0e5fd0ce5694b138fa30b3a0cac557a.pdf
+    link: /papers/50.pdf
   - num: 49
     year: 2020
     authors: Mi Yoo†, Young-Sang Yu†, Hyunwoo Ha†, Siwon Lee†, Jin-Seok Choi, Sunyoung Oh, Eunji Kang, Hyuk Choi, Hyesung An, Kug-Seung Lee, Jeong Young Park, Richard Celestre, Matthew A. Marcus, Kasra Nowrouzi, Doug Taube, David A. Shapiro, WooChul Jung*, Chunjoong Kim* and Hyun You Kim*
@@ -1009,7 +1010,7 @@ papers:
     equal: These authors contributed equally to this work.
     notes:
       - Back Cover
-    link: https://www.wjunggroup.com/_files/ugd/41be13_d5aefa81fc8542e39acf31242608064f.pdf
+    link: /papers/49.pdf
   - num: 48
     year: 2019
     authors: Sunjoong Park, Minwon Suh, Kyungmok Kim, Moohyun Kim, Hyunjin Cho, Hongjoo Shin, Han Gil Seo, WooChul Jung and Duk Young Jeon*
@@ -1023,14 +1024,14 @@ papers:
     title: Nucleation and growth kinetics of electrochemically deposited ceria nanostructures for high-temperature electrocatalysis
     journal: Electrochimica Acta 316 (2019) 273–282
     toc: 47.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_a327f30e9c2943d6bdd3c252328941d4.pdf
+    link: /papers/47.pdf
   - num: 45
     year: 2019
     authors: Kurt Klauke, Buğra Kayaalp, Mattia Biesuz, Alessandro Iannaci, Vincenzo M. Sglavo, Massimiliano D'Arienzo, Siwon Lee, Jongsu Seo, WooChul Jung and Simone Mascotto*
     title: Enhancement of the SrTiO3 Surface Reactivity by Exposure to Electric Fields
     journal: ChemNanoMat 5 (2019) 948-956
     toc: 45.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_ff642a8ed48b45fb8e0ed94605adc719.pdf
+    link: /papers/45.pdf
   - num: 44
     year: 2019
     authors: Buğra Kayaalp†, Siwon Lee†, Kurt Klauke, Jongsu Seo, Luca Nodari, Andreas Kornowski, WooChul Jung* and Simone Mascotto*
@@ -1038,7 +1039,7 @@ papers:
     journal: 'Applied Catalysis B: Environmental 245 (2019) 536–545'
     toc: 44.jpg
     equal: These authors contributed equally to this work.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_e12f347d3b654604a949a9acd4e064ad.pdf
+    link: /papers/44.pdf
   - num: 43
     year: 2019
     authors: Yong-Ryun Jo†, Bonjae Koo†, Min-Ji Seo, Jun Kyu Kim, Siwon Lee, Kyeounghak Kim, Jeong Woo Han, WooChul Jung* and Bong-Joong Kim*
@@ -1046,14 +1047,14 @@ papers:
     journal: Journal of the American Chemical Society 141 (2019) 6690–6697
     toc: 43.jpg
     equal: These authors contributed equally to this work.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_cc55d68fd47646d4847eaf5d65c2d72f.pdf
+    link: /papers/43.pdf
   - num: 42
     year: 2019
     authors: Seungbum Hong, WooChul Jung, Hyuck Mo Lee, Paul S. Weiss and Il-Doo Kim*
     title: Nanoscience and Nanotechnology at the Korea Advanced Institute of Science and Technology
     journal: ACS Nano 13 (2019) 3741–3745
     toc: 42.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_5ef6abd79eaa45fbbf20008fa4bc4f54.pdf
+    link: /papers/42.pdf
   - num: 41
     year: 2019
     authors: Yoonseok Choi†, Seung Keun Cha†, Hyunwoo Ha†, Siwon Lee, Hyeon Kook Seo, Jeong Yong Lee, Hyun You Kim*, Sang Ouk Kim* and WooChul Jung*
@@ -1063,14 +1064,14 @@ papers:
     equal: These authors contributed equally to this work.
     notes:
       - Front Cover
-    link: https://www.wjunggroup.com/_files/ugd/41be13_ef3857a167674690a3c82c3d24bc7e85.pdf
+    link: /papers/41.pdf
   - num: 40
     year: 2019
     authors: Seunghyun Kim, Siwon Lee and WooChul Jung*
     title: Sintering Resistance of Pt@SiO2 Core‐Shell Catalyst
     journal: ChemCatChem 11 (2019) 4653-4659
     toc: 40.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_615378e782a44966ba6f7735674059d2.pdf
+    link: /papers/40.pdf
   - num: 39
     year: 2018
     authors: No Woo Kwak†, Seung Jin Jeong†, Han Gil Seo, Siwon Lee, YeonJu Kim, Jun Kyu Kim, Pilgyu Byeon, Sung-Yoon Chung and WooChul Jung*
@@ -1078,7 +1079,7 @@ papers:
     journal: Nature Communications 9 (2018) 4829
     toc: 39.jpg
     equal: These authors contributed equally to this work.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_7552aded55dd45ff9c798a512e420e4b.pdf
+    link: /papers/39.pdf
   - num: 38
     year: 2018
     authors: Beom-Kyeong Park†, Han Gil Seo†, WooChul Jung* and Jong-Won Lee*
@@ -1086,7 +1087,7 @@ papers:
     journal: Ceramic International 44 (2018) 18727–18735
     toc: 38.jpg
     equal: These authors contributed equally to this work.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_45a154b591584d3aa6c5339ff7f1e6f8.pdf
+    link: /papers/38.pdf
   - num: 37
     year: 2018
     authors: Bonjae Koo†, Kyeounghak Kim†, Jun Kyu Kim†, Hyunguk Kwon, Jeong Woo Han* and WooChul Jung*
@@ -1096,7 +1097,7 @@ papers:
     equal: These authors contributed equally to this work.
     notes:
       - invited review
-    link: https://www.wjunggroup.com/_files/ugd/41be13_8531bcf6081b4eeab1defceebe85d86a.pdf
+    link: /papers/37.pdf
   - num: 36
     year: 2018
     authors: Han Gil Seo, Yoonseok Choi and WooChul Jung*
@@ -1105,35 +1106,35 @@ papers:
     toc: 36.jpg
     notes:
       - Inside Front Cover
-    link: https://www.wjunggroup.com/_files/ugd/41be13_364a377e85ff4c5dbc5da5e2a27b5fc9.pdf
+    link: /papers/36.pdf
   - num: 35
     year: 2018
     authors: Jongsu Seo, Siwon Lee, Bonjae Koo and WooChul Jung*
     title: Controlling the size of Pt nanoparticles with a cationic surfactant, CnTABr
     journal: CrystEngComm 20 (2018) 2010–2015
     toc: 35.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_0c090b29c74e41458396102720eaea40.pdf
+    link: /papers/35.pdf
   - num: 34
     year: 2018
     authors: Seung Jin Jeong, No Woo Kwak, Pilgyu Byeon, Sung-Yoon Chung and WooChul Jung*
     title: Conductive Nature of Grain Boundaries in Nanocrystalline Stabilized Bi2O3 Thin-Film Electrolyte
     journal: ACS Applied Materials & Interfaces 10 (2018) 6269–6275
     toc: 34.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_7b5dfbfd6d6a41259cf4fdd24c23152a.pdf
+    link: /papers/34.pdf
   - num: 33
     year: 2018
     authors: Hye-Sung Kim, Hyung Bin Bae, WooChul Jung and Sung-Yoon Chung*
     title: Manipulation of Nanoscale Intergranular Phases for High Proton Conduction and Decomposition Tolerance in BaCeO3 Polycrystals
     journal: Nano Letter 18 (2018) 1110–1117
     toc: 33.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_e5b61ea90ffb4797bf38f34de4958ca4.pdf
+    link: /papers/33.pdf
   - num: 32
     year: 2018
     authors: YeonJu Kim, Seung Jin Jeong, Bonjae Koo, Siwon Lee, No Woo Kwak and WooChul Jung*
     title: Study of the surface reaction kinetics of (La,Sr)MnO3−δ oxygen carriers for solar thermochemical fuel production
     journal: Journal of Materials Chemistry A 6 (2018) 13082–13089
     toc: 32.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_469e464669d64e3c9fc1516c1f266d28.pdf
+    link: /papers/32.pdf
   - num: 31
     year: 2018
     authors: Bonjae Koo†, Hyunguk Kwon†, YeonJu Kim, Han Gil Seo, Jeong Woo Han* and WooChul Jung*
@@ -1143,21 +1144,21 @@ papers:
     equal: These authors contributed equally to this work.
     notes:
       - Back Cover
-    link: https://www.wjunggroup.com/_files/ugd/41be13_e86a5c60459f44e9920e83f191b1ddf7.pdf
+    link: /papers/31.pdf
   - num: 30
     year: 2018
     authors: Joon-Young Kang, Ji-Soo Jang, Won-Tae Koo, Jongsu Seo, Yoonseok Choi, Min-Hyeok Kim, Dong-Ha Kim, Hee-Jin Cho, WooChul Jung and Il-Doo Kim*
     title: 'Perovskite La0.75Sr0.25Cr0.5Mn0.5O3−δ sensitized SnO2 fiber-in-tube scaffold: highly selective and sensitive formaldehyde sensing'
     journal: Journal of Materials Chemistry A 6 (2018) 10543–10551
     toc: 30.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_0ad60cda438548058336e3e5fa04c822.pdf
+    link: /papers/30.pdf
   - num: 29
     year: 2017
     authors: Jiwoo Oh, Jeong Do Yoo, Keunsoo Kim, Hyung Joong Yun, WooChul Jung and Joongmyeon Bae
     title: Negative Effects of Dopants on Copper–Ceria Catalysts for CO Preferential Oxidation Under the Presence of CO2 and H2O
     journal: Catalysis Letters 147 (2017) 2987–3003
     toc: 29.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_7b68531c6ed84466b59dce264a5aa55f.pdf
+    link: /papers/29.pdf
   - num: 28
     year: 2017
     authors: Kyeounghak Kim†, Jeong Do Yoo†, Siwon Lee, Minseok Bae, Joongmyeon Bae, WooChul Jung* and Jeong Woo Han*
@@ -1165,14 +1166,14 @@ papers:
     journal: ACS Applied Materials & Interfaces 9 (2017) 15449–15458
     toc: 28.jpg
     equal: These authors contributed equally to this work.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_b3e1ef98a6a34f01b13798cd9b9547bd.pdf
+    link: /papers/28.pdf
   - num: 27
     year: 2017
     authors: Beom-Kyeong Park, Rak-Hyun Song, Seung-Bok Lee, Tak-Hyoung Lim, Seok-Joo Park, WooChul Jung and Jong-Won Lee*
     title: Conformal bi-layered perovskite/spinel coating on a metallic wire network for solid oxide fuel cells via an electrodeposition-based route,
     journal: Journal of Power Sources 348 (2017) 40–47
     toc: 27.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_e8931c8fa86f47669a5bb8203ebe18f8.pdf
+    link: /papers/27.pdf
   - num: 26
     year: 2017
     authors: Sanghoon Ji†, Han Gil Seo†, Siwon Lee, Jongsu Seo, Yeageun Lee, Waqas Hassan Tanveer, Suk Won Cha and WooChul Jung*
@@ -1180,35 +1181,35 @@ papers:
     journal: RSC Advances 7 (2017) 23600–23606
     toc: 26.jpg
     equal: These authors contributed equally to this work.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_c6598847dab545bbb5f25f5c37785626.pdf
+    link: /papers/26.pdf
   - num: 25
     year: 2016
     authors: Siwon Lee, Jongsu Seo and WooChul Jung*
     title: Sintering-resistant Pt@CeO2 nanoparticles for high-temperature oxidation catalysis
     journal: Nanoscale 8 (2016) 10219–10228
     toc: 25.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_c64857f8b16d43a4bf34a2cb88a56c69.pdf
+    link: /papers/25.pdf
   - num: 24
     year: 2016
     authors: Yoonseok Choi, Evan C. Brown, Sossina M. Haile* and WooChul Jung*
     title: Electrochemically modified, robust solid oxide fuel cell anode for direct-hydrocarbon utilization
     journal: Nano Energy 23 (2016) 161–171
     toc: 24.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_2cab2174b3d54d23be80435e08198195.pdf
+    link: /papers/24.pdf
   - num: 23
     year: 2016
     authors: No Woo Kwak and WooChul Jung*
     title: Analysis of the grain boundary conductivity of singly and doubly doped CeO2 thin films at elevated temperature
     journal: Acta Materialia 108 (2016) 271–278
     toc: 23.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_5fbac614fd94456789fdbec6f70b6fbb.pdf
+    link: /papers/23.pdf
   - num: 22
     year: 2016
     authors: Veronika Metlenko, WooChul Jung, Sean R. Bishop, Harry L. Tuller and Roger A. De Souza*
     title: Oxygen diffusion and surface exchange in the mixed conducting oxides SrTi1−yFeyO3−δ
     journal: Physical Chemistry Chemical Physics 18 (2016) 29495–29505
     toc: 22.jpg
-    link: https://www.wjunggroup.com/_files/ugd/41be13_decf0a4e837d486196142b17fa52ee3d.pdf
+    link: /papers/22.pdf
   - num: 21
     year: 2016
     authors: Hye-Sung Kim, Ahreum Jang, Si-Young Choi, WooChul Jung and Sung-Yoon Chung*
@@ -1217,7 +1218,7 @@ papers:
     toc: 21.jpg
     notes:
       - Inside Back Cover
-    link: https://www.wjunggroup.com/_files/ugd/41be13_7bbaa6e2e9f84a68b4fc25456a6e81d9.pdf
+    link: /papers/21.pdf
   - num: 20
     year: 2016
     authors: Han Gil Seo, Yoonseok Choi, Bonjae Koo, Ahreum Jang and WooChul Jung*
@@ -1226,85 +1227,85 @@ papers:
     toc: 20.jpg
     notes:
       - Front Cover
-    link: https://www.wjunggroup.com/_files/ugd/41be13_15ee3e0642aa4b8db7857cbed6d89e34.pdf
+    link: /papers/20.pdf
 
 early_papers:
   - num: 19
     year: 2015
     citation: H.-J. Choi, E. Jeon*, T.-J. Je, J.-H. Kim, D.-H. Choi, B.S. Shin, W.-C. Jung, Y.-H. Lee, Ductile mode machining of the micro pattern made on YSZ using ultra-precision shaping with a diamond tool, J. Korean Phys. Soc. 67 (2015) 1961–1965.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_19b48665bf3045559c409955a6fc67b1.pdf
+    link: /papers/19.pdf
   - num: 18
     year: 2015
     citation: 'W. Jung, J.J. Kim, H.L. Tuller*, Investigation of nanoporous platinum thin films fabricated by reactive sputtering: Application as micro-SOFC electrode, J. Power Sources. 275 (2015) 860–865.'
-    link: https://www.wjunggroup.com/_files/ugd/41be13_354026a8475e408980ce68adebedb808.pdf
+    link: /papers/18.pdf
   - num: 17
     year: 2014
     citation: W.C. Jung, Y.-J. Chang, K.-Z. Fung, S. Haile*, High Electrochemical Activity of Bi 2 O 3 -based Composite SOFC Cathodes, J. Korean Ceram. Soc. 51 (2014) 278–282.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_fa13364eee484a87b7d211d218a0332a.pdf
+    link: /papers/17.pdf
   - num: 16
     year: 2014
     citation: W. Jung, K.L. Gu, Y. Choi, S.M. Haile*, Robust nanostructures with exceptionally high electrochemical reaction activity for high temperature fuel cell electrodes, Energy Environ. Sci. 7 (2014) 1685–1692.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_9e3d9e48af5c448ba9f34947c5457541.pdf
+    link: /papers/16.pdf
   - num: 15
     year: 2012
     citation: T.-S. Oh, Y.S. Tokpanov, Y. Hao, W. Jung, S.M. Haile*, Determination of optical and microstructural parameters of ceria films, J. Appl. Phys. 112 (2012) 103535.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_96877773da8f46dcb2be739abb587f04.pdf
+    link: /papers/15.pdf
   - num: 14
     year: 2012
     citation: W. Jung, J.O. Dereux, W.C. Chueh, Y. Hao, S.M. Haile*, High electrode activity of nanostructured, columnar ceria films for solid oxide fuel cells, Energy Environ. Sci. 5 (2012) 8682.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_6d753334d5b145ea9c129b16dd364df0.pdf
+    link: /papers/14.pdf
   - num: 13
     year: 2012
     citation: Y. Chen, W. Jung, Z. Cai, J.J. Kim, H.L. Tuller, B. Yildiz*, Impact of Sr segregation on the electronic structure and oxygen reduction activity of SrTi 1−x Fe x O 3 surfaces, Energy Environ. Sci. 5 (2012) 7979.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_ae3b58821fb246acb34ea31595e60397.pdf
+    link: /papers/13.pdf
   - num: 12
     year: 2012
     citation: E.C.C. Souza, W.C. Chueh, W. Jung, E.N.S. Muccillo, S.M. Haile*, Ionic and Electronic Conductivity of Nanostructured, Samaria-Doped Ceria, J. Electrochem. Soc. 159 (2012) K127.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_8eafbb4cbe814d4cb0826695ec7b1d67.pdf
+    link: /papers/12.pdf
   - num: 11
     year: 2012
     citation: W. Jung*, H.L. Tuller, Investigation of surface Sr segregation in model thin film solid oxide fuel cell perovskite electrodes, Energy Environ. Sci. 5 (2012) 5370–5378.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_754d5f00a2f34f8b8750b9f77ec18f5b.pdf
+    link: /papers/11.pdf
   - num: 10
     year: 2012
     citation: W.C. Chueh, Y. Hao, W. Jung, S.M. Haile*, High electrochemical activity of the oxide phase in model ceria–Pt and ceria–Ni composite anodes, Nat. Mater. 11 (2012) 155–161.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_d379d5fef9e142cfb057ade75f2745ff.pdf
+    link: /papers/10.pdf
   - num: 9
     year: 2011
     citation: 'W. Jung*, H.L. Tuller, A New Model Describing Solid Oxide Fuel Cell Cathode Kinetics: Model Thin Film SrTi 1-x Fe x O 3-δ Mixed Conducting Oxides-a Case Study, Adv. Energy Mater. 1 (2011) 1184–1191.'
-    link: https://www.wjunggroup.com/_files/ugd/41be13_98e8d5747ab2471b9aad85610851857d.pdf
+    link: /papers/9.pdf
   - num: 8
     year: 2010
     citation: C. Solís, W. Jung, H.L. Tuller, J. Santiso*, Defect Structure, Charge Transport Mechanisms, and Strain Effects in Sr 4 Fe 6 O 12+δ Epitaxial Thin Films, Chem. Mater. 22 (2010) 1452–1461.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_e0186db9802a43979568bd155360aecf.pdf
+    link: /papers/8.pdf
   - num: 7
     year: 2009
     citation: 'W. Jung*, K. Sahner, A. Leung, H.L. Tuller, Acoustic wave-based NO 2 sensor: Ink-jet printed active layer, Sensors Actuators B Chem. 141 (2009) 485–490.'
-    link: https://www.wjunggroup.com/_files/ugd/41be13_dadc5080632c4de8a8fd72ab2ff7d2e5.pdf
+    link: /papers/7.pdf
   - num: 6
     year: 2009
     citation: W. Jung*, H.L. Tuller, Impedance study of SrTi 1−x Fe x O 3−δ (x=0.05 to 0.80) mixed ionic-electronic conducting model cathode, Solid State Ionics. 180 (2009) 843–847.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_5ce74562c755426995c6bf22cdb67d68.pdf
+    link: /papers/6.pdf
   - num: 5
     year: 2009
     citation: 'H.L. Tuller*, S.J. Litzelman, W. Jung, Micro-ionics: next generation power sources, Phys. Chem. Chem. Phys. 11 (2009) 3023.'
-    link: https://www.wjunggroup.com/_files/ugd/41be13_be2c402b8a274bd183e507cea32e9438.pdf
+    link: /papers/5.pdf
   - num: 4
     year: 2009
     citation: W. Jung, J.L. Hertz, H.L. Tuller*, Enhanced ionic conductivity and phase meta-stability of nano-sized thin film yttria-doped zirconia (YDZ), Acta Mater. 57 (2009) 1399–1404.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_10c63c9c7328488388a30c27825c435b.pdf
+    link: /papers/4.pdf
   - num: 3
     year: 2008
     citation: Y.S. Jung, W. Jung, H.L. Tuller, C.A. Ross*, Nanowire Conductive Polymer Gas Sensor Patterned Using Self-Assembled Block Copolymer Lithography, Nano Lett. 8 (2008) 3776–3780.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_1463c80727fe46a5b316da9b0a590a94.pdf
+    link: /papers/3.pdf
   - num: 2
     year: 2008
     citation: W. Jung, H.L. Tuller*, Investigation of Cathode Behavior of Model Thin-Film SrTi 1−x Fe x O 3−δ (x=0.35 and 0.5) Mixed Ionic-Electronic Conducting Electrodes, J. Electrochem. Soc. 155 (2008) B1194.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_a1269f27521f4aa38cf9da23e7eec971.pdf
+    link: /papers/2.pdf
   - num: 1
     year: 2008
     citation: S.J. Litzelman, J.L. Hertz, W. Jung, H.L. Tuller*, Opportunities and Challenges in Materials Development for Thin Film Solid Oxide Fuel Cells, Fuel Cells. 8 (2008) 294–302.
-    link: https://www.wjunggroup.com/_files/ugd/41be13_ac45ea2e969b4b1c90de305286258ee2.pdf
+    link: /papers/1.pdf
 
 proceedings:
   - num: 5
