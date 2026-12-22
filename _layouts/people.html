@@ -32,7 +32,6 @@ layout: default
       </div>
       <div class="prof-links">
         {% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}
-        <a href="{{ '/publications/' | relative_url }}">Publications</a>
       </div>
       <div class="prof-cv">
         <div>
@@ -64,7 +63,6 @@ layout: default
           {% if m.email %}<p><a class="email" href="mailto:{{ m.email }}">{{ m.email }}</a></p>{% endif %}
           <div class="card-more">
             {% if m.education %}<details class="edu"><summary>Education</summary><ul>{% for e in m.education %}<li>{{ e }}</li>{% endfor %}</ul></details>{% endif %}
-            {% assign has_pub = false %}{% if m.pub_name %}{% for x in site.data.publications.papers %}{% if x.authors contains m.pub_name or x.search_names contains m.pub_name %}{% assign has_pub = true %}{% break %}{% endif %}{% endfor %}{% endif %}{% if has_pub %}<a class="more-link" href="{{ '/publications/' | relative_url }}?by=author&amp;q={{ m.pub_name | url_encode }}">Publications <span aria-hidden="true">→</span></a>{% endif %}
           </div>
         </div>
       </article>

@@ -51,7 +51,7 @@ lab_phone: 02) 880-8320
 #    research  연구 분야
 #    email     이메일 (화면에서 누르면 메일 쓰기 창이 열림)
 #    education 학위 목록 (카드의 Education 을 누르면 펼쳐짐)
-#    pub_name  논문에 실리는 전체 이름 (예: Seungwoo Roh). 논문이 있으면 카드에 Publications 버튼이 생김
+#    pub_name  논문에 실리는 전체 이름 (예: Seungwoo Roh). Publications 페이지에서 이 이름을 굵게 표시
 # ---------------------------------------------------------------------
 groups:
   - id: postdoc
