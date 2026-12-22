@@ -19,6 +19,7 @@
   - People: 교수님 정보 표시 오류 수정, Education 펼치기, 멤버별 Publications 링크
   - Publications: 검색(전체/제목/저자/저널), 논문별 TOC 그림, 표지 1.4배
   - Home: Lab News 밝은 디자인 + 클릭 시 해당 소식으로 이동, 헤더 한국어 부제 삭제
+- [완료] 마무리 수정 (2026-12-22): Research 배너에 비전 문구, TOC 검은 띠 제거, People 인원 수 표시, 교수님 사진 교체
 - [미결정] Home 맨 위 슬라이드: 연구 분야(현재) vs 저널 표지(/home-covers/ 미리보기)
 - [남은 일] 논문 PDF 66개(약 190MB)가 아직 Wix 서버 주소를 가리킴: Wix 해지 전에 처리 방법 결정 필요
 

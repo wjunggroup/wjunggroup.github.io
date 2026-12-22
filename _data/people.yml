@@ -208,19 +208,19 @@ groups:
           - M.S. Chemical and Biological Engineering, Korea University (2025)
           - B.S. Chemical Engineering, Pukyung National University (2022)
 
+  - id: integrated
+    title: MS/Ph.D. Integrated Course
+    chip: MS/Ph.D. Integrated
+    members:
       - name: Hyungseok Moon
         pub_name: "H. Moon"
         photo: hyungseok-moon.jpg
-        position: Ph.D. Candidate (2024. 09 – )
+        position: MS/Ph.D. Integrated Course (2024. 09 – )
         research: Metal oxide catalysts, Thin-film model electrode
         email: mhyungseok@snu.ac.kr
         education:
           - B.S. Materials Science and Engineering, Hanyang University (2024)
 
-  - id: integrated
-    title: MS/Ph.D. Integrated Course
-    chip: MS/Ph.D. Integrated
-    members:
       - name: Hyoshin Jin
         pub_name: "H. Jin"
         photo: hyoshin-jin.jpg
