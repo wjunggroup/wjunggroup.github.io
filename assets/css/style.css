@@ -335,3 +335,7 @@ img { display: block; }
   .hero-slide.is-active { animation: none; }
   .cover img, .photo-open img { transition: none; }
 }
+
+/* 저자: 우리 연구실 구성원은 굵게, † * 표시는 모두 윗첨자 */
+.pub-authors b, .pub-citation b { font-weight: 700; color: var(--navy); }
+.pub-authors sup, .pub-citation sup, .pub-equal sup { font-size: 0.72em; line-height: 0; vertical-align: super; }

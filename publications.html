@@ -7,6 +7,9 @@ permalink: /publications/
 ---
 {% comment %} Publications 페이지 틀. 내용은 _data/publications.yml 에서 가져옵니다. {% endcomment %}
 {% assign pubs = site.data.publications %}
+{% comment %} 우리 연구실 이름 목록: 교수님 + 현재 구성원 + 졸업생 (_data/people.yml). 저자가 여기에 있으면 굵게 표시 {% endcomment %}
+{% capture lab_set %}|{{ site.data.people.professor.name | remove: "Prof. " }}|{% for g in site.data.people.groups %}{% for m in g.members %}{{ m.pub_name | default: m.name }}|{% endfor %}{% endfor %}{% for a in site.data.people.alumni %}{{ a.name | remove: "Dr. " | remove: "Mr. " | remove: "Ms. " }}|{% endfor %}{% endcapture %}
+{% assign lab_set = lab_set | remove: " " | remove: "-" | remove: "." | downcase %}
 <main class="container page-body pubs">
   <section class="covers" aria-label="Journal covers">
     <div class="covers-head">
@@ -57,8 +60,8 @@ permalink: /publications/
         <span class="pub-no">{{ p.num }}</span>
         <div class="pub-body">
           <p class="pub-title">{{ p.title }}</p>
-          <p class="pub-authors">{{ p.authors }}</p>
-          {% if p.equal %}<p class="pub-equal">† {{ p.equal }}</p>{% endif %}
+          {% assign paper_set = p.lab_authors | default: "" | replace: ", ", "|" | remove: " " | remove: "-" | remove: "." | downcase | prepend: lab_set | append: "|" %}{% assign names = p.authors | replace: ", and ", ", " | replace: " and ", ", " | split: ", " %}<p class="pub-authors">{% for n in names %}{% assign plain = n | remove: "†" | remove: "*" %}{% assign key = plain | remove: " " | remove: "-" | remove: "." | downcase | prepend: "|" | append: "|" %}{% assign marks = n | remove_first: plain %}{% unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless %}{% if paper_set contains key %}<b>{{ plain }}</b>{% else %}{{ plain }}{% endif %}{% if marks != "" %}<sup>{{ marks }}</sup>{% endif %}{% endfor %}</p>
+          {% if p.equal %}<p class="pub-equal"><sup>†</sup> {{ p.equal }}</p>{% endif %}
           <p class="pub-journal">{{ p.journal }}</p>
           <div class="pub-meta">
             {% if p.link %}<a class="pub-link" href="{{ p.link }}" target="_blank" rel="noopener">{% if p.link contains ".pdf" %}PDF{% else %}Link{% endif %} <span aria-hidden="true">↗</span></a>{% endif %}
@@ -79,7 +82,7 @@ permalink: /publications/
       <li id="paper-{{ p.num }}" class="pub" data-title="{{ p.citation | escape }}" data-authors="{{ p.citation | escape }}" data-journal="{{ p.citation | escape }}">
         <span class="pub-no">{{ p.num }}</span>
         <div class="pub-body">
-          <p class="pub-citation">{{ p.citation }}</p>
+          <p class="pub-citation">{{ p.citation | replace: "W. Jung", "<b>W. Jung</b>" | replace: "W.C. Jung", "<b>W.C. Jung</b>" | replace: "W.-C. Jung", "<b>W.-C. Jung</b>" | replace: "*", "<sup>*</sup>" }}</p>
           {% if p.link %}<div class="pub-meta"><a class="pub-link" href="{{ p.link }}" target="_blank" rel="noopener">{% if p.link contains ".pdf" %}PDF{% else %}Link{% endif %} <span aria-hidden="true">↗</span></a></div>{% endif %}
         </div>
       </li>
@@ -93,7 +96,7 @@ permalink: /publications/
       {% for p in pubs.proceedings %}
       <li class="pub" data-title="{{ p.citation | escape }}" data-authors="{{ p.citation | escape }}" data-journal="{{ p.citation | escape }}">
         <span class="pub-no">{{ p.num }}</span>
-        <div class="pub-body"><p class="pub-citation">{{ p.citation }}</p></div>
+        <div class="pub-body"><p class="pub-citation">{{ p.citation | replace: "W. Jung", "<b>W. Jung</b>" | replace: "W.C. Jung", "<b>W.C. Jung</b>" | replace: "W.-C. Jung", "<b>W.-C. Jung</b>" | replace: "*", "<sup>*</sup>" }}</p></div>
       </li>
       {% endfor %}
     </ol>
