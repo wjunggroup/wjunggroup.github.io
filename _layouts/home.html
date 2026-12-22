@@ -100,7 +100,7 @@ layout: default
     </div>
     <ul class="news-band-list">
       {% for n in site.data.news.items limit: home.news_count %}
-      <li><a href="{{ '/news/' | relative_url }}#n-{{ n.date | replace: '.', '-' | replace: ' ', '' }}"><span class="news-date">{{ n.date }}</span><span class="news-text">{{ n.text }}</span><span class="news-go" aria-hidden="true">→</span></a></li>
+      <li><a href="{{ '/news/' | relative_url }}#n-{{ n.date | replace: '.', '-' | replace: ' ', '' }}-{{ forloop.index }}"><span class="news-date">{{ n.date }}</span><span class="news-text">{{ n.text }}</span><span class="news-go" aria-hidden="true">→</span></a></li>
       {% endfor %}
     </ul>
   </div>
