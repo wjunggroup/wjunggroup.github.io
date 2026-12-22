@@ -103,11 +103,38 @@
     var hideWhenSearching = document.querySelectorAll('.pubs .chips, .covers');
     var norm = function (s) { return (s || '').toLowerCase().replace(/[†*+‡§]/g, '').replace(/\s+/g, ' ').trim(); };
     var tight = function (s) { return norm(s).replace(/\s/g, ''); };
-    var authorList = function (s) {
-      return norm(s).replace(/\band\b/g, ',').split(',').map(function (a) { return a.replace(/\s/g, ''); }).filter(Boolean);
+    // 이름 비교: 띄어쓰기, 하이픈, 점, 대소문자 차이는 무시 (WooChul Jung = Woo Chul Jung)
+    var nameKey = function (s) { return norm(s).normalize('NFKD').replace(/[^a-z]/g, ''); };
+    var authorList = function (li) {
+      return norm(li.dataset.authors + (li.dataset.names ? ', ' + li.dataset.names : ''))
+        .replace(/\band\b/g, ',').split(',').map(function (x) { return x.trim(); }).filter(Boolean);
     };
+    // "S. Roh", "J.-Y. Park" 같은 약어를 넣으면 이니셜 + 성으로 비교
+    var abbr = function (s) {
+      var m = norm(s).match(/^((?:[a-z]\.[\s-]*)+)([a-z][a-z' -]+)$/);
+      return m ? { ini: m[1].replace(/[^a-z]/g, ''), fam: nameKey(m[2]) } : null;
+    };
+    var abbrMatch = function (ab, name) {
+      if (/\./.test(name.split(' ')[0]) && nameKey(name) === ab.ini + ab.fam) return true;
+      var parts = name.split(/[\s-]+/), fam = nameKey(parts[parts.length - 1]);
+      if (fam !== ab.fam) return false;
+      var ini = parts.slice(0, -1).map(function (x) { return x.charAt(0); }).join('');
+      return ini.indexOf(ab.ini) === 0;
+    };
+    var isCitation = function (li) { return li.dataset.authors === li.dataset.title; };
+    pubs.forEach(function (li) { if (!isCitation(li)) li._names = authorList(li); });
     var run = function (pushUrl) {
       var term = norm(q.value), mode = by.value, shown = 0;
+      var ab = abbr(term), key = nameKey(term);
+      // 정확히 같은 이름의 저자가 있으면 그 사람만, 없으면 일부만 맞아도 표시
+      var exact = pubs.some(function (li) { return li._names && li._names.some(function (n) { return nameKey(n) === key; }); });
+      var authorOk = function (li) {
+        if (isCitation(li)) return tight(li.dataset.authors).indexOf(tight(term)) > -1;
+        return li._names.some(function (n) {
+          if (ab) return abbrMatch(ab, n);
+          return exact ? nameKey(n) === key : !!key && nameKey(n).indexOf(key) > -1;
+        });
+      };
       pubs.forEach(function (li) {
         var ok = true;
         if (term) {
@@ -115,11 +142,8 @@
           if (mode === 'title') ok = t.indexOf(term) > -1;
           else if (mode === 'journal') ok = j.indexOf(term) > -1;
           else if (mode === 'author') {
-            var wanted = tight(term);
-            ok = li.dataset.authors === li.dataset.title
-              ? tight(a).indexOf(wanted) > -1
-              : authorList(a).some(function (x) { return x === wanted; });
-          } else ok = (t + ' ' + norm(a) + ' ' + j).indexOf(term) > -1;
+            ok = authorOk(li);
+          } else ok = (t + ' ' + norm(a) + ' ' + j).indexOf(term) > -1 || authorOk(li);
         }
         li.hidden = !ok;
         if (ok) shown++;

@@ -35,7 +35,7 @@ permalink: /publications/
       <option value="journal">Journal</option>
     </select>
     <label class="sr-only" for="pub-q">Search publications</label>
-    <input id="pub-q" type="search" placeholder="Search by title, author (e.g. S. Roh) or journal" autocomplete="off">
+    <input id="pub-q" type="search" placeholder="Search by title, author (e.g. Seungwoo Roh) or journal" autocomplete="off">
     <button type="button" class="pub-clear" hidden>Clear</button>
     <p class="pub-count" aria-live="polite"></p>
   </form>
@@ -53,7 +53,7 @@ permalink: /publications/
     <h2 class="section-title">{{ y }}</h2>
     <ol class="pub-list">
       {% for p in pubs.papers %}{% assign py = p.year | append: "" %}{% if py == y %}
-      <li id="paper-{{ p.num }}" class="pub" data-title="{{ p.title | escape }}" data-authors="{{ p.authors | escape }}" data-journal="{{ p.journal | escape }}">
+      <li id="paper-{{ p.num }}" class="pub" data-title="{{ p.title | escape }}" data-authors="{{ p.authors | escape }}"{% if p.search_names %} data-names="{{ p.search_names | escape }}"{% endif %} data-journal="{{ p.journal | escape }}">
         <span class="pub-no">{{ p.num }}</span>
         <div class="pub-body">
           <p class="pub-title">{{ p.title }}</p>

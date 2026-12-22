@@ -15,7 +15,7 @@
 | Home 소개글, 단체사진 | `_data/home.yml` | `images/home/` |
 | 주소, 전화, 이메일 | `_data/lab.yml` | - |
 
-각 파일 맨 위에 추가 방법 예시가 적혀 있습니다. 아래는 구성원 기준 자세한 설명입니다.
+각 파일 맨 위에 추가 방법 예시가 적혀 있습니다. 논문 저자는 약어(S. Roh)가 아니라 전체 이름(Seungwoo Roh)으로 적어야 구성원별 논문이 정확히 구분됩니다. 아래는 구성원 기준 자세한 설명입니다.
 
 ---
 
@@ -42,6 +42,7 @@
 
 ```yaml
       - name: Gildong Hong
+        pub_name: "Gildong Hong"
         photo: gildong-hong.jpg
         position: MS/Ph.D. Integrated Course (2027. 03 – )
         research: Solid oxide fuel cells
