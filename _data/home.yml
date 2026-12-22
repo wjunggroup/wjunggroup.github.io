@@ -13,6 +13,9 @@ intro: >-
   science, catalysis, and micro/nano-fabrication.
 group_photo: group-photo.jpg
 group_photo_caption: SEML members, October 2025
+# 연구실 소개 영상 (assets/video/ 안의 mp4 파일 이름). 비워두면 단체사진이 보입니다.
+intro_video: ""
+intro_video_caption: Lab introduction
 
 interests:
   - title: Fuel cell

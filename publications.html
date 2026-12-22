@@ -53,8 +53,8 @@ permalink: /publications/
     <h2 class="section-title">{{ y }}</h2>
     <ol class="pub-list">
       {% for p in pubs.papers %}{% assign py = p.year | append: "" %}{% if py == y %}
-      <li id="paper-{{ p.no }}" class="pub" data-title="{{ p.title | escape }}" data-authors="{{ p.authors | escape }}" data-journal="{{ p.journal | escape }}">
-        <span class="pub-no">{{ p.no }}</span>
+      <li id="paper-{{ p.num }}" class="pub" data-title="{{ p.title | escape }}" data-authors="{{ p.authors | escape }}" data-journal="{{ p.journal | escape }}">
+        <span class="pub-no">{{ p.num }}</span>
         <div class="pub-body">
           <p class="pub-title">{{ p.title }}</p>
           <p class="pub-authors">{{ p.authors }}</p>
@@ -65,7 +65,7 @@ permalink: /publications/
             {% for n in p.notes %}<span class="pub-tag">{{ n }}</span>{% endfor %}
           </div>
         </div>
-        {% if p.toc %}<button type="button" class="toc-open zoom-open" data-full="{{ '/images/toc/' | append: p.toc | relative_url }}" data-caption="{{ p.no }}. {{ p.title | escape }}" aria-label="Enlarge TOC graphic for paper {{ p.no }}"><img src="{{ '/images/toc/' | append: p.toc | relative_url }}" alt="TOC graphic: {{ p.title | escape }}" loading="lazy"></button>{% endif %}
+        {% if p.toc %}<button type="button" class="toc-open zoom-open" data-full="{{ '/images/toc/' | append: p.toc | relative_url }}" data-caption="{{ p.num }}. {{ p.title | escape }}" aria-label="Enlarge TOC graphic for paper {{ p.num }}"><img src="{{ '/images/toc/' | append: p.toc | relative_url }}" alt="TOC graphic: {{ p.title | escape }}" loading="lazy"></button>{% endif %}
       </li>
       {% endif %}{% endfor %}
     </ol>
@@ -76,8 +76,8 @@ permalink: /publications/
     <h2 class="section-title">~2015</h2>
     <ol class="pub-list">
       {% for p in pubs.early_papers %}
-      <li id="paper-{{ p.no }}" class="pub" data-title="{{ p.citation | escape }}" data-authors="{{ p.citation | escape }}" data-journal="{{ p.citation | escape }}">
-        <span class="pub-no">{{ p.no }}</span>
+      <li id="paper-{{ p.num }}" class="pub" data-title="{{ p.citation | escape }}" data-authors="{{ p.citation | escape }}" data-journal="{{ p.citation | escape }}">
+        <span class="pub-no">{{ p.num }}</span>
         <div class="pub-body">
           <p class="pub-citation">{{ p.citation }}</p>
           {% if p.link %}<div class="pub-meta"><a class="pub-link" href="{{ p.link }}" target="_blank" rel="noopener">{% if p.link contains ".pdf" %}PDF{% else %}Link{% endif %} <span aria-hidden="true">↗</span></a></div>{% endif %}
@@ -92,7 +92,7 @@ permalink: /publications/
     <ol class="pub-list">
       {% for p in pubs.proceedings %}
       <li class="pub" data-title="{{ p.citation | escape }}" data-authors="{{ p.citation | escape }}" data-journal="{{ p.citation | escape }}">
-        <span class="pub-no">{{ p.no }}</span>
+        <span class="pub-no">{{ p.num }}</span>
         <div class="pub-body"><p class="pub-citation">{{ p.citation }}</p></div>
       </li>
       {% endfor %}

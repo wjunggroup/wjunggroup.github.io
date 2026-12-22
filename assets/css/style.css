@@ -175,7 +175,7 @@ img { display: block; }
 .about-title { margin: 0 0 16px; font-size: 32px; color: var(--navy); letter-spacing: -0.01em; }
 .about-text p { line-height: 1.75; color: var(--text-2); }
 .about-photo { margin: 0; }
-.about-photo img { width: 100%; height: auto; border-radius: 12px; }
+.about-photo img, .about-photo video { width: 100%; height: auto; border-radius: 12px; display: block; background: #000; }
 .about-photo figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); }
 .interest-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .interest { margin: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
@@ -204,7 +204,8 @@ img { display: block; }
 .pub-card { background: #fff; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); display: flex; flex-direction: column; }
 .pub-card-img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 .pub-card-page { object-fit: cover; object-position: top; border-bottom: 1px solid var(--line); }
-.pub-card-journal { display: flex; align-items: center; justify-content: center; padding: 20px; text-align: center; background: var(--navy); color: #fff; font-weight: 700; font-size: 18px; line-height: 1.35; }
+.pub-card-journal { display: flex; align-items: center; justify-content: center; padding: 20px; text-align: center; background: linear-gradient(160deg, #F3F7FC 0%, #E6EEF8 100%); color: var(--navy); font-weight: 600; font-size: 18px; line-height: 1.35; border-bottom: 1px solid var(--line); }
+.pub-card-status { font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #4A6A93; padding: 8px 16px; border: 1px solid #C7D6EA; border-radius: 999px; background: rgba(255,255,255,0.7); }
 .pub-card-body { padding: 16px 18px 20px; }
 .pub-card-body h3 { margin: 0 0 8px; font-size: 15px; line-height: 1.45; }
 .pub-card-body h3 a { text-decoration: none; }

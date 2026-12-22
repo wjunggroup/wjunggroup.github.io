@@ -18,7 +18,7 @@ layout: default
       {% assign slide_count = home.hero_covers.size %}
       {% for no in home.hero_covers %}
       {% assign cv = nil %}{% for c in pubs.covers %}{% if c.paper == no %}{% assign cv = c %}{% endif %}{% endfor %}
-      {% assign pp = nil %}{% for x in pubs.papers %}{% if x.no == no %}{% assign pp = x %}{% endif %}{% endfor %}
+      {% assign pp = nil %}{% for x in pubs.papers %}{% if x.num == no %}{% assign pp = x %}{% endif %}{% endfor %}
       <article class="hero-slide hero-slide-cover{% if forloop.first %} is-active{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ slide_count }}"{% unless forloop.first %} hidden{% endunless %}>
         <div class="hero-text">
           <p class="hero-eyebrow">Cover Highlight · {{ cv.caption }} {{ pp.year }}</p>
@@ -68,8 +68,15 @@ layout: default
       <a class="text-link" href="{{ '/research/' | relative_url }}">Our research <span aria-hidden="true">→</span></a>
     </div>
     <figure class="about-photo">
+      {% if home.intro_video and home.intro_video != "" %}
+      <video controls preload="metadata" playsinline poster="{{ '/images/home/' | append: home.group_photo | relative_url }}">
+        <source src="{{ '/assets/video/' | append: home.intro_video | relative_url }}" type="video/mp4">
+      </video>
+      <figcaption>{{ home.intro_video_caption }}</figcaption>
+      {% else %}
       <img src="{{ '/images/home/' | append: home.group_photo | relative_url }}" alt="Group photo of SEML members">
       <figcaption>{{ home.group_photo_caption }}</figcaption>
+      {% endif %}
     </figure>
   </div>
   <div class="container">
@@ -108,14 +115,14 @@ layout: default
     <div class="pub-cards">
       {% for p in pubs.papers limit: home.papers_count %}
       {% assign cover = nil %}
-      {% for c in pubs.covers %}{% if c.paper == p.no %}{% assign cover = c %}{% endif %}{% endfor %}
+      {% for c in pubs.covers %}{% if c.paper == p.num %}{% assign cover = c %}{% endif %}{% endfor %}
       <article class="pub-card">
         {% if cover %}
         <img class="pub-card-img" src="{{ '/images/covers/' | append: cover.image | relative_url }}" alt="Journal cover featuring this paper" loading="lazy">
         {% elsif p.first_page %}
         <img class="pub-card-img pub-card-page" src="{{ '/images/firstpage/' | append: p.first_page | relative_url }}" alt="First page of this paper" loading="lazy">
         {% else %}
-        <div class="pub-card-img pub-card-journal" aria-hidden="true"><span>{{ p.journal | split: " (" | first | split: " 1" | first | split: " 2" | first | split: " 3" | first | split: " 4" | first | split: " 5" | first | split: " 6" | first | split: " 7" | first | split: " 8" | first | split: " 9" | first }}</span></div>
+        <div class="pub-card-img pub-card-journal" aria-hidden="true">{% if p.journal contains "Accepted" %}<span class="pub-card-status">Accepted</span>{% else %}<span>{{ p.journal | split: " (" | first | split: " 1" | first | split: " 2" | first | split: " 3" | first | split: " 4" | first | split: " 5" | first | split: " 6" | first | split: " 7" | first | split: " 8" | first | split: " 9" | first }}</span>{% endif %}</div>
         {% endif %}
         <div class="pub-card-body">
           <h3>{% if p.link %}<a href="{{ p.link }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
