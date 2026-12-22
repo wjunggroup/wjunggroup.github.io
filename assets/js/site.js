@@ -192,4 +192,40 @@
     });
     lb.addEventListener('close', function () { if (opener) opener.focus(); });
   }
+
+  /* ---------- 6. 이메일 복사 버튼 ---------- */
+  var ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+  var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+  var copyText = function (text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (ok, fail) {
+      var t = document.createElement('textarea');
+      t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      var done = document.execCommand('copy'); t.remove();
+      if (done) ok(); else fail();
+    });
+  };
+  var mails = document.querySelectorAll('a[href^="mailto:"]');
+  if (mails.length) {
+    var live = document.createElement('div');
+    live.className = 'sr-only'; live.setAttribute('role', 'status');
+    document.body.appendChild(live);
+    mails.forEach(function (a) {
+      var mail = a.getAttribute('href').slice(7), timer;
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'copy-email'; b.title = 'Copy email';
+      b.setAttribute('aria-label', 'Copy ' + mail);
+      b.innerHTML = ICON;
+      b.addEventListener('click', function () {
+        copyText(mail).then(function () {
+          b.classList.add('is-copied'); b.innerHTML = CHECK + '<span>Copied</span>';
+          live.textContent = mail + ' copied';
+          clearTimeout(timer);
+          timer = setTimeout(function () { b.classList.remove('is-copied'); b.innerHTML = ICON; live.textContent = ''; }, 1600);
+        }).catch(function () { window.prompt('Copy this email address:', mail); });
+      });
+      a.insertAdjacentElement('afterend', b);
+    });
+  }
 })();

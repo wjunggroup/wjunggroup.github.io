@@ -4,8 +4,39 @@ address_ko: "(우) 08826 서울특별시 관악구 관악로 1 서울대학교 �
 address_short: "#301 & #404, Bldg. 131, Seoul National University"
 phone: 02) 880-8320
 professor_email: wcjung@snu.ac.kr
-student_rep_name: Seungwoo Roh
-student_rep_email: peter502@snu.ac.kr
-map_naver: https://naver.me/FVPO620p
-# 지도 검색어 (Contact 페이지 지도에 사용)
-map_query: "서울대학교 신소재공동연구소 131동"
+
+# ---------------------------------------------------------------------
+#  Contact 페이지 위치 카드 (순서대로 표시)
+#    google_ftid, google_place_id, lat, lng 는 구글 지도의 건물 고유 번호와 좌표입니다.
+#    건물이 바뀌지 않는 한 고치지 마세요.
+# ---------------------------------------------------------------------
+locations:
+  - title: Laboratory
+    building: Research Institute of Advanced Materials (Bldg. 131)
+    room: "#301 & #404"
+    address_ko: 서울특별시 관악구 관악로 1 서울대학교 신소재공동연구소(131동) 301호, 404호
+    phone: 02) 880-8320
+    tel: "+82-2-880-8320"
+    email: peter502@snu.ac.kr
+    email_note: Student representative (Seungwoo Roh)
+    google_name: 서울대학교 신소재공동연구소
+    google_ftid: "0x357b600105809379:0xe8ed87423859915c"
+    google_place_id: ChIJeZOABQFgezURXJFZOEKH7eg
+    lat: 37.453513
+    lng: 126.950766
+    naver: https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%20%EC%8B%A0%EC%86%8C%EC%9E%AC%EA%B3%B5%EB%8F%99%EC%97%B0%EA%B5%AC%EC%86%8C
+
+  - title: Professor's Office
+    building: College of Engineering (Bldg. 33)
+    room: "#203"
+    address_ko: 서울특별시 관악구 관악로 1 서울대학교 33동 203호
+    phone: 02) 880-8030
+    tel: "+82-2-880-8030"
+    email: wcjung@snu.ac.kr
+    email_note: Prof. WooChul Jung
+    google_name: 서울대학교 33동
+    google_ftid: "0x357c9ff8ae5650fd:0x8460580a798ef33e"
+    google_place_id: ChIJ_VBWrviffDURPvOOeQpYYIQ
+    lat: 37.4562564
+    lng: 126.9508016
+    naver: https://naver.me/FVPO620p

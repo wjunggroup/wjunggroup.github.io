@@ -281,13 +281,23 @@ img { display: block; }
 .lb-close { position: fixed; top: 16px; right: 16px; }
 
 /* ---------- Contact ---------- */
-.contact-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 40px; }
-.contact-card { padding: 32px; border: 1px solid var(--line); border-radius: 12px; }
-.contact-card p { margin: 0 0 20px; line-height: 1.6; }
-.contact-card .sub-title { margin-bottom: 6px; }
-.contact-list { list-style: none; margin: 0 0 24px; padding: 0; display: flex; flex-direction: column; gap: 8px; }
-.contact-maplinks { display: flex; flex-wrap: wrap; gap: 8px; }
-.contact-map iframe { width: 100%; height: 100%; min-height: 420px; border: 0; border-radius: 12px; background: var(--soft); }
+.contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.contact-card { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.contact-map { display: block; width: 100%; height: 320px; border: 0; background: var(--soft); }
+.contact-info { padding: 28px 32px 32px; }
+.contact-info h2 { margin: 0 0 14px; font-size: 22px; color: var(--navy); }
+.contact-info p { margin: 0 0 14px; line-height: 1.6; }
+.contact-info .contact-maplinks { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; }
+
+/* ---------- 이메일 복사 버튼 (site.js 가 모든 이메일 옆에 넣음) ---------- */
+.copy-email { position: relative; display: inline-flex; align-items: center; gap: 4px; margin-left: 4px; padding: 5px; border: 0; border-radius: 6px; background: transparent; color: var(--muted); font: inherit; font-size: 12px; font-weight: 600; line-height: 1; vertical-align: middle; cursor: pointer; }
+.copy-email::after { content: ""; position: absolute; inset: -8px; }
+.copy-email:hover { background: var(--soft); color: var(--navy); }
+.copy-email.is-copied { color: #2B7A0B; }
+.copy-email svg { width: 15px; height: 15px; display: block; }
+.site-footer .copy-email { color: #D6DFEC; }
+.site-footer .copy-email:hover { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.site-footer .copy-email.is-copied { color: #ABF40F; }
 
 /* ---------- 태블릿 ---------- */
 @media (max-width: 1180px) { .cell3d-ready .cell3d-label { display: none; } }
@@ -325,7 +335,8 @@ img { display: block; }
   .pub-no { width: 32px; }
   .pub { flex-wrap: wrap; }
   .toc-open { width: 100%; margin-left: 44px; max-width: 320px; }
-  .contact-card { padding: 20px; }
+  .contact-info { padding: 20px; }
+  .contact-map { height: 260px; }
   .vision-title { font-size: 24px; }
   .brand-mark { width: 32px; }
 }
