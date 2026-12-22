@@ -77,7 +77,8 @@ img { display: block; }
 
 /* 구성원 카드 */
 .group { display: flex; flex-direction: column; gap: 20px; scroll-margin-top: 24px; }
-.section-title { margin: 0; font-size: 22px; color: var(--navy); padding-bottom: 12px; border-bottom: 2px solid var(--navy); }
+.section-title { margin: 0; font-size: 22px; color: var(--navy); padding-bottom: 12px; border-bottom: 2px solid var(--navy); display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+.section-title .count { font-size: 15px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
 .card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .card { display: flex; align-items: center; gap: 24px; padding: 20px; border: 1px solid var(--line); border-radius: 10px; }
 .card-photo { flex: 0 0 auto; width: 144px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; background: var(--photo-bg); }

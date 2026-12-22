@@ -145,15 +145,6 @@ groups:
           - M.S. Materials Science and Engineering, KAIST (2024)
           - B.S. Materials Science and Engineering, University of Seoul (2023)
 
-      - name: Hyungseok Moon
-        pub_name: "H. Moon"
-        photo: hyungseok-moon.jpg
-        position: Ph.D. Candidate (2024. 09 – )
-        research: Metal oxide catalysts, Thin-film model electrode
-        email: mhyungseok@snu.ac.kr
-        education:
-          - B.S. Materials Science and Engineering, Hanyang University (2024)
-
       - name: Seungwoo Roh
         pub_name: "S. Roh"
         photo: seungwoo-roh.jpg
@@ -216,6 +207,15 @@ groups:
         education:
           - M.S. Chemical and Biological Engineering, Korea University (2025)
           - B.S. Chemical Engineering, Pukyung National University (2022)
+
+      - name: Hyungseok Moon
+        pub_name: "H. Moon"
+        photo: hyungseok-moon.jpg
+        position: Ph.D. Candidate (2024. 09 – )
+        research: Metal oxide catalysts, Thin-film model electrode
+        email: mhyungseok@snu.ac.kr
+        education:
+          - B.S. Materials Science and Engineering, Hanyang University (2024)
 
   - id: integrated
     title: MS/Ph.D. Integrated Course

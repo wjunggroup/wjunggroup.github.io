@@ -51,7 +51,7 @@ layout: default
 
   {% for g in d.groups %}
   <section id="{{ g.id }}" class="group">
-    <h2 class="section-title">{{ g.title }}</h2>
+    <h2 class="section-title"><span>{{ g.title }}</span><span class="count">{{ g.members.size }} {% if g.members.size == 1 %}member{% else %}members{% endif %}</span></h2>
     <div class="card-grid">
       {% for m in g.members %}
       <article class="card">
@@ -75,7 +75,7 @@ layout: default
 
   {% if d.staff.size > 0 %}
   <section id="staff" class="group">
-    <h2 class="section-title">Staff</h2>
+    <h2 class="section-title"><span>Staff</span><span class="count">{{ d.staff.size }} {% if d.staff.size == 1 %}member{% else %}members{% endif %}</span></h2>
     <div class="staff-list">
       {% for s in d.staff %}
       <p><b>{{ s.name }}</b><span class="muted"> · <a class="email" href="mailto:{{ s.email }}">{{ s.email }}</a> · {{ s.phone }} · {{ s.office }}</span></p>
@@ -85,7 +85,7 @@ layout: default
   {% endif %}
 
   <section id="alumni" class="group">
-    <h2 class="section-title">Alumni</h2>
+    <h2 class="section-title"><span>Alumni</span><span class="count">{{ d.alumni.size }} {% if d.alumni.size == 1 %}member{% else %}members{% endif %}</span></h2>
     <div class="table-wrap">
       <table class="alumni">
         <thead><tr><th scope="col" style="width: 34%;">Name</th><th scope="col" style="width: 22%;">Former Position</th><th scope="col">Current Affiliation</th></tr></thead>
